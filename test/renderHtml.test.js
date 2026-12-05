@@ -1,0 +1,53 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { analyzeGitHubData } from "../src/analyze.js";
+import { buildEdition, parseCliArgs } from "../src/generate.js";
+import { renderHtml } from "../src/renderHtml.js";
+
+test("parseCliArgs parses --no-ai, --days, --out, and --username", () => {
+  const parsed = parseCliArgs(["--no-ai", "--days=14", "--out=output", "--username=octocat"]);
+  assert.deepEqual(parsed, {
+    noAi: true,
+    days: 14,
+    outDir: "output",
+    username: "octocat",
+  });
+});
+
+test("buildEdition and renderHtml produce valid standalone broadsheet HTML", () => {
+  const factsheet = analyzeGitHubData({
+    username: "KhannaSparsh0001",
+    days: 7,
+    publicRepos: 5,
+    activeRepos: [],
+    exchangeRepos: [],
+    commits: [
+      {
+        sha: "1234567890abcdef",
+        shortSha: "1234567",
+        repo: "KhannaSparsh0001/daily",
+        repoUrl: "https://github.com/KhannaSparsh0001/daily",
+        url: "https://github.com/KhannaSparsh0001/daily/commit/1234567",
+        authorDate: "2026-12-05T10:00:00.000Z",
+        headline: "feat: render <script> safely",
+        stats: { additions: 40, deletions: 5, total: 45 },
+        files: [{ filename: "src/renderHtml.js" }],
+      },
+    ],
+  });
+
+  const edition = buildEdition(factsheet, {
+    mode: "deterministic",
+    copy: factsheet.baseline,
+  });
+
+  assert.equal(edition.mode, "deterministic");
+  assert.equal(edition.leadStory.repo, "KhannaSparsh0001/daily");
+  assert.equal(edition.telemetry.commits, 1);
+
+  const html = renderHtml(edition);
+  assert.match(html, /<!DOCTYPE html>/);
+  assert.match(html, /The Daily Commit/);
+  assert.match(html, /&lt;script&gt;/);
+  assert.doesNotMatch(html, /render <script> safely/);
+});
