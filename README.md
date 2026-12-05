@@ -1,5 +1,12 @@
 # `daily`
 
+![Node.js 20+](https://img.shields.io/badge/Node.js-20%2B-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![JavaScript ESM](https://img.shields.io/badge/JavaScript-ESM-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![GitHub REST API](https://img.shields.io/badge/GitHub-REST%20API-181717?style=flat-square&logo=github&logoColor=white)
+![Zero Dependencies](https://img.shields.io/badge/Dependencies-Zero-0ea5e9?style=flat-square)
+![node:test](https://img.shields.io/badge/Tests-node%3Atest-22c55e?style=flat-square)
+![AI Polish Optional](https://img.shields.io/badge/AI%20Polish-Optional-8b5cf6?style=flat-square)
+
 **A deterministic GitHub broadsheet generator.**  
 Real commits and diff stats in — a zero-bloat engineering newspaper (`edition.json` + standalone `index.html`) out.
 
