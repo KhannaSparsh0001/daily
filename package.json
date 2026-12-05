@@ -1,0 +1,14 @@
+{
+  "name": "daily",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Deterministic GitHub engineering newspaper generator for KhannaSparsh0001",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "generate": "node src/generate.js",
+    "test": "node --test"
+  }
+}
