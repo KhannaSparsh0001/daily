@@ -1,4 +1,4 @@
-import { mkdirSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { loadEnv } from "./env.js";
 import { collectGitHubData } from "./github.js";
@@ -79,6 +79,47 @@ export function buildEdition(factsheet, polishResult) {
   };
 }
 
+/**
+ * Save a dated edition snapshot to <outDir>/archive/YYYY-MM-DD.json
+ * and update <outDir>/archive/index.json (up to 52 most recent issues).
+ * @param {string} outDir
+ * @param {any} edition
+ */
+export function writeArchive(outDir, edition) {
+  const archiveDir = resolve(outDir, "archive");
+  mkdirSync(archiveDir, { recursive: true });
+
+  const dateKey = (edition.generatedAt || new Date().toISOString()).slice(0, 10);
+  const snapshotName = `${dateKey}.json`;
+  writeFileSync(resolve(archiveDir, snapshotName), JSON.stringify(edition, null, 2), "utf8");
+
+  const indexPath = resolve(archiveDir, "index.json");
+  let existing = [];
+  if (existsSync(indexPath)) {
+    try {
+      const parsed = JSON.parse(readFileSync(indexPath, "utf8"));
+      if (Array.isArray(parsed)) existing = parsed;
+    } catch {
+      existing = [];
+    }
+  }
+
+  const entry = {
+    date: dateKey,
+    path: `archive/${snapshotName}`,
+    headline: edition.leadStory?.headline || "",
+    commits: edition.telemetry?.commits ?? 0,
+    mode: edition.mode,
+  };
+
+  const merged = [entry, ...existing.filter((item) => item.date !== dateKey)]
+    .sort((a, b) => b.date.localeCompare(a.date))
+    .slice(0, 52);
+
+  writeFileSync(indexPath, JSON.stringify(merged, null, 2), "utf8");
+  return merged;
+}
+
 async function main() {
   loadEnv();
   const args = parseCliArgs(process.argv.slice(2));
@@ -99,6 +140,7 @@ async function main() {
   writeFileSync(resolve(outDir, "factsheet.json"), JSON.stringify(factsheet, null, 2), "utf8");
   writeFileSync(resolve(outDir, "edition.json"), JSON.stringify(edition, null, 2), "utf8");
   writeFileSync(resolve(outDir, "index.html"), html, "utf8");
+  writeArchive(outDir, edition);
 
   console.info(
     `[daily] Generated ${edition.mode} edition (${edition.telemetry.commits} commits) in ${outDir}`

@@ -1,7 +1,10 @@
 import test from "node:test";
 import assert from "node:assert/strict";
+import { mkdtempSync, readFileSync, rmSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
 import { analyzeGitHubData } from "../src/analyze.js";
-import { buildEdition, parseCliArgs } from "../src/generate.js";
+import { buildEdition, parseCliArgs, writeArchive } from "../src/generate.js";
 import { renderHtml } from "../src/renderHtml.js";
 
 test("parseCliArgs parses --no-ai, --days, --out, and --username", () => {
@@ -53,4 +56,34 @@ test("buildEdition and renderHtml produce valid standalone broadsheet HTML", () 
   assert.match(html, /Daily Commit Cadence/);
   assert.match(html, /Domain Breakdown/);
   assert.match(html, /data-filter-type="all"/);
+});
+
+test("writeArchive saves dated snapshot and maintains sorted index.json", () => {
+  const tempDir = mkdtempSync(join(tmpdir(), "daily-archive-"));
+  try {
+    const first = {
+      generatedAt: "2026-12-01T10:00:00.000Z",
+      mode: "deterministic",
+      telemetry: { commits: 3 },
+      leadStory: { headline: "Older Issue" },
+    };
+    const second = {
+      generatedAt: "2026-12-06T10:00:00.000Z",
+      mode: "deterministic+ai",
+      telemetry: { commits: 8 },
+      leadStory: { headline: "Latest Issue" },
+    };
+
+    writeArchive(tempDir, first);
+    const index = writeArchive(tempDir, second);
+
+    assert.equal(index.length, 2);
+    assert.equal(index[0].date, "2026-12-06");
+    assert.equal(index[1].date, "2026-12-01");
+
+    const saved = JSON.parse(readFileSync(join(tempDir, "archive", "2026-12-06.json"), "utf8"));
+    assert.equal(saved.leadStory.headline, "Latest Issue");
+  } finally {
+    rmSync(tempDir, { recursive: true, force: true });
+  }
 });
