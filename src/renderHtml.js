@@ -81,13 +81,13 @@ export function renderHtml(edition) {
           .map(
             (item) => `
           <tr data-type="${escapeHtml(item.type)}" data-repo="${escapeHtml(item.repo)}">
-            <td class="mono">${escapeHtml(formatDate(item.date))}</td>
-            <td class="mono">${escapeHtml(item.repo)}</td>
-            <td><span class="badge">${escapeHtml(item.type)}</span></td>
-            <td><a href="${escapeHtml(item.url || "#")}" target="_blank" rel="noreferrer">${escapeHtml(
+            <td class="mono" data-label="Date">${escapeHtml(formatDate(item.date))}</td>
+            <td class="mono" data-label="Repo">${escapeHtml(item.repo)}</td>
+            <td data-label="Type"><span class="badge">${escapeHtml(item.type)}</span></td>
+            <td data-label="Subject"><a href="${escapeHtml(item.url || "#")}" target="_blank" rel="noreferrer">${escapeHtml(
               item.headline
             )}</a></td>
-            <td class="mono num">+${escapeHtml(item.additions)} / -${escapeHtml(item.deletions)}</td>
+            <td class="mono num" data-label="Diff">+${escapeHtml(item.additions)} / -${escapeHtml(item.deletions)}</td>
           </tr>`
           )
           .join("")
@@ -393,6 +393,71 @@ export function renderHtml(edition) {
       .sheet { border-color: #000; }
       a { text-decoration: none; }
     }
+    @media (max-width: 640px) {
+      body { padding: 14px 12px 36px; }
+      .sheet { padding: 12px 0; }
+      .theme-toggle {
+        position: static;
+        display: inline-block;
+        margin-top: 10px;
+        min-height: 36px;
+        padding: 6px 12px;
+      }
+      .telemetry {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+      }
+      .signals-bar {
+        grid-template-columns: 1fr;
+        gap: 10px;
+      }
+      .stat, .signal-item {
+        border-right: none;
+        padding-right: 0;
+        border-bottom: 1px solid var(--rule);
+        padding-bottom: 8px;
+        overflow-wrap: anywhere;
+      }
+      .stat:last-child, .signal-item:last-child { border-bottom: none; padding-bottom: 0; }
+      .filter-btn, .filter-select {
+        min-height: 36px;
+        padding: 6px 10px;
+      }
+      .filter-select { width: 100%; }
+      .table-wrap table, .table-wrap tbody, .table-wrap tr, .table-wrap td {
+        display: block;
+        width: 100%;
+      }
+      .table-wrap thead { display: none; }
+      .table-wrap tr {
+        border-bottom: 2px solid var(--rule);
+        padding: 10px 0;
+      }
+      .table-wrap td {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 12px;
+        border-bottom: none;
+        padding: 3px 0;
+        text-align: right;
+        overflow-wrap: anywhere;
+      }
+      .table-wrap td::before {
+        content: attr(data-label);
+        font-family: ui-monospace, monospace;
+        font-size: 0.72rem;
+        text-transform: uppercase;
+        color: var(--muted);
+        flex-shrink: 0;
+        text-align: left;
+      }
+      .table-wrap td.empty {
+        display: block;
+        text-align: left;
+      }
+      .table-wrap td.empty::before { content: none; }
+    }
     .wire-sep { margin: 0 10px; color: var(--accent); }
     .main-grid {
       display: grid;
@@ -462,6 +527,11 @@ export function renderHtml(edition) {
     }
     .repo-meta { font-size: 0.76rem; color: var(--muted); }
     .ledger-section { padding-top: 18px; }
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+    }
     table {
       width: 100%;
       border-collapse: collapse;
@@ -687,20 +757,22 @@ export function renderHtml(edition) {
           </select>
         </div>
       </div>
-      <table>
-        <thead>
-          <tr>
-            <th>Date</th>
-            <th>Repository</th>
-            <th>Type</th>
-            <th>Subject</th>
-            <th>Diff</th>
-          </tr>
-        </thead>
-        <tbody id="ledgerBody">
-          ${ledgerRows}
-        </tbody>
-      </table>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Repository</th>
+              <th>Type</th>
+              <th>Subject</th>
+              <th>Diff</th>
+            </tr>
+          </thead>
+          <tbody id="ledgerBody">
+            ${ledgerRows}
+          </tbody>
+        </table>
+      </div>
     </section>
   </main>
   <script>

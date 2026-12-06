@@ -59,6 +59,8 @@ test("buildEdition and renderHtml produce valid standalone broadsheet HTML", () 
   assert.match(html, /data-filter-type="all"/);
   assert.match(html, /id="themeToggle"/);
   assert.match(html, /@media print/);
+  assert.match(html, /@media \(max-width: 640px\)/);
+  assert.match(html, /data-label="Subject"/);
   assert.match(html, /pull-quote/);
 
   const xml = renderFeed(edition);
