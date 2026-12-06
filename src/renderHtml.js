@@ -37,10 +37,16 @@ function formatDate(iso) {
 export function renderHtml(edition) {
   const t = edition.telemetry || {};
   const s = edition.signals || {};
+  const dailyActivity = edition.dailyActivity || [];
+  const domainBreakdown = edition.domainBreakdown || [];
   const lead = edition.leadStory || {};
   const wireItems = edition.wireItems || [];
   const ledger = edition.ledger || [];
   const topRepos = edition.topRepos || [];
+  const maxDailyCommits = Math.max(1, ...dailyActivity.map((d) => d.commits || 0));
+  const domainPalette = ["#8b261d", "#2c4a52", "#5c6b45", "#8a6236", "#4b3f5c", "#5b554c"];
+  const uniqueTypes = [...new Set(ledger.map((item) => item.type).filter(Boolean))];
+  const uniqueRepos = [...new Set(ledger.map((item) => item.repo).filter(Boolean))];
   const paragraphs = (lead.paragraphs || [])
     .map((p) => `<p>${escapeHtml(p)}</p>`)
     .join("\n          ");
@@ -64,7 +70,7 @@ export function renderHtml(edition) {
       ? ledger
           .map(
             (item) => `
-          <tr>
+          <tr data-type="${escapeHtml(item.type)}" data-repo="${escapeHtml(item.repo)}">
             <td class="mono">${escapeHtml(formatDate(item.date))}</td>
             <td class="mono">${escapeHtml(item.repo)}</td>
             <td><span class="badge">${escapeHtml(item.type)}</span></td>
@@ -192,6 +198,108 @@ export function renderHtml(edition) {
       padding-right: 10px;
     }
     .signal-item:last-child { border-right: none; }
+    .charts-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      padding: 14px 0;
+      border-bottom: 2px solid var(--ink);
+    }
+    @media (max-width: 780px) {
+      .charts-row { grid-template-columns: 1fr; }
+    }
+    .chart-box h3 {
+      margin: 0 0 10px;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      font-family: ui-monospace, monospace;
+      color: var(--muted);
+    }
+    .spark-bars {
+      display: flex;
+      align-items: flex-end;
+      gap: 6px;
+      height: 76px;
+      padding-top: 8px;
+    }
+    .spark-col {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+      height: 100%;
+      justify-content: flex-end;
+    }
+    .spark-bar {
+      width: 100%;
+      min-height: 3px;
+      background: var(--ink);
+      transition: opacity 0.15s;
+    }
+    .spark-bar.zero { background: var(--rule); }
+    .spark-label {
+      font-size: 0.68rem;
+      color: var(--muted);
+      font-family: ui-monospace, monospace;
+    }
+    .domain-bar {
+      display: flex;
+      height: 14px;
+      width: 100%;
+      overflow: hidden;
+      border: 1px solid var(--ink);
+      margin-bottom: 8px;
+    }
+    .domain-legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 0.78rem;
+      font-family: ui-monospace, monospace;
+    }
+    .legend-dot {
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      margin-right: 4px;
+    }
+    .ledger-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      border-bottom: 1px solid var(--ink);
+      padding-bottom: 6px;
+      margin-bottom: 10px;
+    }
+    .ledger-section .ledger-header h3 {
+      border-bottom: none;
+      margin: 0;
+      padding: 0;
+    }
+    .ledger-filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+    .filter-btn, .filter-select {
+      background: transparent;
+      border: 1px solid var(--ink);
+      color: var(--ink);
+      font-family: ui-monospace, monospace;
+      font-size: 0.74rem;
+      padding: 3px 8px;
+      cursor: pointer;
+      text-transform: uppercase;
+    }
+    .filter-btn.active {
+      background: var(--ink);
+      color: var(--paper);
+    }
     .wire-sep { margin: 0 10px; color: var(--accent); }
     .main-grid {
       display: grid;
@@ -298,8 +406,8 @@ export function renderHtml(edition) {
       <h1>The Daily Commit</h1>
     </header>
     <div class="meta-bar">
-      <span>EDITION: ${escapeHtml(formatDate(edition.generatedAt))}</span>
-      <span>ENGINEER: @${escapeHtml(edition.username)}</span>
+      <span>VOL. I · ISSUE: ${escapeHtml(formatDate(edition.generatedAt))}</span>
+      <span>WINDOW: ${escapeHtml(edition.windowDays || 7)}D · @${escapeHtml(edition.username)}</span>
       <span>MODE: ${escapeHtml(edition.mode)}</span>
     </div>
 
@@ -351,6 +459,53 @@ export function renderHtml(edition) {
       </div>
     </section>
 
+    <section class="charts-row" aria-label="Activity and Domain Charts">
+      <div class="chart-box">
+        <h3>Daily Commit Cadence</h3>
+        <div class="spark-bars">
+          ${
+            dailyActivity.length > 0
+              ? dailyActivity
+                  .map((d) => {
+                    const pct = d.commits > 0 ? Math.max(12, Math.round((d.commits / maxDailyCommits) * 100)) : 4;
+                    return `<div class="spark-col" title="${escapeHtml(d.date)}: ${escapeHtml(
+                      d.commits
+                    )} commits (+${escapeHtml(d.additions)}/-${escapeHtml(d.deletions)})">
+                      <div class="spark-bar ${d.commits === 0 ? "zero" : ""}" style="height: ${pct}%"></div>
+                      <span class="spark-label">${escapeHtml(d.label)}</span>
+                    </div>`;
+                  })
+                  .join("")
+              : '<span class="empty">No daily activity data.</span>'
+          }
+        </div>
+      </div>
+
+      <div class="chart-box">
+        <h3>Domain Breakdown</h3>
+        ${
+          domainBreakdown.length > 0
+            ? `<div class="domain-bar">${domainBreakdown
+                .map(
+                  (item, idx) =>
+                    `<div style="width: ${escapeHtml(item.pct)}%; background: ${
+                      domainPalette[idx % domainPalette.length]
+                    };" title="${escapeHtml(item.domain)}: ${escapeHtml(item.pct)}%"></div>`
+                )
+                .join("")}</div>
+               <div class="domain-legend">${domainBreakdown
+                 .map(
+                   (item, idx) =>
+                     `<span><span class="legend-dot" style="background: ${
+                       domainPalette[idx % domainPalette.length]
+                     };"></span>${escapeHtml(item.domain)} (${escapeHtml(item.pct)}%)</span>`
+                 )
+                 .join("")}</div>`
+            : '<span class="empty">No domain data in this window.</span>'
+        }
+      </div>
+    </section>
+
     <section class="main-grid">
       <article class="lead">
         <div class="kicker">Lead Story · ${escapeHtml(lead.repo || "Workspace")}</div>
@@ -375,7 +530,28 @@ export function renderHtml(edition) {
     </section>
 
     <section class="ledger-section">
-      <h3>Commit Ledger</h3>
+      <div class="ledger-header">
+        <h3>Commit Ledger</h3>
+        <div class="ledger-filters" aria-label="Filter commits">
+          <button type="button" class="filter-btn active" data-filter-type="all">All</button>
+          ${uniqueTypes
+            .map(
+              (type) =>
+                `<button type="button" class="filter-btn" data-filter-type="${escapeHtml(
+                  type
+                )}">${escapeHtml(type)}</button>`
+            )
+            .join("")}
+          <select class="filter-select" id="repoFilter" aria-label="Filter by repository">
+            <option value="all">All Repos</option>
+            ${uniqueRepos
+              .map(
+                (repo) => `<option value="${escapeHtml(repo)}">${escapeHtml(repo)}</option>`
+              )
+              .join("")}
+          </select>
+        </div>
+      </div>
       <table>
         <thead>
           <tr>
@@ -386,12 +562,45 @@ export function renderHtml(edition) {
             <th>Diff</th>
           </tr>
         </thead>
-        <tbody>
+        <tbody id="ledgerBody">
           ${ledgerRows}
         </tbody>
       </table>
     </section>
   </main>
+  <script>
+    (function () {
+      const buttons = document.querySelectorAll(".filter-btn");
+      const repoSelect = document.getElementById("repoFilter");
+      const rows = document.querySelectorAll("#ledgerBody tr[data-type]");
+      let activeType = "all";
+      let activeRepo = "all";
+
+      function applyFilters() {
+        rows.forEach((row) => {
+          const matchType = activeType === "all" || row.dataset.type === activeType;
+          const matchRepo = activeRepo === "all" || row.dataset.repo === activeRepo;
+          row.style.display = matchType && matchRepo ? "" : "none";
+        });
+      }
+
+      buttons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          buttons.forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+          activeType = btn.dataset.filterType || "all";
+          applyFilters();
+        });
+      });
+
+      if (repoSelect) {
+        repoSelect.addEventListener("change", () => {
+          activeRepo = repoSelect.value;
+          applyFilters();
+        });
+      }
+    })();
+  </script>
 </body>
 </html>
 `;

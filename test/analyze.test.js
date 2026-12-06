@@ -132,6 +132,10 @@ test("analyzeGitHubData clusters commits, picks lead story, and filters generic 
   assert.ok(factsheet.signals.peakHourUtc);
   assert.ok(factsheet.signals.cadenceLabel);
 
+  assert.equal(factsheet.dailyActivity.length, 7);
+  assert.equal(factsheet.domainBreakdown[0].domain, "Rust systems");
+  assert.equal(factsheet.domainBreakdown[0].pct, 67);
+
   assert.equal(factsheet.leadWorkstream.shortName, "yantradesk");
   assert.equal(factsheet.leadWorkstream.commitCount, 2);
   assert.equal(factsheet.leadWorkstream.filesChanged, 2);

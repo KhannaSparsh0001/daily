@@ -49,10 +49,13 @@ export function buildEdition(factsheet, polishResult) {
 
   return {
     generatedAt: factsheet.generatedAt,
+    windowDays: factsheet.windowDays || 7,
     mode: polishResult.mode,
     username: factsheet.username,
     telemetry: factsheet.telemetry,
     signals: factsheet.signals || {},
+    dailyActivity: factsheet.dailyActivity || [],
+    domainBreakdown: factsheet.domainBreakdown || [],
     wireItems: factsheet.wireItems,
     leadStory: {
       repo: lead ? lead.repo : "",

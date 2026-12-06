@@ -383,6 +383,57 @@ export function computeSignals(commits = [], telemetry = { additions: 0, deletio
 }
 
 /**
+ * Build a day-by-day commit & diff activity series across the lookback window.
+ * @param {Array<any>} commits
+ * @param {number} days
+ * @param {string} endIso
+ */
+export function computeDailyActivity(commits = [], days = 7, endIso = new Date().toISOString()) {
+  const endDate = new Date(endIso);
+  const safeEnd = Number.isNaN(endDate.getTime()) ? new Date() : endDate;
+  const buckets = new Map();
+
+  for (let offset = days - 1; offset >= 0; offset -= 1) {
+    const d = new Date(safeEnd.getTime() - offset * 24 * 60 * 60 * 1000);
+    const key = d.toISOString().slice(0, 10);
+    const label = d.toLocaleDateString("en-US", { weekday: "short", timeZone: "UTC" });
+    buckets.set(key, { date: key, label, commits: 0, additions: 0, deletions: 0 });
+  }
+
+  for (const c of commits) {
+    if (!c.authorDate) continue;
+    const key = c.authorDate.slice(0, 10);
+    const bucket = buckets.get(key);
+    if (bucket) {
+      bucket.commits += 1;
+      bucket.additions += c.stats?.additions ?? 0;
+      bucket.deletions += c.stats?.deletions ?? 0;
+    }
+  }
+
+  return Array.from(buckets.values());
+}
+
+/**
+ * Compute percentage breakdown of commits by inferred engineering domain.
+ * @param {Array<{ domain: string }>} ledger
+ */
+export function computeDomainBreakdown(ledger = []) {
+  if (ledger.length === 0) return [];
+  const counts = new Map();
+  for (const item of ledger) {
+    counts.set(item.domain, (counts.get(item.domain) || 0) + 1);
+  }
+  return Array.from(counts.entries())
+    .map(([domain, commits]) => ({
+      domain,
+      commits,
+      pct: Math.round((commits / ledger.length) * 100),
+    }))
+    .sort((a, b) => b.commits - a.commits);
+}
+
+/**
  * Transform raw GitHub data into a 100% factual factsheet with baseline prose.
  * @param {any} rawData
  */
@@ -458,14 +509,19 @@ export function analyzeGitHubData(rawData) {
   }));
 
   const signals = computeSignals(commits, telemetry);
+  const generatedAt = rawData.fetchedAt || new Date().toISOString();
+  const dailyActivity = computeDailyActivity(commits, days, generatedAt);
+  const domainBreakdown = computeDomainBreakdown(ledger);
 
   return {
-    generatedAt: rawData.fetchedAt || new Date().toISOString(),
+    generatedAt,
     username: rawData.username || "KhannaSparsh0001",
     windowDays: days,
     since: rawData.since || null,
     telemetry,
     signals,
+    dailyActivity,
+    domainBreakdown,
     leadWorkstream,
     workstreams,
     wireItems,

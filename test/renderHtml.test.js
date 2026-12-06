@@ -50,4 +50,7 @@ test("buildEdition and renderHtml produce valid standalone broadsheet HTML", () 
   assert.match(html, /The Daily Commit/);
   assert.match(html, /&lt;script&gt;/);
   assert.doesNotMatch(html, /render <script> safely/);
+  assert.match(html, /Daily Commit Cadence/);
+  assert.match(html, /Domain Breakdown/);
+  assert.match(html, /data-filter-type="all"/);
 });
