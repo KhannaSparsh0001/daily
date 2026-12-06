@@ -1,0 +1,340 @@
+{
+  "generatedAt": "2026-12-05T19:43:05.657Z",
+  "mode": "deterministic",
+  "username": "KhannaSparsh0001",
+  "telemetry": {
+    "publicRepos": 90,
+    "commits": 20,
+    "additions": 7865,
+    "deletions": 287,
+    "activeDays": 3,
+    "topLanguage": "Rust"
+  },
+  "wireItems": [
+    {
+      "repo": "KhannaSparsh0001/yantradesk",
+      "shortName": "yantradesk",
+      "domain": "Rust systems",
+      "commits": 14,
+      "additions": 6145,
+      "deletions": 266,
+      "summary": "updated README.md"
+    },
+    {
+      "repo": "KhannaSparsh0001/daily",
+      "shortName": "daily",
+      "domain": "JavaScript/TypeScript",
+      "commits": 6,
+      "additions": 1720,
+      "deletions": 21,
+      "summary": "readme.md"
+    }
+  ],
+  "leadStory": {
+    "repo": "KhannaSparsh0001/yantradesk",
+    "repoUrl": "https://github.com/KhannaSparsh0001/yantradesk",
+    "headline": "yantradesk Ships Rust systems Across 14 Commits",
+    "subhead": "14 commits modified 44 files (+6145/-266 lines) in KhannaSparsh0001/yantradesk.",
+    "paragraphs": [
+      "yantradesk led engineering activity over the past 7 days with 14 commits touching 44 files (+6145 additions, -266 deletions). Key changes include updated README.md; fixed licesce errors; add MIT LICENSE, 5-case E2E verification script, and full README.",
+      "Across the broader workspace, 20 total commits spanned 3 active days (+7865/-287 lines), with parallel updates in daily (6)."
+    ],
+    "stats": {
+      "commits": 14,
+      "additions": 6145,
+      "deletions": 266,
+      "filesChanged": 44,
+      "impactScore": 54.647
+    }
+  },
+  "editorNote": "Primary focus centered on yantradesk (Rust systems), accounting for 70% of tracked commits.",
+  "ledger": [
+    {
+      "sha": "f4d1bc1",
+      "repo": "KhannaSparsh0001/daily",
+      "type": "docs",
+      "domain": "documentation",
+      "headline": "readme.md",
+      "additions": 127,
+      "deletions": 21,
+      "filesChanged": 1,
+      "date": "2026-12-05T19:41:35Z",
+      "url": "https://github.com/KhannaSparsh0001/daily/commit/f4d1bc15e7a9ce988f690727fecef20a105cddd1"
+    },
+    {
+      "sha": "82451e2",
+      "repo": "KhannaSparsh0001/daily",
+      "type": "feat",
+      "domain": "JavaScript/TypeScript",
+      "headline": "add broadsheet HTML renderer, CLI entrypoint, and verification tests",
+      "additions": 514,
+      "deletions": 0,
+      "filesChanged": 3,
+      "date": "2026-12-05T19:40:19Z",
+      "url": "https://github.com/KhannaSparsh0001/daily/commit/82451e2191372e3036f0e582c2618d3c34ed6cc7"
+    },
+    {
+      "sha": "62219e4",
+      "repo": "KhannaSparsh0001/daily",
+      "type": "feat",
+      "domain": "JavaScript/TypeScript",
+      "headline": "add optional strictly-grounded AI prose polish with fallback",
+      "additions": 233,
+      "deletions": 0,
+      "filesChanged": 2,
+      "date": "2026-12-05T19:35:48Z",
+      "url": "https://github.com/KhannaSparsh0001/daily/commit/62219e46123885a96b8b2ad250b62baef421c04d"
+    },
+    {
+      "sha": "e162dfa",
+      "repo": "KhannaSparsh0001/daily",
+      "type": "feat",
+      "domain": "JavaScript/TypeScript",
+      "headline": "add deterministic factsheet analyzer and unit tests",
+      "additions": 532,
+      "deletions": 0,
+      "filesChanged": 2,
+      "date": "2026-12-05T19:31:23Z",
+      "url": "https://github.com/KhannaSparsh0001/daily/commit/e162dfa6562d49a0c37066f3b700ae33ba72c6a7"
+    },
+    {
+      "sha": "876bb43",
+      "repo": "KhannaSparsh0001/daily",
+      "type": "feat",
+      "domain": "JavaScript/TypeScript",
+      "headline": "implement commit and diff stats collector in src/github.js",
+      "additions": 209,
+      "deletions": 0,
+      "filesChanged": 1,
+      "date": "2026-12-05T19:29:44Z",
+      "url": "https://github.com/KhannaSparsh0001/daily/commit/876bb430d72506c6a226bb35371d43526d4097f4"
+    },
+    {
+      "sha": "d106e3f",
+      "repo": "KhannaSparsh0001/daily",
+      "type": "chore",
+      "domain": "documentation",
+      "headline": "scaffold daily project configuration and env loader",
+      "additions": 105,
+      "deletions": 0,
+      "filesChanged": 5,
+      "date": "2026-12-05T19:24:17Z",
+      "url": "https://github.com/KhannaSparsh0001/daily/commit/d106e3fc0c2eac3c2f97180413bad42341c93eed"
+    },
+    {
+      "sha": "038a47d",
+      "repo": "KhannaSparsh0001/yantradesk",
+      "type": "chore",
+      "domain": "documentation",
+      "headline": "updated README.md",
+      "additions": 30,
+      "deletions": 0,
+      "filesChanged": 1,
+      "date": "2026-12-04T19:36:34Z",
+      "url": "https://github.com/KhannaSparsh0001/yantradesk/commit/038a47d39fa320026913a3ed2737460a065a153c"
+    },
+    {
+      "sha": "9578099",
+      "repo": "KhannaSparsh0001/yantradesk",
+      "type": "chore",
+      "domain": "general engineering",
+      "headline": "fixed licesce errors",
+      "additions": 201,
+      "deletions": 21,
+      "filesChanged": 1,
+      "date": "2026-12-04T19:33:58Z",
+      "url": "https://github.com/KhannaSparsh0001/yantradesk/commit/9578099cf153c15614dbbc881c88a3bf02ca51d6"
+    },
+    {
+      "sha": "3229e0e",
+      "repo": "KhannaSparsh0001/yantradesk",
+      "type": "chore",
+      "domain": "documentation",
+      "headline": "add MIT LICENSE, 5-case E2E verification script, and full README",
+      "additions": 87,
+      "deletions": 208,
+      "filesChanged": 3,
+      "date": "2026-12-04T19:27:40Z",
+      "url": "https://github.com/KhannaSparsh0001/yantradesk/commit/3229e0e241ffa6bf2bcf4f4309636e45c2223732"
+    },
+    {
+      "sha": "ee9b91a",
+      "repo": "KhannaSparsh0001/yantradesk",
+      "type": "feat",
+      "domain": "JavaScript/TypeScript",
+      "headline": "add zero-account Baileys WhatsApp WebSocket bridge",
+      "additions": 171,
+      "deletions": 0,
+      "filesChanged": 3,
+      "date": "2026-12-04T19:23:16Z",
+      "url": "https://github.com/KhannaSparsh0001/yantradesk/commit/ee9b91a67d0be844b33d8f395ecd7891f7d35111"
+    },
+    {
+      "sha": "d29fdb6",
+      "repo": "KhannaSparsh0001/yantradesk",
+      "type": "feat",
+      "domain": "Rust systems",
+      "headline": "add dual-mode WhatsApp inbound gateway and Guarded outbound sender",
+      "additions": 432,
+      "deletions": 1,
+      "filesChanged": 8,
+      "date": "2026-12-04T19:21:54Z",
+      "url": "https://github.com/KhannaSparsh0001/yantradesk/commit/d29fdb619d56703fe2348f4a7c9ff0c55130a634"
+    },
+    {
+      "sha": "b1f7c85",
+      "repo": "KhannaSparsh0001/yantradesk",
+      "type": "feat",
+      "domain": "UI/frontend",
+      "headline": "build Next.js Admin & Supervisor Operations Console",
+      "additions": 1120,
+      "deletions": 0,
+      "filesChanged": 9,
+      "date": "2026-12-04T19:07:42Z",
+      "url": "https://github.com/KhannaSparsh0001/yantradesk/commit/b1f7c85994109802e7c2f9d7d1cb285b92f69608"
+    },
+    {
+      "sha": "a753eea",
+      "repo": "KhannaSparsh0001/yantradesk",
+      "type": "feat",
+      "domain": "Rust systems",
+      "headline": "implement 5-stage workflow orchestrator and admin/QC APIs",
+      "additions": 1595,
+      "deletions": 1,
+      "filesChanged": 9,
+      "date": "2026-12-04T16:27:51Z",
+      "url": "https://github.com/KhannaSparsh0001/yantradesk/commit/a753eeaeb8d632d7f2c452e0666e891cf01f7a50"
+    },
+    {
+      "sha": "246af0d",
+      "repo": "KhannaSparsh0001/yantradesk",
+      "type": "feat",
+      "domain": "Rust systems",
+      "headline": "add AMC contract and equipment manual ingestion pipeline",
+      "additions": 463,
+      "deletions": 4,
+      "filesChanged": 6,
+      "date": "2026-12-04T14:06:48Z",
+      "url": "https://github.com/KhannaSparsh0001/yantradesk/commit/246af0d8cf86eb92f23c5d2805265860e5cf37bc"
+    },
+    {
+      "sha": "0225e72",
+      "repo": "KhannaSparsh0001/yantradesk",
+      "type": "feat",
+      "domain": "Rust systems",
+      "headline": "implement SIE Serverless HTTP client and Gemini LLM client",
+      "additions": 807,
+      "deletions": 4,
+      "filesChanged": 10,
+      "date": "2026-12-04T14:04:54Z",
+      "url": "https://github.com/KhannaSparsh0001/yantradesk/commit/0225e72c88d7a4bbd9f5fe2855d847bf43da1ab0"
+    },
+    {
+      "sha": "5695c30",
+      "repo": "KhannaSparsh0001/yantradesk",
+      "type": "chore",
+      "domain": "general engineering",
+      "headline": "logo added",
+      "additions": 25,
+      "deletions": 25,
+      "filesChanged": 2,
+      "date": "2026-12-03T16:30:20Z",
+      "url": "https://github.com/KhannaSparsh0001/yantradesk/commit/5695c30160a591a35bfc458b5c76963b0241fe55"
+    },
+    {
+      "sha": "c8c4e6e",
+      "repo": "KhannaSparsh0001/yantradesk",
+      "type": "feat",
+      "domain": "Rust systems",
+      "headline": "add deterministic forensics, cost-split, and 3-way QC engines",
+      "additions": 597,
+      "deletions": 0,
+      "filesChanged": 5,
+      "date": "2026-12-03T16:11:18Z",
+      "url": "https://github.com/KhannaSparsh0001/yantradesk/commit/c8c4e6ec808fae3eeacb2adc48b0a46e94d6a294"
+    },
+    {
+      "sha": "a4c29ec",
+      "repo": "KhannaSparsh0001/yantradesk",
+      "type": "chore",
+      "domain": "documentation",
+      "headline": "Update license from MIT to Apache 2.0",
+      "additions": 1,
+      "deletions": 1,
+      "filesChanged": 1,
+      "date": "2026-12-03T16:10:39Z",
+      "url": "https://github.com/KhannaSparsh0001/yantradesk/commit/a4c29eca6373a341d75ba49c12214d8c01271326"
+    },
+    {
+      "sha": "e96cb6f",
+      "repo": "KhannaSparsh0001/yantradesk",
+      "type": "chore",
+      "domain": "documentation",
+      "headline": "the forgotten README.md lol",
+      "additions": 59,
+      "deletions": 0,
+      "filesChanged": 1,
+      "date": "2026-12-03T16:08:44Z",
+      "url": "https://github.com/KhannaSparsh0001/yantradesk/commit/e96cb6f9c2611fc1e561ba1e324f48d506d9906f"
+    },
+    {
+      "sha": "2d39aef",
+      "repo": "KhannaSparsh0001/yantradesk",
+      "type": "feat",
+      "domain": "Rust systems",
+      "headline": "add supervisor JWT auth and customer/asset profile CRUD",
+      "additions": 557,
+      "deletions": 1,
+      "filesChanged": 5,
+      "date": "2026-12-03T16:07:00Z",
+      "url": "https://github.com/KhannaSparsh0001/yantradesk/commit/2d39aef8be9d47661c43b47584642cf27d6ad53f"
+    }
+  ],
+  "topRepos": [
+    {
+      "name": "daily",
+      "fullName": "KhannaSparsh0001/daily",
+      "url": "https://github.com/KhannaSparsh0001/daily",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushedAt": "2026-12-05T19:41:46Z",
+      "description": "git actions workflow based local solution to actually power the daily khanna of the portfolio website"
+    },
+    {
+      "name": "yantradesk",
+      "fullName": "KhannaSparsh0001/yantradesk",
+      "url": "https://github.com/KhannaSparsh0001/yantradesk",
+      "language": "Rust",
+      "stars": 0,
+      "pushedAt": "2026-12-04T19:36:40Z",
+      "description": "agentic ai workflow to automate field maintaince work."
+    },
+    {
+      "name": "me",
+      "fullName": "KhannaSparsh0001/me",
+      "url": "https://github.com/KhannaSparsh0001/me",
+      "language": "C",
+      "stars": 1,
+      "pushedAt": "2026-12-03T12:45:26Z",
+      "description": "portfolio website"
+    },
+    {
+      "name": "KhannaSparsh0001",
+      "fullName": "KhannaSparsh0001/KhannaSparsh0001",
+      "url": "https://github.com/KhannaSparsh0001/KhannaSparsh0001",
+      "language": null,
+      "stars": 0,
+      "pushedAt": "2026-12-02T00:24:13Z",
+      "description": "Profile"
+    },
+    {
+      "name": "OSC-India",
+      "fullName": "KhannaSparsh0001/OSC-India",
+      "url": "https://github.com/KhannaSparsh0001/OSC-India",
+      "language": "TypeScript",
+      "stars": 0,
+      "pushedAt": "2026-11-15T19:01:25Z",
+      "description": ""
+    }
+  ]
+}

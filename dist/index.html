@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Daily Commit — KhannaSparsh0001</title>
+  <style>
+    :root {
+      --paper: #f7f3e9;
+      --ink: #1a1815;
+      --muted: #5b554c;
+      --rule: #c9bfa9;
+      --accent: #8b261d;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.55;
+    }
+    .sheet {
+      max-width: 1040px;
+      margin: 0 auto;
+      border-top: 4px solid var(--ink);
+      border-bottom: 4px solid var(--ink);
+      padding: 18px 0;
+    }
+    .masthead {
+      text-align: center;
+      border-bottom: 2px solid var(--ink);
+      padding-bottom: 12px;
+    }
+    .masthead h1 {
+      margin: 0;
+      font-size: clamp(2rem, 5vw, 3.3rem);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+    .meta-bar {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 0.82rem;
+      color: var(--muted);
+      border-bottom: 1px solid var(--rule);
+      padding: 8px 0;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+    .telemetry {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+      gap: 10px;
+      padding: 12px 0;
+      border-bottom: 2px solid var(--ink);
+    }
+    .stat {
+      border-right: 1px solid var(--rule);
+      padding-right: 10px;
+    }
+    .stat:last-child { border-right: none; }
+    .stat-label {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      font-family: ui-monospace, monospace;
+    }
+    .stat-val {
+      font-size: 1.25rem;
+      font-weight: bold;
+    }
+    .wire {
+      padding: 9px 0;
+      border-bottom: 1px solid var(--rule);
+      font-size: 0.88rem;
+      color: var(--ink);
+    }
+    .wire-sep { margin: 0 10px; color: var(--accent); }
+    .main-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 24px;
+      padding: 20px 0;
+      border-bottom: 2px solid var(--ink);
+    }
+    @media (max-width: 780px) {
+      .main-grid { grid-template-columns: 1fr; }
+    }
+    .kicker {
+      font-family: ui-monospace, monospace;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+    .lead h2 {
+      margin: 0 0 8px;
+      font-size: clamp(1.5rem, 3vw, 2.2rem);
+      line-height: 1.15;
+    }
+    .subhead {
+      font-style: italic;
+      color: var(--muted);
+      margin: 0 0 14px;
+      font-size: 1.05rem;
+    }
+    .editor-note {
+      margin-top: 14px;
+      padding: 10px 12px;
+      border-left: 3px solid var(--accent);
+      background: rgba(0, 0, 0, 0.03);
+      font-size: 0.92rem;
+    }
+    .sidebar h3, .ledger-section h3 {
+      margin: 0 0 10px;
+      font-size: 0.95rem;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      border-bottom: 1px solid var(--ink);
+      padding-bottom: 4px;
+    }
+    .repo-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .repo-card {
+      border-bottom: 1px solid var(--rule);
+      padding-bottom: 8px;
+    }
+    .repo-top {
+      display: flex;
+      justify-content: space-between;
+      font-weight: bold;
+    }
+    .repo-desc {
+      margin: 4px 0;
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+    .repo-meta { font-size: 0.76rem; color: var(--muted); }
+    .ledger-section { padding-top: 18px; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.88rem;
+    }
+    th, td {
+      text-align: left;
+      padding: 7px 8px;
+      border-bottom: 1px solid var(--rule);
+      vertical-align: top;
+    }
+    th {
+      font-family: ui-monospace, monospace;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .num { white-space: nowrap; }
+    .badge {
+      display: inline-block;
+      padding: 1px 6px;
+      border: 1px solid var(--ink);
+      font-family: ui-monospace, monospace;
+      font-size: 0.74rem;
+      text-transform: uppercase;
+    }
+    a { color: inherit; }
+    .empty { color: var(--muted); font-style: italic; }
+  </style>
+</head>
+<body>
+  <main class="sheet">
+    <header class="masthead">
+      <h1>The Daily Commit</h1>
+    </header>
+    <div class="meta-bar">
+      <span>EDITION: Dec 5, 2026</span>
+      <span>ENGINEER: @KhannaSparsh0001</span>
+      <span>MODE: deterministic</span>
+    </div>
+
+    <section class="telemetry" aria-label="Engineering Telemetry">
+      <div class="stat"><div class="stat-label">Public Repos</div><div class="stat-val">90</div></div>
+      <div class="stat"><div class="stat-label">Commits</div><div class="stat-val">20</div></div>
+      <div class="stat"><div class="stat-label">Lines Added</div><div class="stat-val">+7865</div></div>
+      <div class="stat"><div class="stat-label">Lines Removed</div><div class="stat-val">-287</div></div>
+      <div class="stat"><div class="stat-label">Active Days</div><div class="stat-val">3</div></div>
+      <div class="stat"><div class="stat-label">Top Language</div><div class="stat-val">Rust</div></div>
+    </section>
+
+    <section class="wire" aria-label="Wire Ticker">
+      <strong>WIRE:</strong> <span class="wire-item"><strong>yantradesk</strong>: updated README.md <span class="mono">(+6145/-266)</span></span><span class="wire-sep">•</span><span class="wire-item"><strong>daily</strong>: readme.md <span class="mono">(+1720/-21)</span></span>
+    </section>
+
+    <section class="main-grid">
+      <article class="lead">
+        <div class="kicker">Lead Story · KhannaSparsh0001/yantradesk</div>
+        <h2>yantradesk Ships Rust systems Across 14 Commits</h2>
+        <p class="subhead">14 commits modified 44 files (+6145/-266 lines) in KhannaSparsh0001/yantradesk.</p>
+        <p>yantradesk led engineering activity over the past 7 days with 14 commits touching 44 files (+6145 additions, -266 deletions). Key changes include updated README.md; fixed licesce errors; add MIT LICENSE, 5-case E2E verification script, and full README.</p>
+          <p>Across the broader workspace, 20 total commits spanned 3 active days (+7865/-287 lines), with parallel updates in daily (6).</p>
+        <div class="editor-note"><strong>Editor's Note:</strong> Primary focus centered on yantradesk (Rust systems), accounting for 70% of tracked commits.</div>
+      </article>
+
+      <aside class="sidebar">
+        <h3>Repo Exchange</h3>
+        <ul class="repo-list">
+          
+        <li class="repo-card">
+          <div class="repo-top">
+            <a href="https://github.com/KhannaSparsh0001/daily" target="_blank" rel="noreferrer">daily</a>
+            <span class="mono">JavaScript</span>
+          </div>
+          <p class="repo-desc">git actions workflow based local solution to actually power the daily khanna of the portfolio website</p>
+          <div class="repo-meta mono">★ 0 · pushed Dec 5, 2026</div>
+        </li>
+        <li class="repo-card">
+          <div class="repo-top">
+            <a href="https://github.com/KhannaSparsh0001/yantradesk" target="_blank" rel="noreferrer">yantradesk</a>
+            <span class="mono">Rust</span>
+          </div>
+          <p class="repo-desc">agentic ai workflow to automate field maintaince work.</p>
+          <div class="repo-meta mono">★ 0 · pushed Dec 4, 2026</div>
+        </li>
+        <li class="repo-card">
+          <div class="repo-top">
+            <a href="https://github.com/KhannaSparsh0001/me" target="_blank" rel="noreferrer">me</a>
+            <span class="mono">C</span>
+          </div>
+          <p class="repo-desc">portfolio website</p>
+          <div class="repo-meta mono">★ 1 · pushed Dec 3, 2026</div>
+        </li>
+        <li class="repo-card">
+          <div class="repo-top">
+            <a href="https://github.com/KhannaSparsh0001/KhannaSparsh0001" target="_blank" rel="noreferrer">KhannaSparsh0001</a>
+            <span class="mono">—</span>
+          </div>
+          <p class="repo-desc">Profile</p>
+          <div class="repo-meta mono">★ 0 · pushed Dec 2, 2026</div>
+        </li>
+        <li class="repo-card">
+          <div class="repo-top">
+            <a href="https://github.com/KhannaSparsh0001/OSC-India" target="_blank" rel="noreferrer">OSC-India</a>
+            <span class="mono">TypeScript</span>
+          </div>
+          <p class="repo-desc">No description provided.</p>
+          <div class="repo-meta mono">★ 0 · pushed Nov 15, 2026</div>
+        </li>
+        </ul>
+      </aside>
+    </section>
+
+    <section class="ledger-section">
+      <h3>Commit Ledger</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Repository</th>
+            <th>Type</th>
+            <th>Subject</th>
+            <th>Diff</th>
+          </tr>
+        </thead>
+        <tbody>
+          
+          <tr>
+            <td class="mono">Dec 5, 2026</td>
+            <td class="mono">KhannaSparsh0001/daily</td>
+            <td><span class="badge">docs</span></td>
+            <td><a href="https://github.com/KhannaSparsh0001/daily/commit/f4d1bc15e7a9ce988f690727fecef20a105cddd1" target="_blank" rel="noreferrer">readme.md</a></td>
+            <td class="mono num">+127 / -21</td>
+          </tr>
+          <tr>
+            <td class="mono">Dec 5, 2026</td>
+            <td class="mono">KhannaSparsh0001/daily</td>
+            <td><span class="badge">feat</span></td>
+            <td><a href="https://github.com/KhannaSparsh0001/daily/commit/82451e2191372e3036f0e582c2618d3c34ed6cc7" target="_blank" rel="noreferrer">add broadsheet HTML renderer, CLI entrypoint, and verification tests</a></td>
+            <td class="mono num">+514 / -0</td>
+          </tr>
+          <tr>
+            <td class="mono">Dec 5, 2026</td>
+            <td class="mono">KhannaSparsh0001/daily</td>
+            <td><span class="badge">feat</span></td>
+            <td><a href="https://github.com/KhannaSparsh0001/daily/commit/62219e46123885a96b8b2ad250b62baef421c04d" target="_blank" rel="noreferrer">add optional strictly-grounded AI prose polish with fallback</a></td>
+            <td class="mono num">+233 / -0</td>
+          </tr>
+          <tr>
+            <td class="mono">Dec 5, 2026</td>
+            <td class="mono">KhannaSparsh0001/daily</td>
+            <td><span class="badge">feat</span></td>
+            <td><a href="https://github.com/KhannaSparsh0001/daily/commit/e162dfa6562d49a0c37066f3b700ae33ba72c6a7" target="_blank" rel="noreferrer">add deterministic factsheet analyzer and unit tests</a></td>
+            <td class="mono num">+532 / -0</td>
+          </tr>
+          <tr>
+            <td class="mono">Dec 5, 2026</td>
+            <td class="mono">KhannaSparsh0001/daily</td>
+            <td><span class="badge">feat</span></td>
+            <td><a href="https://github.com/KhannaSparsh0001/daily/commit/876bb430d72506c6a226bb35371d43526d4097f4" target="_blank" rel="noreferrer">implement commit and diff stats collector in src/github.js</a></td>
+            <td class="mono num">+209 / -0</td>
+          </tr>
+          <tr>
+            <td class="mono">Dec 5, 2026</td>
+            <td class="mono">KhannaSparsh0001/daily</td>
+            <td><span class="badge">chore</span></td>
+            <td><a href="https://github.com/KhannaSparsh0001/daily/commit/d106e3fc0c2eac3c2f97180413bad42341c93eed" target="_blank" rel="noreferrer">scaffold daily project configuration and env loader</a></td>
+            <td class="mono num">+105 / -0</td>
+          </tr>
+          <tr>
+            <td class="mono">Dec 4, 2026</td>
+            <td class="mono">KhannaSparsh0001/yantradesk</td>
+            <td><span class="badge">chore</span></td>
+            <td><a href="https://github.com/KhannaSparsh0001/yantradesk/commit/038a47d39fa320026913a3ed2737460a065a153c" target="_blank" rel="noreferrer">updated README.md</a></td>
+            <td class="mono num">+30 / -0</td>
+          </tr>
+          <tr>
+            <td class="mono">Dec 4, 2026</td>
+            <td class="mono">KhannaSparsh0001/yantradesk</td>
+            <td><span class="badge">chore</span></td>
+            <td><a href="https://github.com/KhannaSparsh0001/yantradesk/commit/9578099cf153c15614dbbc881c88a3bf02ca51d6" target="_blank" rel="noreferrer">fixed licesce errors</a></td>
+            <td class="mono num">+201 / -21</td>
+          </tr>
+          <tr>
+            <td class="mono">Dec 4, 2026</td>
+            <td class="mono">KhannaSparsh0001/yantradesk</td>
+            <td><span class="badge">chore</span></td>
+            <td><a href="https://github.com/KhannaSparsh0001/yantradesk/commit/3229e0e241ffa6bf2bcf4f4309636e45c2223732" target="_blank" rel="noreferrer">add MIT LICENSE, 5-case E2E verification script, and full README</a></td>
+            <td class="mono num">+87 / -208</td>
+          </tr>
+          <tr>
+            <td class="mono">Dec 4, 2026</td>
+            <td class="mono">KhannaSparsh0001/yantradesk</td>
+            <td><span class="badge">feat</span></td>
+            <td><a href="https://github.com/KhannaSparsh0001/yantradesk/commit/ee9b91a67d0be844b33d8f395ecd7891f7d35111" target="_blank" rel="noreferrer">add zero-account Baileys WhatsApp WebSocket bridge</a></td>
+            <td class="mono num">+171 / -0</td>
+          </tr>
+          <tr>
+            <td class="mono">Dec 4, 2026</td>
+            <td class="mono">KhannaSparsh0001/yantradesk</td>
+            <td><span class="badge">feat</span></td>
+            <td><a href="https://github.com/KhannaSparsh0001/yantradesk/commit/d29fdb619d56703fe2348f4a7c9ff0c55130a634" target="_blank" rel="noreferrer">add dual-mode WhatsApp inbound gateway and Guarded outbound sender</a></td>
+            <td class="mono num">+432 / -1</td>
+          </tr>
+          <tr>
+            <td class="mono">Dec 4, 2026</td>
+            <td class="mono">KhannaSparsh0001/yantradesk</td>
+            <td><span class="badge">feat</span></td>
+            <td><a href="https://github.com/KhannaSparsh0001/yantradesk/commit/b1f7c85994109802e7c2f9d7d1cb285b92f69608" target="_blank" rel="noreferrer">build Next.js Admin &amp; Supervisor Operations Console</a></td>
+            <td class="mono num">+1120 / -0</td>
+          </tr>
+          <tr>
+            <td class="mono">Dec 4, 2026</td>
+            <td class="mono">KhannaSparsh0001/yantradesk</td>
+            <td><span class="badge">feat</span></td>
+            <td><a href="https://github.com/KhannaSparsh0001/yantradesk/commit/a753eeaeb8d632d7f2c452e0666e891cf01f7a50" target="_blank" rel="noreferrer">implement 5-stage workflow orchestrator and admin/QC APIs</a></td>
+            <td class="mono num">+1595 / -1</td>
+          </tr>
+          <tr>
+            <td class="mono">Dec 4, 2026</td>
+            <td class="mono">KhannaSparsh0001/yantradesk</td>
+            <td><span class="badge">feat</span></td>
+            <td><a href="https://github.com/KhannaSparsh0001/yantradesk/commit/246af0d8cf86eb92f23c5d2805265860e5cf37bc" target="_blank" rel="noreferrer">add AMC contract and equipment manual ingestion pipeline</a></td>
+            <td class="mono num">+463 / -4</td>
+          </tr>
+          <tr>
+            <td class="mono">Dec 4, 2026</td>
+            <td class="mono">KhannaSparsh0001/yantradesk</td>
+            <td><span class="badge">feat</span></td>
+            <td><a href="https://github.com/KhannaSparsh0001/yantradesk/commit/0225e72c88d7a4bbd9f5fe2855d847bf43da1ab0" target="_blank" rel="noreferrer">implement SIE Serverless HTTP client and Gemini LLM client</a></td>
+            <td class="mono num">+807 / -4</td>
+          </tr>
+          <tr>
+            <td class="mono">Dec 3, 2026</td>
+            <td class="mono">KhannaSparsh0001/yantradesk</td>
+            <td><span class="badge">chore</span></td>
+            <td><a href="https://github.com/KhannaSparsh0001/yantradesk/commit/5695c30160a591a35bfc458b5c76963b0241fe55" target="_blank" rel="noreferrer">logo added</a></td>
+            <td class="mono num">+25 / -25</td>
+          </tr>
+          <tr>
+            <td class="mono">Dec 3, 2026</td>
+            <td class="mono">KhannaSparsh0001/yantradesk</td>
+            <td><span class="badge">feat</span></td>
+            <td><a href="https://github.com/KhannaSparsh0001/yantradesk/commit/c8c4e6ec808fae3eeacb2adc48b0a46e94d6a294" target="_blank" rel="noreferrer">add deterministic forensics, cost-split, and 3-way QC engines</a></td>
+            <td class="mono num">+597 / -0</td>
+          </tr>
+          <tr>
+            <td class="mono">Dec 3, 2026</td>
+            <td class="mono">KhannaSparsh0001/yantradesk</td>
+            <td><span class="badge">chore</span></td>
+            <td><a href="https://github.com/KhannaSparsh0001/yantradesk/commit/a4c29eca6373a341d75ba49c12214d8c01271326" target="_blank" rel="noreferrer">Update license from MIT to Apache 2.0</a></td>
+            <td class="mono num">+1 / -1</td>
+          </tr>
+          <tr>
+            <td class="mono">Dec 3, 2026</td>
+            <td class="mono">KhannaSparsh0001/yantradesk</td>
+            <td><span class="badge">chore</span></td>
+            <td><a href="https://github.com/KhannaSparsh0001/yantradesk/commit/e96cb6f9c2611fc1e561ba1e324f48d506d9906f" target="_blank" rel="noreferrer">the forgotten README.md lol</a></td>
+            <td class="mono num">+59 / -0</td>
+          </tr>
+          <tr>
+            <td class="mono">Dec 3, 2026</td>
+            <td class="mono">KhannaSparsh0001/yantradesk</td>
+            <td><span class="badge">feat</span></td>
+            <td><a href="https://github.com/KhannaSparsh0001/yantradesk/commit/2d39aef8be9d47661c43b47584642cf27d6ad53f" target="_blank" rel="noreferrer">add supervisor JWT auth and customer/asset profile CRUD</a></td>
+            <td class="mono num">+557 / -1</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+</body>
+</html>
