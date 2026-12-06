@@ -1,0 +1,9 @@
+[
+  {
+    "date": "2026-12-06",
+    "path": "archive/2026-12-06.json",
+    "headline": "daily Ships JavaScript/TypeScript Across 13 Commits",
+    "commits": 20,
+    "mode": "deterministic"
+  }
+]

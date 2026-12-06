@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>The Daily Commit — @KhannaSparsh0001</title>
+    <link>https://github.com/KhannaSparsh0001/daily</link>
+    <description>Deterministic GitHub engineering newspaper for @KhannaSparsh0001</description>
+    <lastBuildDate>Sun, 06 Dec 2026 07:49:20 GMT</lastBuildDate>
+    <item>
+      <title>daily Ships JavaScript/TypeScript Across 13 Commits</title>
+      <link>https://github.com/KhannaSparsh0001/daily</link>
+      <guid isPermaLink="false">KhannaSparsh0001-daily-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 07:49:20 GMT</pubDate>
+      <description>13 commits modified 15 files (+3744/-42 lines) in KhannaSparsh0001/daily. daily led engineering activity over the past 7 days with 13 commits touching 15 files (+3744 additions, -42 deletions). Key changes include add archive deltas, engineering briefs, directory footprint, pull-quote, night mode, and RSS feed; Improve formatting in README.md; removed the dist from gitignore for the deliverable files to be on repo. Across the broader workspace, 20 total commits spanned 2 active days (+10363/-1127 lines), with parallel updates in yantradesk (5), me (2).</description>
+    </item>
+  </channel>
+</rss>
