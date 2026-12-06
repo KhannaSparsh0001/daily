@@ -52,6 +52,7 @@ export function buildEdition(factsheet, polishResult) {
     mode: polishResult.mode,
     username: factsheet.username,
     telemetry: factsheet.telemetry,
+    signals: factsheet.signals || {},
     wireItems: factsheet.wireItems,
     leadStory: {
       repo: lead ? lead.repo : "",

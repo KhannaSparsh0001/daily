@@ -36,6 +36,7 @@ function formatDate(iso) {
  */
 export function renderHtml(edition) {
   const t = edition.telemetry || {};
+  const s = edition.signals || {};
   const lead = edition.leadStory || {};
   const wireItems = edition.wireItems || [];
   const ledger = edition.ledger || [];
@@ -178,6 +179,19 @@ export function renderHtml(edition) {
       font-size: 0.88rem;
       color: var(--ink);
     }
+    .signals-bar {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 10px;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--rule);
+      font-size: 0.84rem;
+    }
+    .signal-item {
+      border-right: 1px solid var(--rule);
+      padding-right: 10px;
+    }
+    .signal-item:last-child { border-right: none; }
     .wire-sep { margin: 0 10px; color: var(--accent); }
     .main-grid {
       display: grid;
@@ -300,6 +314,41 @@ export function renderHtml(edition) {
 
     <section class="wire" aria-label="Wire Ticker">
       <strong>WIRE:</strong> ${wireHtml}
+    </section>
+
+    <section class="signals-bar" aria-label="Engineering Signals">
+      <div class="signal-item">
+        <div class="stat-label">Cadence</div>
+        <div><strong>${escapeHtml(s.cadenceLabel || "Quiet")}</strong>${
+          s.peakHourUtc ? ` <span class="mono">(${escapeHtml(s.peakHourUtc)})</span>` : ""
+        }</div>
+      </div>
+      <div class="signal-item">
+        <div class="stat-label">Build Mode</div>
+        <div><strong>${escapeHtml(s.buildMode || "Quiet")}</strong>${
+          s.netNewPct ? ` <span class="mono">(${escapeHtml(s.netNewPct)}% new)</span>` : ""
+        }</div>
+      </div>
+      <div class="signal-item">
+        <div class="stat-label">File Hotspot</div>
+        <div class="mono">${
+          s.hotspotFile
+            ? `${escapeHtml(s.hotspotFile.filename)} (${escapeHtml(s.hotspotFile.commits)}x)`
+            : "—"
+        }</div>
+      </div>
+      <div class="signal-item">
+        <div class="stat-label">Heavy Lifter</div>
+        <div>${
+          s.heavyLifter
+            ? `<span class="mono">${escapeHtml(s.heavyLifter.sha)}</span> ${escapeHtml(
+                s.heavyLifter.headline
+              )} <span class="mono">(+${escapeHtml(s.heavyLifter.additions)}/-${escapeHtml(
+                s.heavyLifter.deletions
+              )})</span>`
+            : "—"
+        }</div>
+      </div>
     </section>
 
     <section class="main-grid">

@@ -54,6 +54,7 @@ function buildPromptPayload(factsheet) {
     username: factsheet.username,
     windowDays: factsheet.windowDays,
     telemetry: factsheet.telemetry,
+    signals: factsheet.signals,
     leadWorkstream: factsheet.leadWorkstream,
     otherWorkstreams: (factsheet.workstreams || []).slice(1, 5).map((ws) => ({
       repo: ws.repo,

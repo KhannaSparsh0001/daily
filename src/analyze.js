@@ -290,6 +290,99 @@ function buildDeterministicCopy({ days, telemetry, workstreams, leadWorkstream }
 }
 
 /**
+ * Derive deterministic engineering signals from commits and telemetry.
+ * @param {Array<any>} commits
+ * @param {{ additions: number, deletions: number }} telemetry
+ */
+export function computeSignals(commits = [], telemetry = { additions: 0, deletions: 0 }) {
+  const totalLines = (telemetry.additions || 0) + (telemetry.deletions || 0);
+  const netNewPct = totalLines > 0 ? Math.round((telemetry.additions / totalLines) * 100) : 0;
+
+  let buildMode = "Quiet";
+  if (totalLines > 0) {
+    if (netNewPct >= 75) buildMode = "Net New Build";
+    else if (netNewPct >= 40) buildMode = "Balanced Iteration";
+    else buildMode = "Refactor & Cleanup";
+  }
+
+  const hourCounts = new Map();
+  const fileCounts = new Map();
+  let heavyCommit = null;
+  let heavyTotal = -1;
+
+  for (const commit of commits) {
+    if (commit.authorDate) {
+      const date = new Date(commit.authorDate);
+      if (!Number.isNaN(date.getTime())) {
+        const hour = date.getUTCHours();
+        hourCounts.set(hour, (hourCounts.get(hour) || 0) + 1);
+      }
+    }
+
+    for (const file of commit.files || []) {
+      if (file.filename) {
+        fileCounts.set(file.filename, (fileCounts.get(file.filename) || 0) + 1);
+      }
+    }
+
+    const add = commit.stats?.additions ?? 0;
+    const del = commit.stats?.deletions ?? 0;
+    const commitTotal = add + del;
+    if (commitTotal > heavyTotal) {
+      heavyTotal = commitTotal;
+      heavyCommit = commit;
+    }
+  }
+
+  let peakHour = null;
+  let peakHourCount = 0;
+  for (const [hour, count] of hourCounts.entries()) {
+    if (count > peakHourCount) {
+      peakHour = hour;
+      peakHourCount = count;
+    }
+  }
+
+  let cadenceLabel = "Quiet";
+  if (peakHour !== null) {
+    if (peakHour >= 22 || peakHour <= 4) cadenceLabel = "Night Owl";
+    else if (peakHour <= 9) cadenceLabel = "Early Bird";
+    else if (peakHour <= 17) cadenceLabel = "Daytime Builder";
+    else cadenceLabel = "Evening Shipper";
+  }
+
+  let hotspotFile = null;
+  let hotspotCount = 0;
+  for (const [filename, count] of fileCounts.entries()) {
+    if (count > hotspotCount) {
+      hotspotFile = { filename, commits: count };
+      hotspotCount = count;
+    }
+  }
+
+  const heavyLifter = heavyCommit
+    ? {
+        sha: heavyCommit.shortSha || heavyCommit.sha.slice(0, 7),
+        repo: heavyCommit.repo,
+        headline: classifyCommit(heavyCommit).cleanSubject,
+        additions: heavyCommit.stats?.additions ?? 0,
+        deletions: heavyCommit.stats?.deletions ?? 0,
+        total: heavyTotal,
+        topFiles: (heavyCommit.files || []).slice(0, 3).map((f) => f.filename),
+      }
+    : null;
+
+  return {
+    peakHourUtc: peakHour !== null ? `${String(peakHour).padStart(2, "0")}:00 UTC` : null,
+    cadenceLabel,
+    netNewPct,
+    buildMode,
+    hotspotFile,
+    heavyLifter,
+  };
+}
+
+/**
  * Transform raw GitHub data into a 100% factual factsheet with baseline prose.
  * @param {any} rawData
  */
@@ -364,12 +457,15 @@ export function analyzeGitHubData(rawData) {
     description: repo.description || "",
   }));
 
+  const signals = computeSignals(commits, telemetry);
+
   return {
     generatedAt: rawData.fetchedAt || new Date().toISOString(),
     username: rawData.username || "KhannaSparsh0001",
     windowDays: days,
     since: rawData.since || null,
     telemetry,
+    signals,
     leadWorkstream,
     workstreams,
     wireItems,

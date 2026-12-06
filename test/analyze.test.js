@@ -123,6 +123,15 @@ test("analyzeGitHubData clusters commits, picks lead story, and filters generic 
   assert.equal(factsheet.telemetry.activeDays, 2);
   assert.equal(factsheet.telemetry.topLanguage, "Rust");
 
+  assert.equal(factsheet.signals.netNewPct, 82);
+  assert.equal(factsheet.signals.buildMode, "Net New Build");
+  assert.equal(factsheet.signals.hotspotFile.filename, "src/ws.rs");
+  assert.equal(factsheet.signals.hotspotFile.commits, 2);
+  assert.equal(factsheet.signals.heavyLifter.sha, "aaaa111");
+  assert.equal(factsheet.signals.heavyLifter.total, 140);
+  assert.ok(factsheet.signals.peakHourUtc);
+  assert.ok(factsheet.signals.cadenceLabel);
+
   assert.equal(factsheet.leadWorkstream.shortName, "yantradesk");
   assert.equal(factsheet.leadWorkstream.commitCount, 2);
   assert.equal(factsheet.leadWorkstream.filesChanged, 2);
