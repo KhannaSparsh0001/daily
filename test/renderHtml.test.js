@@ -4,8 +4,9 @@ import { mkdtempSync, readFileSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { analyzeGitHubData } from "../src/analyze.js";
-import { buildEdition, parseCliArgs, writeArchive } from "../src/generate.js";
+import { buildEdition, computeArchiveDeltas, parseCliArgs, writeArchive } from "../src/generate.js";
 import { renderHtml } from "../src/renderHtml.js";
+import { renderFeed } from "../src/renderFeed.js";
 
 test("parseCliArgs parses --no-ai, --days, --out, and --username", () => {
   const parsed = parseCliArgs(["--no-ai", "--days=14", "--out=output", "--username=octocat"]);
@@ -56,6 +57,13 @@ test("buildEdition and renderHtml produce valid standalone broadsheet HTML", () 
   assert.match(html, /Daily Commit Cadence/);
   assert.match(html, /Domain Breakdown/);
   assert.match(html, /data-filter-type="all"/);
+  assert.match(html, /id="themeToggle"/);
+  assert.match(html, /@media print/);
+  assert.match(html, /pull-quote/);
+
+  const xml = renderFeed(edition);
+  assert.match(xml, /<rss version="2\.0">/);
+  assert.match(xml, /<title>The Daily Commit/);
 });
 
 test("writeArchive saves dated snapshot and maintains sorted index.json", () => {
@@ -83,6 +91,13 @@ test("writeArchive saves dated snapshot and maintains sorted index.json", () => 
 
     const saved = JSON.parse(readFileSync(join(tempDir, "archive", "2026-12-06.json"), "utf8"));
     assert.equal(saved.leadStory.headline, "Latest Issue");
+
+    const deltas = computeArchiveDeltas(tempDir, {
+      generatedAt: "2026-12-07T10:00:00.000Z",
+      telemetry: { commits: 12 },
+    });
+    assert.equal(deltas.previousDate, "2026-12-06");
+    assert.equal(deltas.commitDelta, 4);
   } finally {
     rmSync(tempDir, { recursive: true, force: true });
   }

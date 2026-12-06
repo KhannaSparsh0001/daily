@@ -36,10 +36,20 @@ function formatDate(iso) {
  */
 export function renderHtml(edition) {
   const t = edition.telemetry || {};
+  const d = edition.deltas || null;
   const s = edition.signals || {};
   const dailyActivity = edition.dailyActivity || [];
   const domainBreakdown = edition.domainBreakdown || [];
+  const directoryFootprint = edition.directoryFootprint || [];
+  const pullQuote = edition.pullQuote || null;
+  const briefs = edition.briefs || [];
   const lead = edition.leadStory || {};
+  const deltaBadge =
+    d && typeof d.commitDelta === "number"
+      ? `<span class="delta">${d.commitDelta >= 0 ? `▲ +${d.commitDelta}` : `▼ ${d.commitDelta}`} vs ${escapeHtml(
+          d.previousDate
+        )}</span>`
+      : "";
   const wireItems = edition.wireItems || [];
   const ledger = edition.ledger || [];
   const topRepos = edition.topRepos || [];
@@ -118,6 +128,13 @@ export function renderHtml(edition) {
       --rule: #c9bfa9;
       --accent: #8b261d;
     }
+    html[data-theme="night"] {
+      --paper: #141311;
+      --ink: #ece6d9;
+      --muted: #a69d8d;
+      --rule: #34302a;
+      --accent: #d96b52;
+    }
     * { box-sizing: border-box; }
     body {
       margin: 0;
@@ -135,9 +152,30 @@ export function renderHtml(edition) {
       padding: 18px 0;
     }
     .masthead {
+      position: relative;
       text-align: center;
       border-bottom: 2px solid var(--ink);
       padding-bottom: 12px;
+    }
+    .theme-toggle {
+      position: absolute;
+      right: 0;
+      top: 4px;
+      background: transparent;
+      border: 1px solid var(--ink);
+      color: var(--ink);
+      font-family: ui-monospace, monospace;
+      font-size: 0.72rem;
+      padding: 4px 9px;
+      cursor: pointer;
+      text-transform: uppercase;
+    }
+    .delta {
+      display: block;
+      font-size: 0.72rem;
+      color: var(--accent);
+      font-family: ui-monospace, monospace;
+      font-weight: normal;
     }
     .masthead h1 {
       margin: 0;
@@ -300,6 +338,61 @@ export function renderHtml(edition) {
       background: var(--ink);
       color: var(--paper);
     }
+    .dir-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 10px;
+    }
+    .dir-pill {
+      font-family: ui-monospace, monospace;
+      font-size: 0.74rem;
+      padding: 2px 7px;
+      border: 1px solid var(--rule);
+    }
+    .pull-quote {
+      margin: 14px 0;
+      padding: 10px 14px;
+      border-top: 2px solid var(--ink);
+      border-bottom: 2px solid var(--ink);
+      font-style: italic;
+      font-size: 1rem;
+    }
+    .pull-quote footer {
+      margin-top: 4px;
+      font-style: normal;
+      font-size: 0.75rem;
+      color: var(--muted);
+      font-family: ui-monospace, monospace;
+    }
+    .briefs-section {
+      padding: 16px 0;
+      border-bottom: 2px solid var(--ink);
+    }
+    .briefs-section h3 {
+      margin: 0 0 12px;
+      font-size: 0.95rem;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+    }
+    .briefs-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+    }
+    .brief-card {
+      border-left: 2px solid var(--rule);
+      padding-left: 12px;
+      break-inside: avoid;
+    }
+    .brief-card h4 { margin: 0 0 4px; font-size: 1.05rem; }
+    .brief-card p { margin: 4px 0 0; font-size: 0.9rem; color: var(--muted); }
+    @media print {
+      body { background: #fff; color: #000; padding: 0; }
+      .theme-toggle, .ledger-filters { display: none !important; }
+      .sheet { border-color: #000; }
+      a { text-decoration: none; }
+    }
     .wire-sep { margin: 0 10px; color: var(--accent); }
     .main-grid {
       display: grid;
@@ -404,6 +497,7 @@ export function renderHtml(edition) {
   <main class="sheet">
     <header class="masthead">
       <h1>The Daily Commit</h1>
+      <button type="button" class="theme-toggle" id="themeToggle">Night Ink</button>
     </header>
     <div class="meta-bar">
       <span>VOL. I · ISSUE: ${escapeHtml(formatDate(edition.generatedAt))}</span>
@@ -413,7 +507,7 @@ export function renderHtml(edition) {
 
     <section class="telemetry" aria-label="Engineering Telemetry">
       <div class="stat"><div class="stat-label">Public Repos</div><div class="stat-val">${escapeHtml(t.publicRepos ?? 0)}</div></div>
-      <div class="stat"><div class="stat-label">Commits</div><div class="stat-val">${escapeHtml(t.commits ?? 0)}</div></div>
+      <div class="stat"><div class="stat-label">Commits</div><div class="stat-val">${escapeHtml(t.commits ?? 0)}${deltaBadge}</div></div>
       <div class="stat"><div class="stat-label">Lines Added</div><div class="stat-val">+${escapeHtml(t.additions ?? 0)}</div></div>
       <div class="stat"><div class="stat-label">Lines Removed</div><div class="stat-val">-${escapeHtml(t.deletions ?? 0)}</div></div>
       <div class="stat"><div class="stat-label">Active Days</div><div class="stat-val">${escapeHtml(t.activeDays ?? 0)}</div></div>
@@ -503,6 +597,16 @@ export function renderHtml(edition) {
                  .join("")}</div>`
             : '<span class="empty">No domain data in this window.</span>'
         }
+        ${
+          directoryFootprint.length > 0
+            ? `<div class="dir-pills" aria-label="Directory Footprint">${directoryFootprint
+                .map(
+                  (d) =>
+                    `<span class="dir-pill">${escapeHtml(d.dir)} ${escapeHtml(d.pct)}%</span>`
+                )
+                .join("")}</div>`
+            : ""
+        }
       </div>
     </section>
 
@@ -512,6 +616,15 @@ export function renderHtml(edition) {
         <h2>${escapeHtml(lead.headline || "Engineering Dispatch")}</h2>
         <p class="subhead">${escapeHtml(lead.subhead || "")}</p>
         ${paragraphs}
+        ${
+          pullQuote
+            ? `<blockquote class="pull-quote">“${escapeHtml(
+                pullQuote.text
+              )}”<footer>— <span class="mono">${escapeHtml(pullQuote.sha)}</span> · ${escapeHtml(
+                pullQuote.repo
+              )}</footer></blockquote>`
+            : ""
+        }
         ${
           edition.editorNote
             ? `<div class="editor-note"><strong>Editor's Note:</strong> ${escapeHtml(
@@ -528,6 +641,28 @@ export function renderHtml(edition) {
         </ul>
       </aside>
     </section>
+
+    ${
+      briefs.length > 0
+        ? `<section class="briefs-section" aria-label="Engineering Briefs">
+      <h3>Engineering Briefs</h3>
+      <div class="briefs-grid">
+        ${briefs
+          .map(
+            (b) => `<article class="brief-card">
+          <h4><a href="${escapeHtml(b.repoUrl)}" target="_blank" rel="noreferrer">${escapeHtml(
+              b.shortName
+            )}</a> <span class="mono">(${escapeHtml(b.commits)}c · +${escapeHtml(
+              b.additions
+            )}/-${escapeHtml(b.deletions)})</span></h4>
+          <p>${escapeHtml(b.summary)}</p>
+        </article>`
+          )
+          .join("")}
+      </div>
+    </section>`
+        : ""
+    }
 
     <section class="ledger-section">
       <div class="ledger-header">
@@ -597,6 +732,28 @@ export function renderHtml(edition) {
         repoSelect.addEventListener("change", () => {
           activeRepo = repoSelect.value;
           applyFilters();
+        });
+      }
+
+      const themeBtn = document.getElementById("themeToggle");
+      const root = document.documentElement;
+      const savedTheme = localStorage.getItem("daily-theme");
+      if (savedTheme === "night") {
+        root.setAttribute("data-theme", "night");
+        if (themeBtn) themeBtn.textContent = "Paper";
+      }
+      if (themeBtn) {
+        themeBtn.addEventListener("click", () => {
+          const isNight = root.getAttribute("data-theme") === "night";
+          if (isNight) {
+            root.removeAttribute("data-theme");
+            localStorage.setItem("daily-theme", "paper");
+            themeBtn.textContent = "Night Ink";
+          } else {
+            root.setAttribute("data-theme", "night");
+            localStorage.setItem("daily-theme", "night");
+            themeBtn.textContent = "Paper";
+          }
         });
       }
     })();

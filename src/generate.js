@@ -5,6 +5,7 @@ import { collectGitHubData } from "./github.js";
 import { analyzeGitHubData } from "./analyze.js";
 import { polishFactsheet } from "./polish.js";
 import { renderHtml } from "./renderHtml.js";
+import { renderFeed } from "./renderFeed.js";
 
 /**
  * Parse CLI flags (--no-ai, --days=7, --out=dist, --username=KhannaSparsh0001).
@@ -43,7 +44,7 @@ export function parseCliArgs(argv) {
  * @param {any} factsheet
  * @param {{ mode: string, copy: any }} polishResult
  */
-export function buildEdition(factsheet, polishResult) {
+export function buildEdition(factsheet, polishResult, deltas = null) {
   const lead = factsheet.leadWorkstream;
   const copy = polishResult.copy;
 
@@ -53,9 +54,13 @@ export function buildEdition(factsheet, polishResult) {
     mode: polishResult.mode,
     username: factsheet.username,
     telemetry: factsheet.telemetry,
+    deltas,
     signals: factsheet.signals || {},
     dailyActivity: factsheet.dailyActivity || [],
     domainBreakdown: factsheet.domainBreakdown || [],
+    directoryFootprint: factsheet.directoryFootprint || [],
+    pullQuote: factsheet.pullQuote || null,
+    briefs: factsheet.briefs || [],
     wireItems: factsheet.wireItems,
     leadStory: {
       repo: lead ? lead.repo : "",
@@ -120,6 +125,31 @@ export function writeArchive(outDir, edition) {
   return merged;
 }
 
+/**
+ * Compute week-over-week commit delta against the most recent prior archived issue.
+ * @param {string} outDir
+ * @param {any} factsheet
+ */
+export function computeArchiveDeltas(outDir, factsheet) {
+  const indexPath = resolve(outDir, "archive", "index.json");
+  if (!existsSync(indexPath)) return null;
+
+  try {
+    const entries = JSON.parse(readFileSync(indexPath, "utf8"));
+    if (!Array.isArray(entries)) return null;
+    const todayKey = (factsheet.generatedAt || new Date().toISOString()).slice(0, 10);
+    const prev = entries.find((item) => item && item.date && item.date !== todayKey);
+    if (!prev) return null;
+
+    return {
+      previousDate: prev.date,
+      commitDelta: (factsheet.telemetry?.commits ?? 0) - (prev.commits ?? 0),
+    };
+  } catch {
+    return null;
+  }
+}
+
 async function main() {
   loadEnv();
   const args = parseCliArgs(process.argv.slice(2));
@@ -133,14 +163,18 @@ async function main() {
 
   const factsheet = analyzeGitHubData(rawData);
   const polishResult = await polishFactsheet(factsheet, { noAi: args.noAi });
-  const edition = buildEdition(factsheet, polishResult);
-  const html = renderHtml(edition);
+  const deltas = computeArchiveDeltas(outDir, factsheet);
+  const edition = buildEdition(factsheet, polishResult, deltas);
 
   mkdirSync(outDir, { recursive: true });
+  const archiveIndex = writeArchive(outDir, edition);
+  const html = renderHtml(edition);
+  const feedXml = renderFeed(edition, archiveIndex);
+
   writeFileSync(resolve(outDir, "factsheet.json"), JSON.stringify(factsheet, null, 2), "utf8");
   writeFileSync(resolve(outDir, "edition.json"), JSON.stringify(edition, null, 2), "utf8");
   writeFileSync(resolve(outDir, "index.html"), html, "utf8");
-  writeArchive(outDir, edition);
+  writeFileSync(resolve(outDir, "feed.xml"), feedXml, "utf8");
 
   console.info(
     `[daily] Generated ${edition.mode} edition (${edition.telemetry.commits} commits) in ${outDir}`

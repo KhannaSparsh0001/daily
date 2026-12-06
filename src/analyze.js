@@ -434,6 +434,89 @@ export function computeDomainBreakdown(ledger = []) {
 }
 
 /**
+ * Group touched files by top-level directory to show architectural footprint.
+ * @param {Array<any>} commits
+ */
+export function computeDirectoryFootprint(commits = []) {
+  const fileSet = new Set();
+  for (const commit of commits) {
+    for (const file of commit.files || []) {
+      if (file.filename) fileSet.add(file.filename);
+    }
+  }
+  if (fileSet.size === 0) return [];
+
+  const counts = new Map();
+  for (const filename of fileSet) {
+    const slashIdx = filename.indexOf("/");
+    const dir = slashIdx > 0 ? `${filename.slice(0, slashIdx)}/` : "(root)";
+    counts.set(dir, (counts.get(dir) || 0) + 1);
+  }
+
+  return Array.from(counts.entries())
+    .map(([dir, files]) => ({
+      dir,
+      files,
+      pct: Math.round((files / fileSet.size) * 100),
+    }))
+    .sort((a, b) => b.files - a.files)
+    .slice(0, 6);
+}
+
+/**
+ * Extract the most descriptive commit body (or longest non-generic headline) as a pull-quote.
+ * @param {Array<any>} commits
+ */
+export function extractPullQuote(commits = []) {
+  let best = null;
+  let bestScore = 0;
+
+  for (const commit of commits) {
+    const body = (commit.body || "").trim();
+    const headline = (commit.headline || "").trim();
+    const isGeneric = GENERIC_HEADLINE_RE.test(headline);
+
+    const candidateText = body || (!isGeneric ? headline : "");
+    if (!candidateText) continue;
+
+    // Prefer commits with an explicit multi-line body, then longer descriptive messages.
+    const score = (body ? 1000 : 0) + candidateText.length;
+    if (score > bestScore) {
+      bestScore = score;
+      best = {
+        sha: commit.shortSha || commit.sha.slice(0, 7),
+        repo: commit.repo,
+        text: candidateText.split(/\r?\n/)[0].slice(0, 220),
+        date: commit.authorDate || null,
+      };
+    }
+  }
+
+  return best;
+}
+
+/**
+ * Build secondary dispatches ("Engineering Briefs") for runner-up workstreams.
+ * @param {Array<any>} workstreams
+ */
+function buildBriefs(workstreams = []) {
+  return workstreams.slice(1, 3).map((ws) => ({
+    repo: ws.repo,
+    shortName: ws.shortName,
+    repoUrl: ws.repoUrl,
+    domain: ws.primaryDomain,
+    commits: ws.commitCount,
+    additions: ws.additions,
+    deletions: ws.deletions,
+    filesChanged: ws.filesChanged,
+    summary:
+      ws.highlights[0] ||
+      `Updated ${ws.filesChanged} file${ws.filesChanged === 1 ? "" : "s"} in ${ws.primaryDomain}.`,
+    highlights: ws.highlights.slice(0, 3),
+  }));
+}
+
+/**
  * Transform raw GitHub data into a 100% factual factsheet with baseline prose.
  * @param {any} rawData
  */
@@ -512,6 +595,9 @@ export function analyzeGitHubData(rawData) {
   const generatedAt = rawData.fetchedAt || new Date().toISOString();
   const dailyActivity = computeDailyActivity(commits, days, generatedAt);
   const domainBreakdown = computeDomainBreakdown(ledger);
+  const directoryFootprint = computeDirectoryFootprint(commits);
+  const pullQuote = extractPullQuote(commits);
+  const briefs = buildBriefs(workstreams);
 
   return {
     generatedAt,
@@ -522,6 +608,9 @@ export function analyzeGitHubData(rawData) {
     signals,
     dailyActivity,
     domainBreakdown,
+    directoryFootprint,
+    pullQuote,
+    briefs,
     leadWorkstream,
     workstreams,
     wireItems,
