@@ -9,6 +9,8 @@
 ![node:test](https://img.shields.io/badge/Tests-node%3Atest-22c55e?style=flat-square)
 ![AI Polish Optional](https://img.shields.io/badge/AI%20Polish-Optional-8b5cf6?style=flat-square)
 </div>
+</br>
+<br>
 
 **A deterministic GitHub broadsheet generator.**  
 Real commits and diff stats in — a zero-bloat engineering newspaper (`edition.json` + standalone `index.html`) out.
