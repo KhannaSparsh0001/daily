@@ -1,0 +1,52 @@
+name: Newsroom Dispatch / Edit
+description: Add off-GitHub news or exclude repos/commits from The Daily Commit
+title: "[NEWSROOM] "
+labels: ["newsroom"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form to add manual dispatches or suppress repos/commits from `daily`.
+  - type: dropdown
+    id: action
+    attributes:
+      label: Action
+      description: Choose whether to add/remove a manual dispatch or exclude a repo/commit.
+      options:
+        - add-news
+        - exclude-repo
+        - exclude-commit
+        - remove-news
+    validations:
+      required: true
+  - type: dropdown
+    id: tag
+    attributes:
+      label: Tag
+      description: Category badge (used for add-news).
+      options:
+        - OFFLINE
+        - PRIVATE
+        - MILESTONE
+        - NOTE
+      default: 0
+  - type: input
+    id: target
+    attributes:
+      label: Title or Target
+      description: Headline (for add-news/remove-news), repo name (e.g. KhannaSparsh0001/repo), or commit SHA (for exclude-commit).
+      placeholder: Built local backtester v2
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: Date
+      description: Optional YYYY-MM-DD date (defaults to issue creation date).
+      placeholder: "2026-12-08"
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: 1-2 factual sentences (used for add-news).
+      placeholder: Benchmarked 10k ticks locally before public release.
