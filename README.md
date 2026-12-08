@@ -35,20 +35,31 @@ Most "GitHub activity summaries" either scrape `/events/public` (which silently 
 ## Pipeline
 
 ```text
-GitHub REST API
+GitHub REST API + newsroom.json
    │
    ▼
 src/github.js       ──► Fetches active repos, authored commits, & top 20 commit diffs
    │
    ▼
-src/analyze.js      ──► Classifies commits, clusters workstreams, scores lead story
-   │                    Produces 100% factual factsheet.json + baseline prose
+src/analyze.js      ──► Applies newsroom exclusions, classifies commits, computes signals,
+   │                    charts, pull-quote, briefs, & Desk Notes → factsheet.json
    ▼
 src/polish.js       ──► Optional OpenAI-compatible polish (strictly grounded, or --no-ai)
    │
    ▼
-src/renderHtml.js   ──► Renders standalone broadsheet index.html + edition.json
+src/renderHtml.js   ──► Standalone mobile-ready broadsheet index.html + Night Ink + Print CSS
+src/renderFeed.js   ──► RSS 2.0 feed (dist/feed.xml) & dated issue archive (dist/archive/)
 ```
+
+---
+
+## Features
+
+- **Engineering Signals:** Peak coding hour (`UTC`), cadence label (`Night Owl`, `Early Bird`, etc.), `buildMode` (`Net New Build` vs `Refactor & Cleanup`), file hotspot, and heavy-lifter commit.
+- **Visual Broadsheet:** 7-day commit cadence bar chart, domain breakdown bar, directory footprint pills, pull-quote callout, runner-up **Engineering Briefs**, and interactive type/repo ledger filters.
+- **Mobile, Night Ink & Print Ready:** Responsive stacked ledger cards below `640px`, persisted **Night Ink / Paper** theme toggle, and `@media print` PDF layout.
+- **Issue Archive & RSS:** Dated snapshots (`dist/archive/YYYY-MM-DD.json`), week-over-week commit deltas, and `dist/feed.xml`.
+- **Issue-Driven Newsroom CMS:** Open a GitHub Issue using `.github/ISSUE_TEMPLATE/newsroom.yml` (`add-news`, `remove-news`, `exclude-repo`, `exclude-commit`) and the bot updates `newsroom.json`, rebuilds `dist/`, deploys to Pages, and closes the issue.
 
 ---
 
@@ -109,13 +120,14 @@ cp .env.example .env
 
 ## Output Artifacts
 
-Every run writes three files to `dist/` (or `--out=<dir>`):
+Every run writes to `dist/` (or `--out=<dir>`):
 
-- **`factsheet.json`** — Raw deterministic metrics, clustered workstreams, impact scores, and baseline copy for inspection/debugging.
-- **`edition.json`** — Clean newspaper payload ready for portfolio consumption (`me/newspaper.html`):
+- **`factsheet.json`** — Raw deterministic metrics, clustered workstreams, signals, and baseline copy.
+- **`edition.json`** — Final newspaper payload ready for portfolio consumption (`me/newspaper.html`):
   ```json
   {
     "generatedAt": "2026-12-05T19:37:44.001Z",
+    "windowDays": 7,
     "mode": "deterministic",
     "username": "KhannaSparsh0001",
     "telemetry": {
@@ -126,6 +138,14 @@ Every run writes three files to `dist/` (or `--out=<dir>`):
       "activeDays": 2,
       "topLanguage": "Rust"
     },
+    "deltas": { "previousDate": "2026-12-04", "commitDelta": 4 },
+    "signals": {},
+    "dailyActivity": [],
+    "domainBreakdown": [],
+    "directoryFootprint": [],
+    "pullQuote": null,
+    "briefs": [],
+    "manualDispatches": [],
     "wireItems": [],
     "leadStory": { "repo": "", "repoUrl": "", "headline": "", "subhead": "", "paragraphs": [], "stats": {} },
     "editorNote": "",
@@ -133,7 +153,20 @@ Every run writes three files to `dist/` (or `--out=<dir>`):
     "topRepos": []
   }
   ```
-- **`index.html`** — Standalone, dependency-free broadsheet HTML preview.
+- **`index.html`** — Standalone, mobile-responsive broadsheet HTML preview.
+- **`feed.xml`** — RSS 2.0 feed of the latest and archived dispatches.
+- **`archive/`** — Dated snapshots (`YYYY-MM-DD.json`) and `index.json` (up to 52 issues).
+
+---
+
+## GitHub Actions Automation
+
+Two workflows are included under `.github/workflows/`:
+
+1. **`daily.yml`** — Runs `npm test` + `npm run generate` daily at `01:00 IST` (`19:30 UTC`), on manual `workflow_dispatch`, or on pushes to `src/**` / `newsroom.json`, then deploys `dist/` to **GitHub Pages**.
+2. **`newsroom.yml`** — Triggers on `newsroom`-labeled issues authored by `KhannaSparsh0001`, updates `newsroom.json` via `src/newsroom.js`, commits/pushes, rebuilds & deploys `dist/`, and closes the issue.
+
+Enable **Settings → Pages → Source: GitHub Actions** (and optionally add `AI_API_KEY` in **Settings → Secrets and variables → Actions**).
 
 ---
 
@@ -141,17 +174,27 @@ Every run writes three files to `dist/` (or `--out=<dir>`):
 
 ```text
 daily/
+├── .github/
+│   ├── ISSUE_TEMPLATE/
+│   │   └── newsroom.yml   # Structured Newsroom Issue Form
+│   └── workflows/
+│       ├── daily.yml      # Scheduled build & GitHub Pages deploy
+│       └── newsroom.yml   # Issue-driven CMS bot
 ├── src/
-│   ├── env.js          # Zero-dependency .env loader
-│   ├── github.js       # GitHub REST API collector (repos, commits, diff stats)
-│   ├── analyze.js      # Deterministic classifier, workstream clusterer, & baseline copy
-│   ├── polish.js       # Optional strictly-grounded AI prose polish + fallback
-│   ├── renderHtml.js   # Standalone broadsheet HTML renderer
-│   └── generate.js     # CLI entrypoint & pipeline orchestrator
+│   ├── env.js             # Zero-dependency .env loader
+│   ├── github.js          # GitHub REST API collector (repos, commits, diff stats)
+│   ├── analyze.js         # Deterministic classifier, signals, charts, & baseline copy
+│   ├── newsroom.js        # Issue Form parser & newsroom.json state updater
+│   ├── polish.js          # Optional strictly-grounded AI prose polish + fallback
+│   ├── renderHtml.js      # Mobile-ready broadsheet HTML renderer (Night Ink + Print)
+│   ├── renderFeed.js      # RSS 2.0 feed generator
+│   └── generate.js        # CLI entrypoint, archive writer, & pipeline orchestrator
 ├── test/
 │   ├── analyze.test.js
+│   ├── newsroom.test.js
 │   ├── polish.test.js
 │   └── renderHtml.test.js
+├── newsroom.json
 ├── .env.example
 └── package.json
 ```
