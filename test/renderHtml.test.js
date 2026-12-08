@@ -63,6 +63,13 @@ test("buildEdition and renderHtml produce valid standalone broadsheet HTML", () 
   assert.match(html, /data-label="Subject"/);
   assert.match(html, /pull-quote/);
 
+  const withNotes = renderHtml({
+    ...edition,
+    manualDispatches: [{ date: "2026-12-08", tag: "PRIVATE", title: "Desk Note", summary: "Local run." }],
+  });
+  assert.match(withNotes, /Desk Notes/);
+  assert.match(withNotes, /Desk Note/);
+
   const xml = renderFeed(edition);
   assert.match(xml, /<rss version="2\.0">/);
   assert.match(xml, /<title>The Daily Commit/);

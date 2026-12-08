@@ -167,3 +167,63 @@ test("analyzeGitHubData produces valid fallback copy when there are zero commits
   assert.match(factsheet.baseline.leadHeadline, /Quiet 7-Day Window/i);
   assert.equal(factsheet.baseline.leadParagraphs.length, 2);
 });
+
+test("analyzeGitHubData applies newsroom exclusions and includes recent manual dispatches", () => {
+  const factsheet = analyzeGitHubData(
+    {
+      username: "KhannaSparsh0001",
+      days: 7,
+      fetchedAt: "2026-12-08T12:00:00.000Z",
+      publicRepos: 5,
+      activeRepos: [],
+      exchangeRepos: [
+        { name: "scratch", fullName: "KhannaSparsh0001/scratch", url: "#", pushedAt: "2026-12-08" },
+        { name: "daily", fullName: "KhannaSparsh0001/daily", url: "#", pushedAt: "2026-12-08" },
+      ],
+      commits: [
+        {
+          sha: "1111aaaa2222bbbb",
+          shortSha: "1111aaa",
+          repo: "KhannaSparsh0001/scratch",
+          authorDate: "2026-12-08T10:00:00.000Z",
+          headline: "wip: noisy commit",
+          stats: { additions: 5, deletions: 1, total: 6 },
+          files: [],
+        },
+        {
+          sha: "2222cccc3333dddd",
+          shortSha: "2222ccc",
+          repo: "KhannaSparsh0001/daily",
+          authorDate: "2026-12-08T11:00:00.000Z",
+          headline: "feat: hide this sha",
+          stats: { additions: 10, deletions: 2, total: 12 },
+          files: [],
+        },
+        {
+          sha: "3333eeee4444ffff",
+          shortSha: "3333eee",
+          repo: "KhannaSparsh0001/daily",
+          authorDate: "2026-12-08T12:00:00.000Z",
+          headline: "feat: keep this commit",
+          stats: { additions: 25, deletions: 3, total: 28 },
+          files: [{ filename: "src/newsroom.js" }],
+        },
+      ],
+    },
+    {
+      excludedRepos: ["KhannaSparsh0001/scratch"],
+      excludedShas: ["2222ccc"],
+      dispatches: [
+        { date: "2026-12-08", tag: "PRIVATE", title: "Local benchmark", summary: "Ran 10k ticks." },
+        { date: "2026-11-01", tag: "OLD", title: "Stale item", summary: "Outside 7d window." },
+      ],
+    }
+  );
+
+  assert.equal(factsheet.telemetry.commits, 1);
+  assert.equal(factsheet.ledger[0].sha, "3333eee");
+  assert.equal(factsheet.topRepos.length, 1);
+  assert.equal(factsheet.topRepos[0].name, "daily");
+  assert.equal(factsheet.manualDispatches.length, 1);
+  assert.equal(factsheet.manualDispatches[0].title, "Local benchmark");
+});

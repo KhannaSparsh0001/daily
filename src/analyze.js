@@ -519,12 +519,44 @@ function buildBriefs(workstreams = []) {
 /**
  * Transform raw GitHub data into a 100% factual factsheet with baseline prose.
  * @param {any} rawData
+ * @param {{ dispatches?: Array<any>, excludedRepos?: Array<string>, excludedShas?: Array<string> }} [newsroomState]
  */
-export function analyzeGitHubData(rawData) {
-  const commits = rawData.commits || [];
-  const activeRepos = rawData.activeRepos || [];
-  const exchangeRepos = rawData.exchangeRepos || [];
+export function analyzeGitHubData(rawData, newsroomState = {}) {
+  const excludedRepos = new Set(
+    (newsroomState.excludedRepos || []).map((r) => String(r).toLowerCase())
+  );
+  const excludedShas = (newsroomState.excludedShas || []).map((s) => String(s).toLowerCase());
   const days = rawData.days || 7;
+  const generatedAt = rawData.fetchedAt || new Date().toISOString();
+  const windowStartMs = new Date(generatedAt).getTime() - days * 24 * 60 * 60 * 1000;
+
+  const isExcludedRepo = (fullName = "") => {
+    const lower = fullName.toLowerCase();
+    const shortName = lower.includes("/") ? lower.split("/")[1] : lower;
+    return excludedRepos.has(lower) || excludedRepos.has(shortName);
+  };
+
+  const isExcludedSha = (commit) => {
+    const sha = (commit.sha || "").toLowerCase();
+    const shortSha = (commit.shortSha || "").toLowerCase();
+    return excludedShas.some(
+      (ex) => (sha && sha.startsWith(ex)) || (shortSha && shortSha.startsWith(ex))
+    );
+  };
+
+  const commits = (rawData.commits || []).filter(
+    (c) => !isExcludedRepo(c.repo) && !isExcludedSha(c)
+  );
+  const activeRepos = (rawData.activeRepos || []).filter((r) => !isExcludedRepo(r.fullName));
+  const exchangeRepos = (rawData.exchangeRepos || []).filter((r) => !isExcludedRepo(r.fullName));
+
+  const manualDispatches = (newsroomState.dispatches || [])
+    .filter((d) => {
+      if (!d || !d.date) return true;
+      const ms = new Date(`${d.date}T23:59:59.999Z`).getTime();
+      return Number.isNaN(ms) || ms >= windowStartMs;
+    })
+    .slice(0, 10);
 
   const workstreams = buildWorkstreams(commits, activeRepos);
   const leadWorkstream = workstreams[0] || null;
@@ -592,7 +624,6 @@ export function analyzeGitHubData(rawData) {
   }));
 
   const signals = computeSignals(commits, telemetry);
-  const generatedAt = rawData.fetchedAt || new Date().toISOString();
   const dailyActivity = computeDailyActivity(commits, days, generatedAt);
   const domainBreakdown = computeDomainBreakdown(ledger);
   const directoryFootprint = computeDirectoryFootprint(commits);
@@ -611,6 +642,7 @@ export function analyzeGitHubData(rawData) {
     directoryFootprint,
     pullQuote,
     briefs,
+    manualDispatches,
     leadWorkstream,
     workstreams,
     wireItems,

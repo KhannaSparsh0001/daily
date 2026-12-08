@@ -6,6 +6,7 @@ import { analyzeGitHubData } from "./analyze.js";
 import { polishFactsheet } from "./polish.js";
 import { renderHtml } from "./renderHtml.js";
 import { renderFeed } from "./renderFeed.js";
+import { loadNewsroomState } from "./newsroom.js";
 
 /**
  * Parse CLI flags (--no-ai, --days=7, --out=dist, --username=KhannaSparsh0001).
@@ -61,6 +62,7 @@ export function buildEdition(factsheet, polishResult, deltas = null) {
     directoryFootprint: factsheet.directoryFootprint || [],
     pullQuote: factsheet.pullQuote || null,
     briefs: factsheet.briefs || [],
+    manualDispatches: factsheet.manualDispatches || [],
     wireItems: factsheet.wireItems,
     leadStory: {
       repo: lead ? lead.repo : "",
@@ -161,7 +163,8 @@ async function main() {
     days: args.days,
   });
 
-  const factsheet = analyzeGitHubData(rawData);
+  const newsroomState = loadNewsroomState();
+  const factsheet = analyzeGitHubData(rawData, newsroomState);
   const polishResult = await polishFactsheet(factsheet, { noAi: args.noAi });
   const deltas = computeArchiveDeltas(outDir, factsheet);
   const edition = buildEdition(factsheet, polishResult, deltas);

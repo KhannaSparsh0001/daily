@@ -43,6 +43,7 @@ export function renderHtml(edition) {
   const directoryFootprint = edition.directoryFootprint || [];
   const pullQuote = edition.pullQuote || null;
   const briefs = edition.briefs || [];
+  const manualDispatches = edition.manualDispatches || [];
   const lead = edition.leadStory || {};
   const deltaBadge =
     d && typeof d.commitDelta === "number"
@@ -726,6 +727,28 @@ export function renderHtml(edition) {
               b.additions
             )}/-${escapeHtml(b.deletions)})</span></h4>
           <p>${escapeHtml(b.summary)}</p>
+        </article>`
+          )
+          .join("")}
+      </div>
+    </section>`
+        : ""
+    }
+
+    ${
+      manualDispatches.length > 0
+        ? `<section class="briefs-section" aria-label="Desk Notes">
+      <h3>Desk Notes</h3>
+      <div class="briefs-grid">
+        ${manualDispatches
+          .map(
+            (item) => `<article class="brief-card">
+          <h4><span class="badge">${escapeHtml(item.tag || "NOTE")}</span> ${escapeHtml(
+              item.title
+            )}</h4>
+          <p>${escapeHtml(item.summary || "")} <span class="mono">(${escapeHtml(
+              item.date || ""
+            )})</span></p>
         </article>`
           )
           .join("")}
