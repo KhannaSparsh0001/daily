@@ -192,6 +192,8 @@ Benchmarked 10k ticks locally before public release.
 | `exclude-repo` | Repo name (`KhannaSparsh0001/repo`) | Hides repo from telemetry, lead story, ledger, & exchange |
 | `exclude-commit` | Commit SHA (short or full) | Hides specific commit from analysis & ledger |
 
+> Ready-to-paste examples for every action are in [`newsroom_issues_samples/`](./newsroom_issues_samples/).
+
 ---
 
 ## GitHub Actions Automation
@@ -230,6 +232,7 @@ daily/
 │   ├── newsroom.test.js
 │   ├── polish.test.js
 │   └── renderHtml.test.js
+├── newsroom_issues_samples/ # Ready-to-paste sample issue templates
 ├── newsroom.json
 ├── .env.example
 └── package.json
