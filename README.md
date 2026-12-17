@@ -159,14 +159,50 @@ Every run writes to `dist/` (or `--out=<dir>`):
 
 ---
 
+## Adding Custom News (Newsroom Issue Template)
+
+To publish off-GitHub/private updates (**Desk Notes**) or suppress noisy repos/commits, open a GitHub Issue using the **Newsroom Dispatch / Edit** form (`.github/ISSUE_TEMPLATE/newsroom.yml` — auto-labeled `newsroom`), or paste this exact template:
+
+```markdown
+### Action
+
+add-news
+
+### Tag
+
+PRIVATE
+
+### Title or Target
+
+Built local backtester v2
+
+### Date
+
+2026-12-18
+
+### Summary
+
+Benchmarked 10k ticks locally before public release.
+```
+
+| Action | `Title or Target` value | Effect |
+| :--- | :--- | :--- |
+| `add-news` | Headline for **Desk Notes** | Adds entry to `newsroom.json` & renders in `Desk Notes` |
+| `remove-news` | Existing headline or `issue-<n>` | Removes matching dispatch from `newsroom.json` |
+| `exclude-repo` | Repo name (`KhannaSparsh0001/repo`) | Hides repo from telemetry, lead story, ledger, & exchange |
+| `exclude-commit` | Commit SHA (short or full) | Hides specific commit from analysis & ledger |
+
+---
+
 ## GitHub Actions Automation
 
 Two workflows are included under `.github/workflows/`:
 
-1. **`daily.yml`** — Runs `npm test` + `npm run generate` daily at `01:00 IST` (`19:30 UTC`), on manual `workflow_dispatch`, or on pushes to `src/**` / `newsroom.json`, then deploys `dist/` to **GitHub Pages**.
-2. **`newsroom.yml`** — Triggers on `newsroom`-labeled issues authored by `KhannaSparsh0001`, updates `newsroom.json` via `src/newsroom.js`, commits/pushes, rebuilds & deploys `dist/`, and closes the issue.
+1. **`daily.yml`** — Runs `npm test` + `npm run generate` daily at `01:00 IST` (`19:30 UTC`), on manual `workflow_dispatch`, or on pushes to `src/**` / `newsroom.json`, then commits `dist/` to `main`.
+2. **`newsroom.yml`** — Triggers on `newsroom`-labeled issues authored by `KhannaSparsh0001`, updates `newsroom.json` via `src/newsroom.js`, rebuilds `dist/`, commits & pushes to `main`, and closes the issue.
 
-Enable **Settings → Pages → Source: GitHub Actions** (and optionally add `AI_API_KEY` in **Settings → Secrets and variables → Actions**).
+Optionally add `AI_API_KEY` in **Settings → Secrets and variables → Actions** for AI polish. Live JSON feed:
+`https://raw.githubusercontent.com/KhannaSparsh0001/daily/main/dist/edition.json`
 
 ---
 
@@ -178,7 +214,7 @@ daily/
 │   ├── ISSUE_TEMPLATE/
 │   │   └── newsroom.yml   # Structured Newsroom Issue Form
 │   └── workflows/
-│       ├── daily.yml      # Scheduled build & GitHub Pages deploy
+│       ├── daily.yml      # Scheduled build & dist/ commit to main
 │       └── newsroom.yml   # Issue-driven CMS bot
 ├── src/
 │   ├── env.js             # Zero-dependency .env loader
