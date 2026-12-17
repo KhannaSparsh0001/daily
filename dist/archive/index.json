@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-17",
+    "path": "archive/2026-12-17.json",
+    "headline": "yantradesk Advances documentation Across 7 Commits",
+    "commits": 14,
+    "mode": "deterministic"
+  },
+  {
     "date": "2026-12-06",
     "path": "archive/2026-12-06.json",
     "headline": "daily Ships JavaScript/TypeScript Across 13 Commits",

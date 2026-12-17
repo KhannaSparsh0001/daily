@@ -277,6 +277,71 @@
       .sheet { border-color: #000; }
       a { text-decoration: none; }
     }
+    @media (max-width: 640px) {
+      body { padding: 14px 12px 36px; }
+      .sheet { padding: 12px 0; }
+      .theme-toggle {
+        position: static;
+        display: inline-block;
+        margin-top: 10px;
+        min-height: 36px;
+        padding: 6px 12px;
+      }
+      .telemetry {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+      }
+      .signals-bar {
+        grid-template-columns: 1fr;
+        gap: 10px;
+      }
+      .stat, .signal-item {
+        border-right: none;
+        padding-right: 0;
+        border-bottom: 1px solid var(--rule);
+        padding-bottom: 8px;
+        overflow-wrap: anywhere;
+      }
+      .stat:last-child, .signal-item:last-child { border-bottom: none; padding-bottom: 0; }
+      .filter-btn, .filter-select {
+        min-height: 36px;
+        padding: 6px 10px;
+      }
+      .filter-select { width: 100%; }
+      .table-wrap table, .table-wrap tbody, .table-wrap tr, .table-wrap td {
+        display: block;
+        width: 100%;
+      }
+      .table-wrap thead { display: none; }
+      .table-wrap tr {
+        border-bottom: 2px solid var(--rule);
+        padding: 10px 0;
+      }
+      .table-wrap td {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 12px;
+        border-bottom: none;
+        padding: 3px 0;
+        text-align: right;
+        overflow-wrap: anywhere;
+      }
+      .table-wrap td::before {
+        content: attr(data-label);
+        font-family: ui-monospace, monospace;
+        font-size: 0.72rem;
+        text-transform: uppercase;
+        color: var(--muted);
+        flex-shrink: 0;
+        text-align: left;
+      }
+      .table-wrap td.empty {
+        display: block;
+        text-align: left;
+      }
+      .table-wrap td.empty::before { content: none; }
+    }
     .wire-sep { margin: 0 10px; color: var(--accent); }
     .main-grid {
       display: grid;
@@ -346,6 +411,11 @@
     }
     .repo-meta { font-size: 0.76rem; color: var(--muted); }
     .ledger-section { padding-top: 18px; }
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+    }
     table {
       width: 100%;
       border-collapse: collapse;
@@ -384,40 +454,40 @@
       <button type="button" class="theme-toggle" id="themeToggle">Night Ink</button>
     </header>
     <div class="meta-bar">
-      <span>VOL. I · ISSUE: Dec 6, 2026</span>
+      <span>VOL. I · ISSUE: Dec 17, 2026</span>
       <span>WINDOW: 7D · @KhannaSparsh0001</span>
       <span>MODE: deterministic</span>
     </div>
 
     <section class="telemetry" aria-label="Engineering Telemetry">
       <div class="stat"><div class="stat-label">Public Repos</div><div class="stat-val">90</div></div>
-      <div class="stat"><div class="stat-label">Commits</div><div class="stat-val">20</div></div>
-      <div class="stat"><div class="stat-label">Lines Added</div><div class="stat-val">+10363</div></div>
-      <div class="stat"><div class="stat-label">Lines Removed</div><div class="stat-val">-1127</div></div>
-      <div class="stat"><div class="stat-label">Active Days</div><div class="stat-val">2</div></div>
-      <div class="stat"><div class="stat-label">Top Language</div><div class="stat-val">JavaScript</div></div>
+      <div class="stat"><div class="stat-label">Commits</div><div class="stat-val">14<span class="delta">▼ -6 vs 2026-12-06</span></div></div>
+      <div class="stat"><div class="stat-label">Lines Added</div><div class="stat-val">+3691</div></div>
+      <div class="stat"><div class="stat-label">Lines Removed</div><div class="stat-val">-908</div></div>
+      <div class="stat"><div class="stat-label">Active Days</div><div class="stat-val">4</div></div>
+      <div class="stat"><div class="stat-label">Top Language</div><div class="stat-val">Rust</div></div>
     </section>
 
     <section class="wire" aria-label="Wire Ticker">
-      <strong>WIRE:</strong> <span class="wire-item"><strong>daily</strong>: add archive deltas, engineering briefs, directory footprint, pull-quote, night mode, and RSS feed <span class="mono">(+3744/-42)</span></span><span class="wire-sep">•</span><span class="wire-item"><strong>yantradesk</strong>: use live WA Web version and optimize Baileys pairing <span class="mono">(+5900/-770)</span></span><span class="wire-sep">•</span><span class="wire-item"><strong>me</strong>: connect The Daily Khanna to daily/dist/edition.json <span class="mono">(+719/-315)</span></span>
+      <strong>WIRE:</strong> <span class="wire-item"><strong>yantradesk</strong>: Merge branch &#39;main&#39; of https://www.github.com/khannasparsh0001/yantradesk <span class="mono">(+909/-453)</span></span><span class="wire-sep">•</span><span class="wire-item"><strong>me</strong>: Implement COD Mobile ultra-minimal translucent controls for all FPS games <span class="mono">(+2617/-403)</span></span><span class="wire-sep">•</span><span class="wire-item"><strong>daily</strong>: add newsroom_issues_samples templates and link them in README.md <span class="mono">(+165/-52)</span></span>
     </section>
 
     <section class="signals-bar" aria-label="Engineering Signals">
       <div class="signal-item">
         <div class="stat-label">Cadence</div>
-        <div><strong>Early Bird</strong> <span class="mono">(07:00 UTC)</span></div>
+        <div><strong>Daytime Builder</strong> <span class="mono">(13:00 UTC)</span></div>
       </div>
       <div class="signal-item">
         <div class="stat-label">Build Mode</div>
-        <div><strong>Net New Build</strong> <span class="mono">(90% new)</span></div>
+        <div><strong>Net New Build</strong> <span class="mono">(80% new)</span></div>
       </div>
       <div class="signal-item">
         <div class="stat-label">File Hotspot</div>
-        <div class="mono">src/generate.js (5x)</div>
+        <div class="mono">README.md (3x)</div>
       </div>
       <div class="signal-item">
         <div class="stat-label">Heavy Lifter</div>
-        <div><span class="mono">6e2709f</span> upgrade Admin Console to shadcn/ui with 3-Way QC Matrix and Ticket Drawer <span class="mono">(+3818/-640)</span></div>
+        <div><span class="mono">ce95452</span> Implement COD Mobile ultra-minimal translucent controls for all FPS games <span class="mono">(+2122/-362)</span></div>
       </div>
     </section>
 
@@ -425,48 +495,48 @@
       <div class="chart-box">
         <h3>Daily Commit Cadence</h3>
         <div class="spark-bars">
-          <div class="spark-col" title="2026-11-30: 0 commits (+0/-0)">
+          <div class="spark-col" title="2026-12-11: 1 commits (+50/-23)">
+                      <div class="spark-bar " style="height: 14%"></div>
+                      <span class="spark-label">Fri</span>
+                    </div><div class="spark-col" title="2026-12-12: 7 commits (+909/-453)">
+                      <div class="spark-bar " style="height: 100%"></div>
+                      <span class="spark-label">Sat</span>
+                    </div><div class="spark-col" title="2026-12-13: 3 commits (+2567/-380)">
+                      <div class="spark-bar " style="height: 43%"></div>
+                      <span class="spark-label">Sun</span>
+                    </div><div class="spark-col" title="2026-12-14: 0 commits (+0/-0)">
                       <div class="spark-bar zero" style="height: 4%"></div>
                       <span class="spark-label">Mon</span>
-                    </div><div class="spark-col" title="2026-12-01: 0 commits (+0/-0)">
+                    </div><div class="spark-col" title="2026-12-15: 0 commits (+0/-0)">
                       <div class="spark-bar zero" style="height: 4%"></div>
                       <span class="spark-label">Tue</span>
-                    </div><div class="spark-col" title="2026-12-02: 0 commits (+0/-0)">
+                    </div><div class="spark-col" title="2026-12-16: 0 commits (+0/-0)">
                       <div class="spark-bar zero" style="height: 4%"></div>
                       <span class="spark-label">Wed</span>
-                    </div><div class="spark-col" title="2026-12-03: 0 commits (+0/-0)">
-                      <div class="spark-bar zero" style="height: 4%"></div>
+                    </div><div class="spark-col" title="2026-12-17: 3 commits (+165/-52)">
+                      <div class="spark-bar " style="height: 43%"></div>
                       <span class="spark-label">Thu</span>
-                    </div><div class="spark-col" title="2026-12-04: 0 commits (+0/-0)">
-                      <div class="spark-bar zero" style="height: 4%"></div>
-                      <span class="spark-label">Fri</span>
-                    </div><div class="spark-col" title="2026-12-05: 8 commits (+2264/-329)">
-                      <div class="spark-bar " style="height: 67%"></div>
-                      <span class="spark-label">Sat</span>
-                    </div><div class="spark-col" title="2026-12-06: 12 commits (+8099/-798)">
-                      <div class="spark-bar " style="height: 100%"></div>
-                      <span class="spark-label">Sun</span>
                     </div>
         </div>
       </div>
 
       <div class="chart-box">
         <h3>Domain Breakdown</h3>
-        <div class="domain-bar"><div style="width: 50%; background: #8b261d;" title="JavaScript/TypeScript: 50%"></div><div style="width: 25%; background: #2c4a52;" title="documentation: 25%"></div><div style="width: 20%; background: #5c6b45;" title="UI/frontend: 20%"></div><div style="width: 5%; background: #8a6236;" title="config/tooling: 5%"></div></div>
-               <div class="domain-legend"><span><span class="legend-dot" style="background: #8b261d;"></span>JavaScript/TypeScript (50%)</span><span><span class="legend-dot" style="background: #2c4a52;"></span>documentation (25%)</span><span><span class="legend-dot" style="background: #5c6b45;"></span>UI/frontend (20%)</span><span><span class="legend-dot" style="background: #8a6236;"></span>config/tooling (5%)</span></div>
-        <div class="dir-pills" aria-label="Directory Footprint"><span class="dir-pill">web/ 44%</span><span class="dir-pill">src/ 14%</span><span class="dir-pill">(root) 12%</span><span class="dir-pill">test/ 7%</span><span class="dir-pill">dist/ 7%</span><span class="dir-pill">bridge/ 5%</span></div>
+        <div class="domain-bar"><div style="width: 43%; background: #8b261d;" title="documentation: 43%"></div><div style="width: 21%; background: #2c4a52;" title="UI/frontend: 21%"></div><div style="width: 14%; background: #5c6b45;" title="JavaScript/TypeScript: 14%"></div><div style="width: 7%; background: #8a6236;" title="config/tooling: 7%"></div><div style="width: 7%; background: #4b3f5c;" title="general engineering: 7%"></div><div style="width: 7%; background: #5b554c;" title="Rust systems: 7%"></div></div>
+               <div class="domain-legend"><span><span class="legend-dot" style="background: #8b261d;"></span>documentation (43%)</span><span><span class="legend-dot" style="background: #2c4a52;"></span>UI/frontend (21%)</span><span><span class="legend-dot" style="background: #5c6b45;"></span>JavaScript/TypeScript (14%)</span><span><span class="legend-dot" style="background: #8a6236;"></span>config/tooling (7%)</span><span><span class="legend-dot" style="background: #4b3f5c;"></span>general engineering (7%)</span><span><span class="legend-dot" style="background: #5b554c;"></span>Rust systems (7%)</span></div>
+        <div class="dir-pills" aria-label="Directory Footprint"><span class="dir-pill">apps/ 23%</span><span class="dir-pill">(root) 16%</span><span class="dir-pill">newsroom_issues_samples/ 16%</span><span class="dir-pill">.github/ 6%</span><span class="dir-pill">docs/ 6%</span><span class="dir-pill">screenshots/ 6%</span></div>
       </div>
     </section>
 
     <section class="main-grid">
       <article class="lead">
-        <div class="kicker">Lead Story · KhannaSparsh0001/daily</div>
-        <h2>daily Ships JavaScript/TypeScript Across 13 Commits</h2>
-        <p class="subhead">13 commits modified 15 files (+3744/-42 lines) in KhannaSparsh0001/daily.</p>
-        <p>daily led engineering activity over the past 7 days with 13 commits touching 15 files (+3744 additions, -42 deletions). Key changes include add archive deltas, engineering briefs, directory footprint, pull-quote, night mode, and RSS feed; Improve formatting in README.md; removed the dist from gitignore for the deliverable files to be on repo.</p>
-          <p>Across the broader workspace, 20 total commits spanned 2 active days (+10363/-1127 lines), with parallel updates in yantradesk (5), me (2).</p>
-        <blockquote class="pull-quote">“- Implement commit classification in src/analyze.js using conventional prefixes, verb rules, and file extension domain mapping”<footer>— <span class="mono">e162dfa</span> · KhannaSparsh0001/daily</footer></blockquote>
-        <div class="editor-note"><strong>Editor's Note:</strong> Primary focus centered on daily (JavaScript/TypeScript), accounting for 65% of tracked commits.</div>
+        <div class="kicker">Lead Story · KhannaSparsh0001/yantradesk</div>
+        <h2>yantradesk Advances documentation Across 7 Commits</h2>
+        <p class="subhead">7 commits modified 11 files (+909/-453 lines) in KhannaSparsh0001/yantradesk.</p>
+        <p>yantradesk led engineering activity over the past 7 days with 7 commits touching 11 files (+909 additions, -453 deletions). Key changes include Merge branch &#39;main&#39; of https://www.github.com/khannasparsh0001/yantradesk; Add AMC contract sample for Amirtsar Cold Storage (CH-120 chiller); Rewrite role-based testing guide for real-world manual testing (zero scripts, actual WhatsApp).</p>
+          <p>Across the broader workspace, 14 total commits spanned 4 active days (+3691/-908 lines), with parallel updates in me (4), daily (3).</p>
+        <blockquote class="pull-quote">“- Redesigned DOOM, Wolf3D, and Quake with 90% transparent ghost-like controls”<footer>— <span class="mono">ce95452</span> · KhannaSparsh0001/me</footer></blockquote>
+        <div class="editor-note"><strong>Editor's Note:</strong> Primary focus centered on yantradesk (documentation), accounting for 50% of tracked commits.</div>
       </article>
 
       <aside class="sidebar">
@@ -479,15 +549,7 @@
             <span class="mono">JavaScript</span>
           </div>
           <p class="repo-desc">git actions workflow based local solution to actually power the daily khanna of the portfolio website</p>
-          <div class="repo-meta mono">★ 0 · pushed Dec 6, 2026</div>
-        </li>
-        <li class="repo-card">
-          <div class="repo-top">
-            <a href="https://github.com/KhannaSparsh0001/yantradesk" target="_blank" rel="noreferrer">yantradesk</a>
-            <span class="mono">Rust</span>
-          </div>
-          <p class="repo-desc">agentic ai workflow to automate field maintaince work.</p>
-          <div class="repo-meta mono">★ 0 · pushed Dec 6, 2026</div>
+          <div class="repo-meta mono">★ 0 · pushed Dec 17, 2026</div>
         </li>
         <li class="repo-card">
           <div class="repo-top">
@@ -495,7 +557,15 @@
             <span class="mono">C</span>
           </div>
           <p class="repo-desc">portfolio website</p>
-          <div class="repo-meta mono">★ 1 · pushed Dec 6, 2026</div>
+          <div class="repo-meta mono">★ 1 · pushed Dec 13, 2026</div>
+        </li>
+        <li class="repo-card">
+          <div class="repo-top">
+            <a href="https://github.com/KhannaSparsh0001/yantradesk" target="_blank" rel="noreferrer">yantradesk</a>
+            <span class="mono">Rust</span>
+          </div>
+          <p class="repo-desc">agentic ai workflow to automate field maintaince work.</p>
+          <div class="repo-meta mono">★ 3 · pushed Dec 12, 2026</div>
         </li>
         <li class="repo-card">
           <div class="repo-top">
@@ -521,181 +591,143 @@
       <h3>Engineering Briefs</h3>
       <div class="briefs-grid">
         <article class="brief-card">
-          <h4><a href="https://github.com/KhannaSparsh0001/yantradesk" target="_blank" rel="noreferrer">yantradesk</a> <span class="mono">(5c · +5900/-770)</span></h4>
-          <p>use live WA Web version and optimize Baileys pairing</p>
+          <h4><a href="https://github.com/KhannaSparsh0001/me" target="_blank" rel="noreferrer">me</a> <span class="mono">(4c · +2617/-403)</span></h4>
+          <p>Implement COD Mobile ultra-minimal translucent controls for all FPS games</p>
         </article><article class="brief-card">
-          <h4><a href="https://github.com/KhannaSparsh0001/me" target="_blank" rel="noreferrer">me</a> <span class="mono">(2c · +719/-315)</span></h4>
-          <p>connect The Daily Khanna to daily/dist/edition.json</p>
+          <h4><a href="https://github.com/KhannaSparsh0001/daily" target="_blank" rel="noreferrer">daily</a> <span class="mono">(3c · +165/-52)</span></h4>
+          <p>add newsroom_issues_samples templates and link them in README.md</p>
         </article>
       </div>
     </section>
+
+    
 
     <section class="ledger-section">
       <div class="ledger-header">
         <h3>Commit Ledger</h3>
         <div class="ledger-filters" aria-label="Filter commits">
           <button type="button" class="filter-btn active" data-filter-type="all">All</button>
-          <button type="button" class="filter-btn" data-filter-type="feat">feat</button><button type="button" class="filter-btn" data-filter-type="fix">fix</button><button type="button" class="filter-btn" data-filter-type="chore">chore</button><button type="button" class="filter-btn" data-filter-type="docs">docs</button>
+          <button type="button" class="filter-btn" data-filter-type="docs">docs</button><button type="button" class="filter-btn" data-filter-type="ci">ci</button><button type="button" class="filter-btn" data-filter-type="feat">feat</button><button type="button" class="filter-btn" data-filter-type="fix">fix</button><button type="button" class="filter-btn" data-filter-type="chore">chore</button>
           <select class="filter-select" id="repoFilter" aria-label="Filter by repository">
             <option value="all">All Repos</option>
-            <option value="KhannaSparsh0001/daily">KhannaSparsh0001/daily</option><option value="KhannaSparsh0001/yantradesk">KhannaSparsh0001/yantradesk</option><option value="KhannaSparsh0001/me">KhannaSparsh0001/me</option>
+            <option value="KhannaSparsh0001/daily">KhannaSparsh0001/daily</option><option value="KhannaSparsh0001/me">KhannaSparsh0001/me</option><option value="KhannaSparsh0001/yantradesk">KhannaSparsh0001/yantradesk</option>
           </select>
         </div>
       </div>
-      <table>
-        <thead>
-          <tr>
-            <th>Date</th>
-            <th>Repository</th>
-            <th>Type</th>
-            <th>Subject</th>
-            <th>Diff</th>
-          </tr>
-        </thead>
-        <tbody id="ledgerBody">
-          
-          <tr data-type="feat" data-repo="KhannaSparsh0001/daily">
-            <td class="mono">Dec 6, 2026</td>
-            <td class="mono">KhannaSparsh0001/daily</td>
-            <td><span class="badge">feat</span></td>
-            <td><a href="https://github.com/KhannaSparsh0001/daily/commit/5a8b9ebad080c373d5b780396d37ef4f2e51e236" target="_blank" rel="noreferrer">add archive deltas, engineering briefs, directory footprint, pull-quote, night mode, and RSS feed</a></td>
-            <td class="mono num">+379 / -6</td>
-          </tr>
-          <tr data-type="fix" data-repo="KhannaSparsh0001/yantradesk">
-            <td class="mono">Dec 6, 2026</td>
-            <td class="mono">KhannaSparsh0001/yantradesk</td>
-            <td><span class="badge">fix</span></td>
-            <td><a href="https://github.com/KhannaSparsh0001/yantradesk/commit/d30d33a1b4cd7e5cf90ebdce5347cf3a0f15f31d" target="_blank" rel="noreferrer">use live WA Web version and optimize Baileys pairing</a></td>
-            <td class="mono num">+1667 / -3</td>
-          </tr>
-          <tr data-type="chore" data-repo="KhannaSparsh0001/daily">
-            <td class="mono">Dec 6, 2026</td>
-            <td class="mono">KhannaSparsh0001/daily</td>
-            <td><span class="badge">chore</span></td>
-            <td><a href="https://github.com/KhannaSparsh0001/daily/commit/419a78e93deb967998d24432e8e132c8facf3b9b" target="_blank" rel="noreferrer">Improve formatting in README.md</a></td>
-            <td class="mono num">+2 / -0</td>
-          </tr>
-          <tr data-type="fix" data-repo="KhannaSparsh0001/daily">
-            <td class="mono">Dec 6, 2026</td>
-            <td class="mono">KhannaSparsh0001/daily</td>
-            <td><span class="badge">fix</span></td>
-            <td><a href="https://github.com/KhannaSparsh0001/daily/commit/8a06b388df4cd6a0a4c0238256905315fa115209" target="_blank" rel="noreferrer">removed the dist from gitignore for the deliverable files to be on repo</a></td>
-            <td class="mono num">+1200 / -1</td>
-          </tr>
-          <tr data-type="chore" data-repo="KhannaSparsh0001/daily">
-            <td class="mono">Dec 6, 2026</td>
-            <td class="mono">KhannaSparsh0001/daily</td>
-            <td><span class="badge">chore</span></td>
-            <td><a href="https://github.com/KhannaSparsh0001/daily/commit/4b9f81dd476d0dbae6b2f4fe32cb08fb40277242" target="_blank" rel="noreferrer">ifeat(editorial): sharpen AI copy editor voice and add dated issue archive</a></td>
-            <td class="mono num">+85 / -7</td>
-          </tr>
-          <tr data-type="feat" data-repo="KhannaSparsh0001/daily">
-            <td class="mono">Dec 6, 2026</td>
-            <td class="mono">KhannaSparsh0001/daily</td>
-            <td><span class="badge">feat</span></td>
-            <td><a href="https://github.com/KhannaSparsh0001/daily/commit/a0b6bd83bf51ee5901c824a93ab7de13668807c6" target="_blank" rel="noreferrer">add daily cadence chart, domain breakdown bar, and interactive ledger filters</a></td>
-            <td class="mono num">+281 / -6</td>
-          </tr>
-          <tr data-type="feat" data-repo="KhannaSparsh0001/daily">
-            <td class="mono">Dec 6, 2026</td>
-            <td class="mono">KhannaSparsh0001/daily</td>
-            <td><span class="badge">feat</span></td>
-            <td><a href="https://github.com/KhannaSparsh0001/daily/commit/ef614143caf63838f67f096169a0deba71a25175" target="_blank" rel="noreferrer">add deterministic engineering signals to analyzer and broadsheet</a></td>
-            <td class="mono num">+156 / -0</td>
-          </tr>
-          <tr data-type="feat" data-repo="KhannaSparsh0001/me">
-            <td class="mono">Dec 6, 2026</td>
-            <td class="mono">KhannaSparsh0001/me</td>
-            <td><span class="badge">feat</span></td>
-            <td><a href="https://github.com/KhannaSparsh0001/me/commit/b2a4dcdc859224b2ef7fedd73c5747cd9bf15e80" target="_blank" rel="noreferrer">connect The Daily Khanna to daily/dist/edition.json</a></td>
-            <td class="mono num">+96 / -8</td>
-          </tr>
-          <tr data-type="chore" data-repo="KhannaSparsh0001/yantradesk">
-            <td class="mono">Dec 6, 2026</td>
-            <td class="mono">KhannaSparsh0001/yantradesk</td>
-            <td><span class="badge">chore</span></td>
-            <td><a href="https://github.com/KhannaSparsh0001/yantradesk/commit/2b76d08370b2093a6fb355aa233f70a8967137c8" target="_blank" rel="noreferrer">updated README.md</a></td>
-            <td class="mono num">+1 / -1</td>
-          </tr>
-          <tr data-type="chore" data-repo="KhannaSparsh0001/yantradesk">
-            <td class="mono">Dec 6, 2026</td>
-            <td class="mono">KhannaSparsh0001/yantradesk</td>
-            <td><span class="badge">chore</span></td>
-            <td><a href="https://github.com/KhannaSparsh0001/yantradesk/commit/6cd23211c1a32e9863cc0261319a1e2c548dbd46" target="_blank" rel="noreferrer">added light mode</a></td>
-            <td class="mono num">+123 / -75</td>
-          </tr>
-          <tr data-type="feat" data-repo="KhannaSparsh0001/yantradesk">
-            <td class="mono">Dec 6, 2026</td>
-            <td class="mono">KhannaSparsh0001/yantradesk</td>
-            <td><span class="badge">feat</span></td>
-            <td><a href="https://github.com/KhannaSparsh0001/yantradesk/commit/18d7f12f31643ffac7083d85df5cb926eb0121e1" target="_blank" rel="noreferrer">add dedicated Operations Dashboard, Inter typography, and clean sidebar spacing</a></td>
-            <td class="mono num">+291 / -51</td>
-          </tr>
-          <tr data-type="feat" data-repo="KhannaSparsh0001/yantradesk">
-            <td class="mono">Dec 6, 2026</td>
-            <td class="mono">KhannaSparsh0001/yantradesk</td>
-            <td><span class="badge">feat</span></td>
-            <td><a href="https://github.com/KhannaSparsh0001/yantradesk/commit/6e2709ff21720db4e584ee03cb2af2cd39ef64f2" target="_blank" rel="noreferrer">upgrade Admin Console to shadcn/ui with 3-Way QC Matrix and Ticket Drawer</a></td>
-            <td class="mono num">+3818 / -640</td>
-          </tr>
-          <tr data-type="chore" data-repo="KhannaSparsh0001/daily">
-            <td class="mono">Dec 5, 2026</td>
-            <td class="mono">KhannaSparsh0001/daily</td>
-            <td><span class="badge">chore</span></td>
-            <td><a href="https://github.com/KhannaSparsh0001/daily/commit/23754ec2487401b9ba03af58622168311987e4d2" target="_blank" rel="noreferrer">Update README with new formatting and badges</a></td>
-            <td class="mono num">+4 / -1</td>
-          </tr>
-          <tr data-type="chore" data-repo="KhannaSparsh0001/daily">
-            <td class="mono">Dec 5, 2026</td>
-            <td class="mono">KhannaSparsh0001/daily</td>
-            <td><span class="badge">chore</span></td>
-            <td><a href="https://github.com/KhannaSparsh0001/daily/commit/e205517a9cc5de6fd7e9b2f00e321ba9c38c5872" target="_blank" rel="noreferrer">updated README.md</a></td>
-            <td class="mono num">+22 / -0</td>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Repository</th>
+              <th>Type</th>
+              <th>Subject</th>
+              <th>Diff</th>
+            </tr>
+          </thead>
+          <tbody id="ledgerBody">
+            
+          <tr data-type="docs" data-repo="KhannaSparsh0001/daily">
+            <td class="mono" data-label="Date">Dec 17, 2026</td>
+            <td class="mono" data-label="Repo">KhannaSparsh0001/daily</td>
+            <td data-label="Type"><span class="badge">docs</span></td>
+            <td data-label="Subject"><a href="https://github.com/KhannaSparsh0001/daily/commit/27026547f576c3fd63961719869c7f39a1a3ea8a" target="_blank" rel="noreferrer">add newsroom_issues_samples templates and link them in README.md</a></td>
+            <td class="mono num" data-label="Diff">+98 / -0</td>
           </tr>
           <tr data-type="docs" data-repo="KhannaSparsh0001/daily">
-            <td class="mono">Dec 5, 2026</td>
-            <td class="mono">KhannaSparsh0001/daily</td>
-            <td><span class="badge">docs</span></td>
-            <td><a href="https://github.com/KhannaSparsh0001/daily/commit/f4d1bc15e7a9ce988f690727fecef20a105cddd1" target="_blank" rel="noreferrer">readme.md</a></td>
-            <td class="mono num">+127 / -21</td>
+            <td class="mono" data-label="Date">Dec 17, 2026</td>
+            <td class="mono" data-label="Repo">KhannaSparsh0001/daily</td>
+            <td data-label="Type"><span class="badge">docs</span></td>
+            <td data-label="Subject"><a href="https://github.com/KhannaSparsh0001/daily/commit/ba071e6de861e86b303f8465549ef5d31423aec8" target="_blank" rel="noreferrer">add Newsroom Issue template and update CI docs for main dist/ commits</a></td>
+            <td class="mono num" data-label="Diff">+40 / -4</td>
           </tr>
-          <tr data-type="feat" data-repo="KhannaSparsh0001/daily">
-            <td class="mono">Dec 5, 2026</td>
-            <td class="mono">KhannaSparsh0001/daily</td>
-            <td><span class="badge">feat</span></td>
-            <td><a href="https://github.com/KhannaSparsh0001/daily/commit/82451e2191372e3036f0e582c2618d3c34ed6cc7" target="_blank" rel="noreferrer">add broadsheet HTML renderer, CLI entrypoint, and verification tests</a></td>
-            <td class="mono num">+514 / -0</td>
+          <tr data-type="ci" data-repo="KhannaSparsh0001/daily">
+            <td class="mono" data-label="Date">Dec 17, 2026</td>
+            <td class="mono" data-label="Repo">KhannaSparsh0001/daily</td>
+            <td data-label="Type"><span class="badge">ci</span></td>
+            <td data-label="Subject"><a href="https://github.com/KhannaSparsh0001/daily/commit/3b6aebcf4de2dc63ca402f81eb794b656f2dfd3d" target="_blank" rel="noreferrer">commit dist/ directly to main instead of deploying GitHub Pages</a></td>
+            <td class="mono num" data-label="Diff">+27 / -48</td>
           </tr>
-          <tr data-type="feat" data-repo="KhannaSparsh0001/daily">
-            <td class="mono">Dec 5, 2026</td>
-            <td class="mono">KhannaSparsh0001/daily</td>
-            <td><span class="badge">feat</span></td>
-            <td><a href="https://github.com/KhannaSparsh0001/daily/commit/62219e46123885a96b8b2ad250b62baef421c04d" target="_blank" rel="noreferrer">add optional strictly-grounded AI prose polish with fallback</a></td>
-            <td class="mono num">+233 / -0</td>
+          <tr data-type="feat" data-repo="KhannaSparsh0001/me">
+            <td class="mono" data-label="Date">Dec 13, 2026</td>
+            <td class="mono" data-label="Repo">KhannaSparsh0001/me</td>
+            <td data-label="Type"><span class="badge">feat</span></td>
+            <td data-label="Subject"><a href="https://github.com/KhannaSparsh0001/me/commit/ce95452a7f9a7feaa5e316b771b5a02c6638dbca" target="_blank" rel="noreferrer">Implement COD Mobile ultra-minimal translucent controls for all FPS games</a></td>
+            <td class="mono num" data-label="Diff">+2122 / -362</td>
           </tr>
-          <tr data-type="feat" data-repo="KhannaSparsh0001/daily">
-            <td class="mono">Dec 5, 2026</td>
-            <td class="mono">KhannaSparsh0001/daily</td>
-            <td><span class="badge">feat</span></td>
-            <td><a href="https://github.com/KhannaSparsh0001/daily/commit/e162dfa6562d49a0c37066f3b700ae33ba72c6a7" target="_blank" rel="noreferrer">add deterministic factsheet analyzer and unit tests</a></td>
-            <td class="mono num">+532 / -0</td>
-          </tr>
-          <tr data-type="feat" data-repo="KhannaSparsh0001/daily">
-            <td class="mono">Dec 5, 2026</td>
-            <td class="mono">KhannaSparsh0001/daily</td>
-            <td><span class="badge">feat</span></td>
-            <td><a href="https://github.com/KhannaSparsh0001/daily/commit/876bb430d72506c6a226bb35371d43526d4097f4" target="_blank" rel="noreferrer">implement commit and diff stats collector in src/github.js</a></td>
-            <td class="mono num">+209 / -0</td>
+          <tr data-type="feat" data-repo="KhannaSparsh0001/me">
+            <td class="mono" data-label="Date">Dec 13, 2026</td>
+            <td class="mono" data-label="Repo">KhannaSparsh0001/me</td>
+            <td data-label="Type"><span class="badge">feat</span></td>
+            <td data-label="Subject"><a href="https://github.com/KhannaSparsh0001/me/commit/81841e2d745415928735bb5d576ed43a77deefb6" target="_blank" rel="noreferrer">add Xerox Alto &amp; SPARSH OS exhibits, Compare mode, Lineage tree, and passport</a></td>
+            <td class="mono num" data-label="Diff">+409 / -12</td>
           </tr>
           <tr data-type="fix" data-repo="KhannaSparsh0001/me">
-            <td class="mono">Dec 5, 2026</td>
-            <td class="mono">KhannaSparsh0001/me</td>
-            <td><span class="badge">fix</span></td>
-            <td><a href="https://github.com/KhannaSparsh0001/me/commit/ffdfb5990e98f7538948ed838a0db9036408f57a" target="_blank" rel="noreferrer">upgrade mobile touch controls, add swipe-turn and stuck-key safety</a></td>
-            <td class="mono num">+623 / -307</td>
+            <td class="mono" data-label="Date">Dec 13, 2026</td>
+            <td class="mono" data-label="Repo">KhannaSparsh0001/me</td>
+            <td data-label="Type"><span class="badge">fix</span></td>
+            <td data-label="Subject"><a href="https://github.com/KhannaSparsh0001/me/commit/01e5edddf922a4f662848126e9ab7cc8a61d8f14" target="_blank" rel="noreferrer">prevent blank mobile screen in Daily Commit free-flow iframe</a></td>
+            <td class="mono num" data-label="Diff">+36 / -6</td>
           </tr>
-        </tbody>
-      </table>
+          <tr data-type="chore" data-repo="KhannaSparsh0001/yantradesk">
+            <td class="mono" data-label="Date">Dec 12, 2026</td>
+            <td class="mono" data-label="Repo">KhannaSparsh0001/yantradesk</td>
+            <td data-label="Type"><span class="badge">chore</span></td>
+            <td data-label="Subject"><a href="https://github.com/KhannaSparsh0001/yantradesk/commit/881863798596a367247a8c8c75923a0e752d29ac" target="_blank" rel="noreferrer">Merge branch &#39;main&#39; of https://www.github.com/khannasparsh0001/yantradesk</a></td>
+            <td class="mono num" data-label="Diff">+14 / -6</td>
+          </tr>
+          <tr data-type="feat" data-repo="KhannaSparsh0001/yantradesk">
+            <td class="mono" data-label="Date">Dec 12, 2026</td>
+            <td class="mono" data-label="Repo">KhannaSparsh0001/yantradesk</td>
+            <td data-label="Type"><span class="badge">feat</span></td>
+            <td data-label="Subject"><a href="https://github.com/KhannaSparsh0001/yantradesk/commit/03ecd980eeebe32b6ff442c9a25d3b158a5742f1" target="_blank" rel="noreferrer">Add AMC contract sample for Amirtsar Cold Storage (CH-120 chiller)</a></td>
+            <td class="mono num" data-label="Diff">+0 / -0</td>
+          </tr>
+          <tr data-type="chore" data-repo="KhannaSparsh0001/yantradesk">
+            <td class="mono" data-label="Date">Dec 12, 2026</td>
+            <td class="mono" data-label="Repo">KhannaSparsh0001/yantradesk</td>
+            <td data-label="Type"><span class="badge">chore</span></td>
+            <td data-label="Subject"><a href="https://github.com/KhannaSparsh0001/yantradesk/commit/e30eff45f61efa97f3495a1e8f5a84951287fffe" target="_blank" rel="noreferrer">Rewrite role-based testing guide for real-world manual testing (zero scripts, actual WhatsApp)</a></td>
+            <td class="mono num" data-label="Diff">+277 / -226</td>
+          </tr>
+          <tr data-type="feat" data-repo="KhannaSparsh0001/yantradesk">
+            <td class="mono" data-label="Date">Dec 12, 2026</td>
+            <td class="mono" data-label="Repo">KhannaSparsh0001/yantradesk</td>
+            <td data-label="Type"><span class="badge">feat</span></td>
+            <td data-label="Subject"><a href="https://github.com/KhannaSparsh0001/yantradesk/commit/84258a8e8132b7ea2075b352416173f9e9989fcb" target="_blank" rel="noreferrer">Add role-based testing guide for 3-person team (Supervisor, Customer, Technician/Vendor workflows)</a></td>
+            <td class="mono num" data-label="Diff">+285 / -1</td>
+          </tr>
+          <tr data-type="feat" data-repo="KhannaSparsh0001/yantradesk">
+            <td class="mono" data-label="Date">Dec 12, 2026</td>
+            <td class="mono" data-label="Repo">KhannaSparsh0001/yantradesk</td>
+            <td data-label="Type"><span class="badge">feat</span></td>
+            <td data-label="Subject"><a href="https://github.com/KhannaSparsh0001/yantradesk/commit/feab7c9ca74a1deb50da08d1fda5133da76ef6fd" target="_blank" rel="noreferrer">Add role-based testing guide for 3-person team (Supervisor, Customer, Technician/Vendor workflows)</a></td>
+            <td class="mono num" data-label="Diff">+0 / -184</td>
+          </tr>
+          <tr data-type="chore" data-repo="KhannaSparsh0001/yantradesk">
+            <td class="mono" data-label="Date">Dec 12, 2026</td>
+            <td class="mono" data-label="Repo">KhannaSparsh0001/yantradesk</td>
+            <td data-label="Type"><span class="badge">chore</span></td>
+            <td data-label="Subject"><a href="https://github.com/KhannaSparsh0001/yantradesk/commit/db37c3e2a5220739bdc037ca67571ae32cb04dd5" target="_blank" rel="noreferrer">(docs): added team testing demo file</a></td>
+            <td class="mono num" data-label="Diff">+186 / -1</td>
+          </tr>
+          <tr data-type="chore" data-repo="KhannaSparsh0001/yantradesk">
+            <td class="mono" data-label="Date">Dec 12, 2026</td>
+            <td class="mono" data-label="Repo">KhannaSparsh0001/yantradesk</td>
+            <td data-label="Type"><span class="badge">chore</span></td>
+            <td data-label="Subject"><a href="https://github.com/KhannaSparsh0001/yantradesk/commit/f09a9642a44c9d54f9a7f64e1ecc160a7c36c140" target="_blank" rel="noreferrer">Merge pull request #2 from KingSahil/feat/whatsapp-status-and-guided-tour</a></td>
+            <td class="mono num" data-label="Diff">+147 / -35</td>
+          </tr>
+          <tr data-type="fix" data-repo="KhannaSparsh0001/me">
+            <td class="mono" data-label="Date">Dec 11, 2026</td>
+            <td class="mono" data-label="Repo">KhannaSparsh0001/me</td>
+            <td data-label="Type"><span class="badge">fix</span></td>
+            <td data-label="Subject"><a href="https://github.com/KhannaSparsh0001/me/commit/bbf1de67b64eb3db97601c84b4003d05926bed35" target="_blank" rel="noreferrer">fixed the wrong DOM traversal.</a></td>
+            <td class="mono num" data-label="Diff">+50 / -23</td>
+          </tr>
+          </tbody>
+        </table>
+      </div>
     </section>
   </main>
   <script>

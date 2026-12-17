@@ -1,290 +1,263 @@
 {
-  "generatedAt": "2026-12-06T07:49:20.780Z",
+  "generatedAt": "2026-12-17T22:56:28.852Z",
   "username": "KhannaSparsh0001",
   "windowDays": 7,
-  "since": "2026-11-29T07:49:20.780Z",
+  "since": "2026-12-10T22:56:28.852Z",
   "telemetry": {
     "publicRepos": 90,
-    "commits": 20,
-    "additions": 10363,
-    "deletions": 1127,
-    "activeDays": 2,
-    "topLanguage": "JavaScript"
+    "commits": 14,
+    "additions": 3691,
+    "deletions": 908,
+    "activeDays": 4,
+    "topLanguage": "Rust"
   },
   "signals": {
-    "peakHourUtc": "07:00 UTC",
-    "cadenceLabel": "Early Bird",
-    "netNewPct": 90,
+    "peakHourUtc": "13:00 UTC",
+    "cadenceLabel": "Daytime Builder",
+    "netNewPct": 80,
     "buildMode": "Net New Build",
     "hotspotFile": {
-      "filename": "src/generate.js",
-      "commits": 5
+      "filename": "README.md",
+      "commits": 3
     },
     "heavyLifter": {
-      "sha": "6e2709f",
-      "repo": "KhannaSparsh0001/yantradesk",
-      "headline": "upgrade Admin Console to shadcn/ui with 3-Way QC Matrix and Ticket Drawer",
-      "additions": 3818,
-      "deletions": 640,
-      "total": 4458,
+      "sha": "ce95452",
+      "repo": "KhannaSparsh0001/me",
+      "headline": "Implement COD Mobile ultra-minimal translucent controls for all FPS games",
+      "additions": 2122,
+      "deletions": 362,
+      "total": 2484,
       "topFiles": [
-        "Cargo.lock",
-        "web/app/layout.tsx",
-        "web/app/page.tsx"
+        "COMMIT_MESSAGES.txt",
+        "MOBILE_CONTROLS_UPDATE.md",
+        "apps/quake/touchHUD/touchHUD-cod-minimal.css"
       ]
     }
   },
   "dailyActivity": [
     {
-      "date": "2026-11-30",
+      "date": "2026-12-11",
+      "label": "Fri",
+      "commits": 1,
+      "additions": 50,
+      "deletions": 23
+    },
+    {
+      "date": "2026-12-12",
+      "label": "Sat",
+      "commits": 7,
+      "additions": 909,
+      "deletions": 453
+    },
+    {
+      "date": "2026-12-13",
+      "label": "Sun",
+      "commits": 3,
+      "additions": 2567,
+      "deletions": 380
+    },
+    {
+      "date": "2026-12-14",
       "label": "Mon",
       "commits": 0,
       "additions": 0,
       "deletions": 0
     },
     {
-      "date": "2026-12-01",
+      "date": "2026-12-15",
       "label": "Tue",
       "commits": 0,
       "additions": 0,
       "deletions": 0
     },
     {
-      "date": "2026-12-02",
+      "date": "2026-12-16",
       "label": "Wed",
       "commits": 0,
       "additions": 0,
       "deletions": 0
     },
     {
-      "date": "2026-12-03",
+      "date": "2026-12-17",
       "label": "Thu",
-      "commits": 0,
-      "additions": 0,
-      "deletions": 0
-    },
-    {
-      "date": "2026-12-04",
-      "label": "Fri",
-      "commits": 0,
-      "additions": 0,
-      "deletions": 0
-    },
-    {
-      "date": "2026-12-05",
-      "label": "Sat",
-      "commits": 8,
-      "additions": 2264,
-      "deletions": 329
-    },
-    {
-      "date": "2026-12-06",
-      "label": "Sun",
-      "commits": 12,
-      "additions": 8099,
-      "deletions": 798
+      "commits": 3,
+      "additions": 165,
+      "deletions": 52
     }
   ],
   "domainBreakdown": [
     {
-      "domain": "JavaScript/TypeScript",
-      "commits": 10,
-      "pct": 50
-    },
-    {
       "domain": "documentation",
-      "commits": 5,
-      "pct": 25
+      "commits": 6,
+      "pct": 43
     },
     {
       "domain": "UI/frontend",
-      "commits": 4,
-      "pct": 20
+      "commits": 3,
+      "pct": 21
+    },
+    {
+      "domain": "JavaScript/TypeScript",
+      "commits": 2,
+      "pct": 14
     },
     {
       "domain": "config/tooling",
       "commits": 1,
-      "pct": 5
+      "pct": 7
+    },
+    {
+      "domain": "general engineering",
+      "commits": 1,
+      "pct": 7
+    },
+    {
+      "domain": "Rust systems",
+      "commits": 1,
+      "pct": 7
     }
   ],
   "directoryFootprint": [
     {
-      "dir": "web/",
-      "files": 19,
-      "pct": 44
-    },
-    {
-      "dir": "src/",
-      "files": 6,
-      "pct": 14
+      "dir": "apps/",
+      "files": 7,
+      "pct": 23
     },
     {
       "dir": "(root)",
       "files": 5,
-      "pct": 12
+      "pct": 16
     },
     {
-      "dir": "test/",
-      "files": 3,
-      "pct": 7
+      "dir": "newsroom_issues_samples/",
+      "files": 5,
+      "pct": 16
     },
     {
-      "dir": "dist/",
-      "files": 3,
-      "pct": 7
-    },
-    {
-      "dir": "bridge/",
+      "dir": ".github/",
       "files": 2,
-      "pct": 5
+      "pct": 6
+    },
+    {
+      "dir": "docs/",
+      "files": 2,
+      "pct": 6
+    },
+    {
+      "dir": "screenshots/",
+      "files": 2,
+      "pct": 6
     }
   ],
   "pullQuote": {
-    "sha": "e162dfa",
-    "repo": "KhannaSparsh0001/daily",
-    "text": "- Implement commit classification in src/analyze.js using conventional prefixes, verb rules, and file extension domain mapping",
-    "date": "2026-12-05T19:31:23Z"
+    "sha": "ce95452",
+    "repo": "KhannaSparsh0001/me",
+    "text": "- Redesigned DOOM, Wolf3D, and Quake with 90% transparent ghost-like controls",
+    "date": "2026-12-13T20:15:08Z"
   },
   "briefs": [
-    {
-      "repo": "KhannaSparsh0001/yantradesk",
-      "shortName": "yantradesk",
-      "repoUrl": "https://github.com/KhannaSparsh0001/yantradesk",
-      "domain": "UI/frontend",
-      "commits": 5,
-      "additions": 5900,
-      "deletions": 770,
-      "filesChanged": 23,
-      "summary": "use live WA Web version and optimize Baileys pairing",
-      "highlights": [
-        "use live WA Web version and optimize Baileys pairing",
-        "updated README.md",
-        "added light mode"
-      ]
-    },
     {
       "repo": "KhannaSparsh0001/me",
       "shortName": "me",
       "repoUrl": "https://github.com/KhannaSparsh0001/me",
       "domain": "UI/frontend",
-      "commits": 2,
-      "additions": 719,
-      "deletions": 315,
-      "filesChanged": 6,
-      "summary": "connect The Daily Khanna to daily/dist/edition.json",
+      "commits": 4,
+      "additions": 2617,
+      "deletions": 403,
+      "filesChanged": 13,
+      "summary": "Implement COD Mobile ultra-minimal translucent controls for all FPS games",
       "highlights": [
-        "connect The Daily Khanna to daily/dist/edition.json",
-        "upgrade mobile touch controls, add swipe-turn and stuck-key safety"
+        "Implement COD Mobile ultra-minimal translucent controls for all FPS games",
+        "add Xerox Alto & SPARSH OS exhibits, Compare mode, Lineage tree, and passport",
+        "prevent blank mobile screen in Daily Commit free-flow iframe"
       ]
-    }
-  ],
-  "leadWorkstream": {
-    "repo": "KhannaSparsh0001/daily",
-    "shortName": "daily",
-    "repoUrl": "https://github.com/KhannaSparsh0001/daily",
-    "language": "JavaScript",
-    "description": "git actions workflow based local solution to actually power the daily khanna of the portfolio website",
-    "commitCount": 13,
-    "additions": 3744,
-    "deletions": 42,
-    "filesChanged": 15,
-    "topFiles": [
-      "src/analyze.js",
-      "src/generate.js",
-      "src/renderFeed.js",
-      "src/renderHtml.js",
-      "test/analyze.test.js",
-      "test/renderHtml.test.js"
-    ],
-    "primaryDomain": "JavaScript/TypeScript",
-    "primaryType": "feat",
-    "typeCounts": {
-      "feat": 7,
-      "chore": 4,
-      "fix": 1,
-      "docs": 1
     },
-    "impactScore": 50.887,
-    "highlights": [
-      "add archive deltas, engineering briefs, directory footprint, pull-quote, night mode, and RSS feed",
-      "Improve formatting in README.md",
-      "removed the dist from gitignore for the deliverable files to be on repo",
-      "ifeat(editorial): sharpen AI copy editor voice and add dated issue archive",
-      "add daily cadence chart, domain breakdown bar, and interactive ledger filters"
-    ],
-    "latestDate": "2026-12-06T07:48:02Z"
-  },
-  "workstreams": [
     {
       "repo": "KhannaSparsh0001/daily",
       "shortName": "daily",
       "repoUrl": "https://github.com/KhannaSparsh0001/daily",
-      "language": "JavaScript",
-      "description": "git actions workflow based local solution to actually power the daily khanna of the portfolio website",
-      "commitCount": 13,
-      "additions": 3744,
-      "deletions": 42,
-      "filesChanged": 15,
-      "topFiles": [
-        "src/analyze.js",
-        "src/generate.js",
-        "src/renderFeed.js",
-        "src/renderHtml.js",
-        "test/analyze.test.js",
-        "test/renderHtml.test.js"
-      ],
-      "primaryDomain": "JavaScript/TypeScript",
-      "primaryType": "feat",
-      "typeCounts": {
-        "feat": 7,
-        "chore": 4,
-        "fix": 1,
-        "docs": 1
-      },
-      "impactScore": 50.887,
+      "domain": "documentation",
+      "commits": 3,
+      "additions": 165,
+      "deletions": 52,
+      "filesChanged": 8,
+      "summary": "add newsroom_issues_samples templates and link them in README.md",
       "highlights": [
-        "add archive deltas, engineering briefs, directory footprint, pull-quote, night mode, and RSS feed",
-        "Improve formatting in README.md",
-        "removed the dist from gitignore for the deliverable files to be on repo",
-        "ifeat(editorial): sharpen AI copy editor voice and add dated issue archive",
-        "add daily cadence chart, domain breakdown bar, and interactive ledger filters"
-      ],
-      "latestDate": "2026-12-06T07:48:02Z"
+        "add newsroom_issues_samples templates and link them in README.md",
+        "add Newsroom Issue template and update CI docs for main dist/ commits",
+        "commit dist/ directly to main instead of deploying GitHub Pages"
+      ]
+    }
+  ],
+  "manualDispatches": [],
+  "leadWorkstream": {
+    "repo": "KhannaSparsh0001/yantradesk",
+    "shortName": "yantradesk",
+    "repoUrl": "https://github.com/KhannaSparsh0001/yantradesk",
+    "language": "Rust",
+    "description": "agentic ai workflow to automate field maintaince work.",
+    "commitCount": 7,
+    "additions": 909,
+    "deletions": 453,
+    "filesChanged": 11,
+    "topFiles": [
+      "bridge/index.js",
+      "samples/amc_amirtsar_cold_storage.pdf",
+      "docs/role-based-testing-guide.md",
+      ".gitignore",
+      "docs/team-testing-guide.md",
+      "README.md"
+    ],
+    "primaryDomain": "documentation",
+    "primaryType": "chore",
+    "typeCounts": {
+      "chore": 4,
+      "feat": 3
     },
+    "impactScore": 31.413,
+    "highlights": [
+      "Merge branch 'main' of https://www.github.com/khannasparsh0001/yantradesk",
+      "Add AMC contract sample for Amirtsar Cold Storage (CH-120 chiller)",
+      "Rewrite role-based testing guide for real-world manual testing (zero scripts, actual WhatsApp)",
+      "Add role-based testing guide for 3-person team (Supervisor, Customer, Technician/Vendor workflows)",
+      "(docs): added team testing demo file"
+    ],
+    "latestDate": "2026-12-12T13:47:20Z"
+  },
+  "workstreams": [
     {
       "repo": "KhannaSparsh0001/yantradesk",
       "shortName": "yantradesk",
       "repoUrl": "https://github.com/KhannaSparsh0001/yantradesk",
       "language": "Rust",
       "description": "agentic ai workflow to automate field maintaince work.",
-      "commitCount": 5,
-      "additions": 5900,
-      "deletions": 770,
-      "filesChanged": 23,
+      "commitCount": 7,
+      "additions": 909,
+      "deletions": 453,
+      "filesChanged": 11,
       "topFiles": [
         "bridge/index.js",
-        "bridge/package-lock.json",
-        "README.md",
-        "web/app/globals.css",
-        "web/app/layout.tsx",
-        "web/app/page.tsx"
+        "samples/amc_amirtsar_cold_storage.pdf",
+        "docs/role-based-testing-guide.md",
+        ".gitignore",
+        "docs/team-testing-guide.md",
+        "README.md"
       ],
-      "primaryDomain": "UI/frontend",
+      "primaryDomain": "documentation",
       "primaryType": "chore",
       "typeCounts": {
-        "fix": 1,
-        "chore": 2,
-        "feat": 2
+        "chore": 4,
+        "feat": 3
       },
-      "impactScore": 27.704,
+      "impactScore": 31.413,
       "highlights": [
-        "use live WA Web version and optimize Baileys pairing",
-        "updated README.md",
-        "added light mode",
-        "add dedicated Operations Dashboard, Inter typography, and clean sidebar spacing",
-        "upgrade Admin Console to shadcn/ui with 3-Way QC Matrix and Ticket Drawer"
+        "Merge branch 'main' of https://www.github.com/khannasparsh0001/yantradesk",
+        "Add AMC contract sample for Amirtsar Cold Storage (CH-120 chiller)",
+        "Rewrite role-based testing guide for real-world manual testing (zero scripts, actual WhatsApp)",
+        "Add role-based testing guide for 3-person team (Supervisor, Customer, Technician/Vendor workflows)",
+        "(docs): added team testing demo file"
       ],
-      "latestDate": "2026-12-06T07:43:08Z"
+      "latestDate": "2026-12-12T13:47:20Z"
     },
     {
       "repo": "KhannaSparsh0001/me",
@@ -292,301 +265,263 @@
       "repoUrl": "https://github.com/KhannaSparsh0001/me",
       "language": "C",
       "description": "portfolio website",
-      "commitCount": 2,
-      "additions": 719,
-      "deletions": 315,
-      "filesChanged": 6,
+      "commitCount": 4,
+      "additions": 2617,
+      "deletions": 403,
+      "filesChanged": 13,
       "topFiles": [
-        "newspaper.html",
-        "docs/daily-project-prompt.md",
-        "docs/google-save.md",
-        "js/win95-desktop.js",
-        "shared/appRegistry.js",
+        "COMMIT_MESSAGES.txt",
+        "MOBILE_CONTROLS_UPDATE.md",
+        "apps/quake/touchHUD/touchHUD-cod-minimal.css",
+        "apps/quake/touchHUD/touchHUD-original.css",
+        "apps/quake/touchHUD/touchHUD.css",
         "shared/retroTouchPad.js"
       ],
       "primaryDomain": "UI/frontend",
       "primaryType": "feat",
       "typeCounts": {
-        "feat": 1,
-        "fix": 1
+        "feat": 2,
+        "fix": 2
       },
-      "impactScore": 16.015,
+      "impactScore": 23.561,
       "highlights": [
-        "connect The Daily Khanna to daily/dist/edition.json",
-        "upgrade mobile touch controls, add swipe-turn and stuck-key safety"
+        "Implement COD Mobile ultra-minimal translucent controls for all FPS games",
+        "add Xerox Alto & SPARSH OS exhibits, Compare mode, Lineage tree, and passport",
+        "prevent blank mobile screen in Daily Commit free-flow iframe",
+        "fixed the wrong DOM traversal."
       ],
-      "latestDate": "2026-12-06T07:10:36Z"
+      "latestDate": "2026-12-13T20:15:08Z"
+    },
+    {
+      "repo": "KhannaSparsh0001/daily",
+      "shortName": "daily",
+      "repoUrl": "https://github.com/KhannaSparsh0001/daily",
+      "language": "JavaScript",
+      "description": "git actions workflow based local solution to actually power the daily khanna of the portfolio website",
+      "commitCount": 3,
+      "additions": 165,
+      "deletions": 52,
+      "filesChanged": 8,
+      "topFiles": [
+        "README.md",
+        "newsroom_issues_samples/add-milestone.md",
+        "newsroom_issues_samples/add-offline-work.md",
+        "newsroom_issues_samples/exclude-commit.md",
+        "newsroom_issues_samples/exclude-repo.md",
+        "newsroom_issues_samples/remove-news.md"
+      ],
+      "primaryDomain": "documentation",
+      "primaryType": "docs",
+      "typeCounts": {
+        "docs": 2,
+        "ci": 1
+      },
+      "impactScore": 16.768,
+      "highlights": [
+        "add newsroom_issues_samples templates and link them in README.md",
+        "add Newsroom Issue template and update CI docs for main dist/ commits",
+        "commit dist/ directly to main instead of deploying GitHub Pages"
+      ],
+      "latestDate": "2026-12-17T21:12:21Z"
     }
   ],
   "wireItems": [
     {
-      "repo": "KhannaSparsh0001/daily",
-      "shortName": "daily",
-      "domain": "JavaScript/TypeScript",
-      "commits": 13,
-      "additions": 3744,
-      "deletions": 42,
-      "summary": "add archive deltas, engineering briefs, directory footprint, pull-quote, night mode, and RSS feed"
-    },
-    {
       "repo": "KhannaSparsh0001/yantradesk",
       "shortName": "yantradesk",
-      "domain": "UI/frontend",
-      "commits": 5,
-      "additions": 5900,
-      "deletions": 770,
-      "summary": "use live WA Web version and optimize Baileys pairing"
+      "domain": "documentation",
+      "commits": 7,
+      "additions": 909,
+      "deletions": 453,
+      "summary": "Merge branch 'main' of https://www.github.com/khannasparsh0001/yantradesk"
     },
     {
       "repo": "KhannaSparsh0001/me",
       "shortName": "me",
       "domain": "UI/frontend",
-      "commits": 2,
-      "additions": 719,
-      "deletions": 315,
-      "summary": "connect The Daily Khanna to daily/dist/edition.json"
+      "commits": 4,
+      "additions": 2617,
+      "deletions": 403,
+      "summary": "Implement COD Mobile ultra-minimal translucent controls for all FPS games"
+    },
+    {
+      "repo": "KhannaSparsh0001/daily",
+      "shortName": "daily",
+      "domain": "documentation",
+      "commits": 3,
+      "additions": 165,
+      "deletions": 52,
+      "summary": "add newsroom_issues_samples templates and link them in README.md"
     }
   ],
   "ledger": [
     {
-      "sha": "5a8b9eb",
-      "repo": "KhannaSparsh0001/daily",
-      "type": "feat",
-      "domain": "JavaScript/TypeScript",
-      "headline": "add archive deltas, engineering briefs, directory footprint, pull-quote, night mode, and RSS feed",
-      "additions": 379,
-      "deletions": 6,
-      "filesChanged": 6,
-      "date": "2026-12-06T07:48:02Z",
-      "url": "https://github.com/KhannaSparsh0001/daily/commit/5a8b9ebad080c373d5b780396d37ef4f2e51e236"
-    },
-    {
-      "sha": "d30d33a",
-      "repo": "KhannaSparsh0001/yantradesk",
-      "type": "fix",
-      "domain": "JavaScript/TypeScript",
-      "headline": "use live WA Web version and optimize Baileys pairing",
-      "additions": 1667,
-      "deletions": 3,
-      "filesChanged": 2,
-      "date": "2026-12-06T07:43:08Z",
-      "url": "https://github.com/KhannaSparsh0001/yantradesk/commit/d30d33a1b4cd7e5cf90ebdce5347cf3a0f15f31d"
-    },
-    {
-      "sha": "419a78e",
-      "repo": "KhannaSparsh0001/daily",
-      "type": "chore",
-      "domain": "documentation",
-      "headline": "Improve formatting in README.md",
-      "additions": 2,
-      "deletions": 0,
-      "filesChanged": 1,
-      "date": "2026-12-06T07:41:52Z",
-      "url": "https://github.com/KhannaSparsh0001/daily/commit/419a78e93deb967998d24432e8e132c8facf3b9b"
-    },
-    {
-      "sha": "8a06b38",
-      "repo": "KhannaSparsh0001/daily",
-      "type": "fix",
-      "domain": "config/tooling",
-      "headline": "removed the dist from gitignore for the deliverable files to be on repo",
-      "additions": 1200,
-      "deletions": 1,
-      "filesChanged": 4,
-      "date": "2026-12-06T07:39:18Z",
-      "url": "https://github.com/KhannaSparsh0001/daily/commit/8a06b388df4cd6a0a4c0238256905315fa115209"
-    },
-    {
-      "sha": "4b9f81d",
-      "repo": "KhannaSparsh0001/daily",
-      "type": "chore",
-      "domain": "JavaScript/TypeScript",
-      "headline": "ifeat(editorial): sharpen AI copy editor voice and add dated issue archive",
-      "additions": 85,
-      "deletions": 7,
-      "filesChanged": 3,
-      "date": "2026-12-06T07:26:08Z",
-      "url": "https://github.com/KhannaSparsh0001/daily/commit/4b9f81dd476d0dbae6b2f4fe32cb08fb40277242"
-    },
-    {
-      "sha": "a0b6bd8",
-      "repo": "KhannaSparsh0001/daily",
-      "type": "feat",
-      "domain": "JavaScript/TypeScript",
-      "headline": "add daily cadence chart, domain breakdown bar, and interactive ledger filters",
-      "additions": 281,
-      "deletions": 6,
-      "filesChanged": 5,
-      "date": "2026-12-06T07:25:04Z",
-      "url": "https://github.com/KhannaSparsh0001/daily/commit/a0b6bd83bf51ee5901c824a93ab7de13668807c6"
-    },
-    {
-      "sha": "ef61414",
-      "repo": "KhannaSparsh0001/daily",
-      "type": "feat",
-      "domain": "JavaScript/TypeScript",
-      "headline": "add deterministic engineering signals to analyzer and broadsheet",
-      "additions": 156,
-      "deletions": 0,
-      "filesChanged": 5,
-      "date": "2026-12-06T07:23:00Z",
-      "url": "https://github.com/KhannaSparsh0001/daily/commit/ef614143caf63838f67f096169a0deba71a25175"
-    },
-    {
-      "sha": "b2a4dcd",
-      "repo": "KhannaSparsh0001/me",
-      "type": "feat",
-      "domain": "UI/frontend",
-      "headline": "connect The Daily Khanna to daily/dist/edition.json",
-      "additions": 96,
-      "deletions": 8,
-      "filesChanged": 1,
-      "date": "2026-12-06T07:10:36Z",
-      "url": "https://github.com/KhannaSparsh0001/me/commit/b2a4dcdc859224b2ef7fedd73c5747cd9bf15e80"
-    },
-    {
-      "sha": "2b76d08",
-      "repo": "KhannaSparsh0001/yantradesk",
-      "type": "chore",
-      "domain": "documentation",
-      "headline": "updated README.md",
-      "additions": 1,
-      "deletions": 1,
-      "filesChanged": 1,
-      "date": "2026-12-06T06:22:13Z",
-      "url": "https://github.com/KhannaSparsh0001/yantradesk/commit/2b76d08370b2093a6fb355aa233f70a8967137c8"
-    },
-    {
-      "sha": "6cd2321",
-      "repo": "KhannaSparsh0001/yantradesk",
-      "type": "chore",
-      "domain": "UI/frontend",
-      "headline": "added light mode",
-      "additions": 123,
-      "deletions": 75,
-      "filesChanged": 12,
-      "date": "2026-12-06T05:59:27Z",
-      "url": "https://github.com/KhannaSparsh0001/yantradesk/commit/6cd23211c1a32e9863cc0261319a1e2c548dbd46"
-    },
-    {
-      "sha": "18d7f12",
-      "repo": "KhannaSparsh0001/yantradesk",
-      "type": "feat",
-      "domain": "UI/frontend",
-      "headline": "add dedicated Operations Dashboard, Inter typography, and clean sidebar spacing",
-      "additions": 291,
-      "deletions": 51,
-      "filesChanged": 8,
-      "date": "2026-12-06T05:56:57Z",
-      "url": "https://github.com/KhannaSparsh0001/yantradesk/commit/18d7f12f31643ffac7083d85df5cb926eb0121e1"
-    },
-    {
-      "sha": "6e2709f",
-      "repo": "KhannaSparsh0001/yantradesk",
-      "type": "feat",
-      "domain": "UI/frontend",
-      "headline": "upgrade Admin Console to shadcn/ui with 3-Way QC Matrix and Ticket Drawer",
-      "additions": 3818,
-      "deletions": 640,
-      "filesChanged": 18,
-      "date": "2026-12-06T05:47:05Z",
-      "url": "https://github.com/KhannaSparsh0001/yantradesk/commit/6e2709ff21720db4e584ee03cb2af2cd39ef64f2"
-    },
-    {
-      "sha": "23754ec",
-      "repo": "KhannaSparsh0001/daily",
-      "type": "chore",
-      "domain": "documentation",
-      "headline": "Update README with new formatting and badges",
-      "additions": 4,
-      "deletions": 1,
-      "filesChanged": 1,
-      "date": "2026-12-05T19:54:52Z",
-      "url": "https://github.com/KhannaSparsh0001/daily/commit/23754ec2487401b9ba03af58622168311987e4d2"
-    },
-    {
-      "sha": "e205517",
-      "repo": "KhannaSparsh0001/daily",
-      "type": "chore",
-      "domain": "documentation",
-      "headline": "updated README.md",
-      "additions": 22,
-      "deletions": 0,
-      "filesChanged": 2,
-      "date": "2026-12-05T19:49:31Z",
-      "url": "https://github.com/KhannaSparsh0001/daily/commit/e205517a9cc5de6fd7e9b2f00e321ba9c38c5872"
-    },
-    {
-      "sha": "f4d1bc1",
+      "sha": "2702654",
       "repo": "KhannaSparsh0001/daily",
       "type": "docs",
       "domain": "documentation",
-      "headline": "readme.md",
-      "additions": 127,
-      "deletions": 21,
+      "headline": "add newsroom_issues_samples templates and link them in README.md",
+      "additions": 98,
+      "deletions": 0,
+      "filesChanged": 6,
+      "date": "2026-12-17T21:12:21Z",
+      "url": "https://github.com/KhannaSparsh0001/daily/commit/27026547f576c3fd63961719869c7f39a1a3ea8a"
+    },
+    {
+      "sha": "ba071e6",
+      "repo": "KhannaSparsh0001/daily",
+      "type": "docs",
+      "domain": "documentation",
+      "headline": "add Newsroom Issue template and update CI docs for main dist/ commits",
+      "additions": 40,
+      "deletions": 4,
       "filesChanged": 1,
-      "date": "2026-12-05T19:41:35Z",
-      "url": "https://github.com/KhannaSparsh0001/daily/commit/f4d1bc15e7a9ce988f690727fecef20a105cddd1"
+      "date": "2026-12-17T21:05:08Z",
+      "url": "https://github.com/KhannaSparsh0001/daily/commit/ba071e6de861e86b303f8465549ef5d31423aec8"
     },
     {
-      "sha": "82451e2",
+      "sha": "3b6aebc",
       "repo": "KhannaSparsh0001/daily",
-      "type": "feat",
-      "domain": "JavaScript/TypeScript",
-      "headline": "add broadsheet HTML renderer, CLI entrypoint, and verification tests",
-      "additions": 514,
-      "deletions": 0,
-      "filesChanged": 3,
-      "date": "2026-12-05T19:40:19Z",
-      "url": "https://github.com/KhannaSparsh0001/daily/commit/82451e2191372e3036f0e582c2618d3c34ed6cc7"
-    },
-    {
-      "sha": "62219e4",
-      "repo": "KhannaSparsh0001/daily",
-      "type": "feat",
-      "domain": "JavaScript/TypeScript",
-      "headline": "add optional strictly-grounded AI prose polish with fallback",
-      "additions": 233,
-      "deletions": 0,
+      "type": "ci",
+      "domain": "config/tooling",
+      "headline": "commit dist/ directly to main instead of deploying GitHub Pages",
+      "additions": 27,
+      "deletions": 48,
       "filesChanged": 2,
-      "date": "2026-12-05T19:35:48Z",
-      "url": "https://github.com/KhannaSparsh0001/daily/commit/62219e46123885a96b8b2ad250b62baef421c04d"
+      "date": "2026-12-17T20:51:54Z",
+      "url": "https://github.com/KhannaSparsh0001/daily/commit/3b6aebcf4de2dc63ca402f81eb794b656f2dfd3d"
     },
     {
-      "sha": "e162dfa",
-      "repo": "KhannaSparsh0001/daily",
+      "sha": "ce95452",
+      "repo": "KhannaSparsh0001/me",
+      "type": "feat",
+      "domain": "UI/frontend",
+      "headline": "Implement COD Mobile ultra-minimal translucent controls for all FPS games",
+      "additions": 2122,
+      "deletions": 362,
+      "filesChanged": 6,
+      "date": "2026-12-13T20:15:08Z",
+      "url": "https://github.com/KhannaSparsh0001/me/commit/ce95452a7f9a7feaa5e316b771b5a02c6638dbca"
+    },
+    {
+      "sha": "81841e2",
+      "repo": "KhannaSparsh0001/me",
       "type": "feat",
       "domain": "JavaScript/TypeScript",
-      "headline": "add deterministic factsheet analyzer and unit tests",
-      "additions": 532,
-      "deletions": 0,
-      "filesChanged": 2,
-      "date": "2026-12-05T19:31:23Z",
-      "url": "https://github.com/KhannaSparsh0001/daily/commit/e162dfa6562d49a0c37066f3b700ae33ba72c6a7"
+      "headline": "add Xerox Alto & SPARSH OS exhibits, Compare mode, Lineage tree, and passport",
+      "additions": 409,
+      "deletions": 12,
+      "filesChanged": 4,
+      "date": "2026-12-13T16:27:35Z",
+      "url": "https://github.com/KhannaSparsh0001/me/commit/81841e2d745415928735bb5d576ed43a77deefb6"
     },
     {
-      "sha": "876bb43",
-      "repo": "KhannaSparsh0001/daily",
-      "type": "feat",
-      "domain": "JavaScript/TypeScript",
-      "headline": "implement commit and diff stats collector in src/github.js",
-      "additions": 209,
-      "deletions": 0,
-      "filesChanged": 1,
-      "date": "2026-12-05T19:29:44Z",
-      "url": "https://github.com/KhannaSparsh0001/daily/commit/876bb430d72506c6a226bb35371d43526d4097f4"
-    },
-    {
-      "sha": "ffdfb59",
+      "sha": "01e5edd",
       "repo": "KhannaSparsh0001/me",
       "type": "fix",
+      "domain": "UI/frontend",
+      "headline": "prevent blank mobile screen in Daily Commit free-flow iframe",
+      "additions": 36,
+      "deletions": 6,
+      "filesChanged": 1,
+      "date": "2026-12-13T15:27:20Z",
+      "url": "https://github.com/KhannaSparsh0001/me/commit/01e5edddf922a4f662848126e9ab7cc8a61d8f14"
+    },
+    {
+      "sha": "8818637",
+      "repo": "KhannaSparsh0001/yantradesk",
+      "type": "chore",
       "domain": "JavaScript/TypeScript",
-      "headline": "upgrade mobile touch controls, add swipe-turn and stuck-key safety",
-      "additions": 623,
-      "deletions": 307,
-      "filesChanged": 5,
-      "date": "2026-12-05T19:26:53Z",
-      "url": "https://github.com/KhannaSparsh0001/me/commit/ffdfb5990e98f7538948ed838a0db9036408f57a"
+      "headline": "Merge branch 'main' of https://www.github.com/khannasparsh0001/yantradesk",
+      "additions": 14,
+      "deletions": 6,
+      "filesChanged": 1,
+      "date": "2026-12-12T13:47:20Z",
+      "url": "https://github.com/KhannaSparsh0001/yantradesk/commit/881863798596a367247a8c8c75923a0e752d29ac"
+    },
+    {
+      "sha": "03ecd98",
+      "repo": "KhannaSparsh0001/yantradesk",
+      "type": "feat",
+      "domain": "general engineering",
+      "headline": "Add AMC contract sample for Amirtsar Cold Storage (CH-120 chiller)",
+      "additions": 0,
+      "deletions": 0,
+      "filesChanged": 1,
+      "date": "2026-12-12T13:45:18Z",
+      "url": "https://github.com/KhannaSparsh0001/yantradesk/commit/03ecd980eeebe32b6ff442c9a25d3b158a5742f1"
+    },
+    {
+      "sha": "e30eff4",
+      "repo": "KhannaSparsh0001/yantradesk",
+      "type": "chore",
+      "domain": "documentation",
+      "headline": "Rewrite role-based testing guide for real-world manual testing (zero scripts, actual WhatsApp)",
+      "additions": 277,
+      "deletions": 226,
+      "filesChanged": 1,
+      "date": "2026-12-12T13:38:03Z",
+      "url": "https://github.com/KhannaSparsh0001/yantradesk/commit/e30eff45f61efa97f3495a1e8f5a84951287fffe"
+    },
+    {
+      "sha": "84258a8",
+      "repo": "KhannaSparsh0001/yantradesk",
+      "type": "feat",
+      "domain": "documentation",
+      "headline": "Add role-based testing guide for 3-person team (Supervisor, Customer, Technician/Vendor workflows)",
+      "additions": 285,
+      "deletions": 1,
+      "filesChanged": 2,
+      "date": "2026-12-12T13:28:15Z",
+      "url": "https://github.com/KhannaSparsh0001/yantradesk/commit/84258a8e8132b7ea2075b352416173f9e9989fcb"
+    },
+    {
+      "sha": "feab7c9",
+      "repo": "KhannaSparsh0001/yantradesk",
+      "type": "feat",
+      "domain": "documentation",
+      "headline": "Add role-based testing guide for 3-person team (Supervisor, Customer, Technician/Vendor workflows)",
+      "additions": 0,
+      "deletions": 184,
+      "filesChanged": 1,
+      "date": "2026-12-12T13:27:08Z",
+      "url": "https://github.com/KhannaSparsh0001/yantradesk/commit/feab7c9ca74a1deb50da08d1fda5133da76ef6fd"
+    },
+    {
+      "sha": "db37c3e",
+      "repo": "KhannaSparsh0001/yantradesk",
+      "type": "chore",
+      "domain": "documentation",
+      "headline": "(docs): added team testing demo file",
+      "additions": 186,
+      "deletions": 1,
+      "filesChanged": 2,
+      "date": "2026-12-12T13:20:35Z",
+      "url": "https://github.com/KhannaSparsh0001/yantradesk/commit/db37c3e2a5220739bdc037ca67571ae32cb04dd5"
+    },
+    {
+      "sha": "f09a964",
+      "repo": "KhannaSparsh0001/yantradesk",
+      "type": "chore",
+      "domain": "Rust systems",
+      "headline": "Merge pull request #2 from KingSahil/feat/whatsapp-status-and-guided-tour",
+      "additions": 147,
+      "deletions": 35,
+      "filesChanged": 7,
+      "date": "2026-12-12T11:28:40Z",
+      "url": "https://github.com/KhannaSparsh0001/yantradesk/commit/f09a9642a44c9d54f9a7f64e1ecc160a7c36c140"
+    },
+    {
+      "sha": "bbf1de6",
+      "repo": "KhannaSparsh0001/me",
+      "type": "fix",
+      "domain": "UI/frontend",
+      "headline": "fixed the wrong DOM traversal.",
+      "additions": 50,
+      "deletions": 23,
+      "filesChanged": 2,
+      "date": "2026-12-11T19:17:49Z",
+      "url": "https://github.com/KhannaSparsh0001/me/commit/bbf1de67b64eb3db97601c84b4003d05926bed35"
     }
   ],
   "topRepos": [
@@ -596,17 +531,8 @@
       "url": "https://github.com/KhannaSparsh0001/daily",
       "language": "JavaScript",
       "stars": 0,
-      "pushedAt": "2026-12-06T07:48:12Z",
+      "pushedAt": "2026-12-17T21:13:54Z",
       "description": "git actions workflow based local solution to actually power the daily khanna of the portfolio website"
-    },
-    {
-      "name": "yantradesk",
-      "fullName": "KhannaSparsh0001/yantradesk",
-      "url": "https://github.com/KhannaSparsh0001/yantradesk",
-      "language": "Rust",
-      "stars": 0,
-      "pushedAt": "2026-12-06T07:43:24Z",
-      "description": "agentic ai workflow to automate field maintaince work."
     },
     {
       "name": "me",
@@ -614,8 +540,17 @@
       "url": "https://github.com/KhannaSparsh0001/me",
       "language": "C",
       "stars": 1,
-      "pushedAt": "2026-12-06T07:10:50Z",
+      "pushedAt": "2026-12-13T20:17:08Z",
       "description": "portfolio website"
+    },
+    {
+      "name": "yantradesk",
+      "fullName": "KhannaSparsh0001/yantradesk",
+      "url": "https://github.com/KhannaSparsh0001/yantradesk",
+      "language": "Rust",
+      "stars": 3,
+      "pushedAt": "2026-12-12T14:21:08Z",
+      "description": "agentic ai workflow to automate field maintaince work."
     },
     {
       "name": "KhannaSparsh0001",
@@ -637,12 +572,12 @@
     }
   ],
   "baseline": {
-    "leadHeadline": "daily Ships JavaScript/TypeScript Across 13 Commits",
-    "leadSubhead": "13 commits modified 15 files (+3744/-42 lines) in KhannaSparsh0001/daily.",
+    "leadHeadline": "yantradesk Advances documentation Across 7 Commits",
+    "leadSubhead": "7 commits modified 11 files (+909/-453 lines) in KhannaSparsh0001/yantradesk.",
     "leadParagraphs": [
-      "daily led engineering activity over the past 7 days with 13 commits touching 15 files (+3744 additions, -42 deletions). Key changes include add archive deltas, engineering briefs, directory footprint, pull-quote, night mode, and RSS feed; Improve formatting in README.md; removed the dist from gitignore for the deliverable files to be on repo.",
-      "Across the broader workspace, 20 total commits spanned 2 active days (+10363/-1127 lines), with parallel updates in yantradesk (5), me (2)."
+      "yantradesk led engineering activity over the past 7 days with 7 commits touching 11 files (+909 additions, -453 deletions). Key changes include Merge branch 'main' of https://www.github.com/khannasparsh0001/yantradesk; Add AMC contract sample for Amirtsar Cold Storage (CH-120 chiller); Rewrite role-based testing guide for real-world manual testing (zero scripts, actual WhatsApp).",
+      "Across the broader workspace, 14 total commits spanned 4 active days (+3691/-908 lines), with parallel updates in me (4), daily (3)."
     ],
-    "editorNote": "Primary focus centered on daily (JavaScript/TypeScript), accounting for 65% of tracked commits."
+    "editorNote": "Primary focus centered on yantradesk (documentation), accounting for 50% of tracked commits."
   }
 }

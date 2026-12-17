@@ -4,13 +4,20 @@
     <title>The Daily Commit — @KhannaSparsh0001</title>
     <link>https://github.com/KhannaSparsh0001/daily</link>
     <description>Deterministic GitHub engineering newspaper for @KhannaSparsh0001</description>
-    <lastBuildDate>Sun, 06 Dec 2026 07:49:20 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 22:56:28 GMT</lastBuildDate>
+    <item>
+      <title>yantradesk Advances documentation Across 7 Commits</title>
+      <link>https://github.com/KhannaSparsh0001/yantradesk</link>
+      <guid isPermaLink="false">KhannaSparsh0001-daily-2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 22:56:28 GMT</pubDate>
+      <description>7 commits modified 11 files (+909/-453 lines) in KhannaSparsh0001/yantradesk. yantradesk led engineering activity over the past 7 days with 7 commits touching 11 files (+909 additions, -453 deletions). Key changes include Merge branch &apos;main&apos; of https://www.github.com/khannasparsh0001/yantradesk; Add AMC contract sample for Amirtsar Cold Storage (CH-120 chiller); Rewrite role-based testing guide for real-world manual testing (zero scripts, actual WhatsApp). Across the broader workspace, 14 total commits spanned 4 active days (+3691/-908 lines), with parallel updates in me (4), daily (3).</description>
+    </item>
     <item>
       <title>daily Ships JavaScript/TypeScript Across 13 Commits</title>
       <link>https://github.com/KhannaSparsh0001/daily</link>
       <guid isPermaLink="false">KhannaSparsh0001-daily-2026-12-06</guid>
-      <pubDate>Sun, 06 Dec 2026 07:49:20 GMT</pubDate>
-      <description>13 commits modified 15 files (+3744/-42 lines) in KhannaSparsh0001/daily. daily led engineering activity over the past 7 days with 13 commits touching 15 files (+3744 additions, -42 deletions). Key changes include add archive deltas, engineering briefs, directory footprint, pull-quote, night mode, and RSS feed; Improve formatting in README.md; removed the dist from gitignore for the deliverable files to be on repo. Across the broader workspace, 20 total commits spanned 2 active days (+10363/-1127 lines), with parallel updates in yantradesk (5), me (2).</description>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>20 commits (deterministic)</description>
     </item>
   </channel>
 </rss>
