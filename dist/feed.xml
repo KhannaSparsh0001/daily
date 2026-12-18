@@ -4,13 +4,20 @@
     <title>The Daily Commit — @KhannaSparsh0001</title>
     <link>https://github.com/KhannaSparsh0001/daily</link>
     <description>Deterministic GitHub engineering newspaper for @KhannaSparsh0001</description>
-    <lastBuildDate>Thu, 17 Dec 2026 22:56:28 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 22:57:32 GMT</lastBuildDate>
+    <item>
+      <title>yantradesk Advances Rust systems Across 11 Commits</title>
+      <link>https://github.com/KhannaSparsh0001/yantradesk</link>
+      <guid isPermaLink="false">KhannaSparsh0001-daily-2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 22:57:32 GMT</pubDate>
+      <description>11 commits modified 20 files (+1373/-473 lines) in KhannaSparsh0001/yantradesk. yantradesk led engineering activity over the past 7 days with 11 commits touching 20 files (+1373 additions, -473 deletions). Key changes include Merge branch &apos;main&apos; of https://www.github.com/khannasparsh0001/yantradesk; add background SLA monitor, duplicate ticket gate, and vendor scorecard API; notify tech on HITL approval dispatch, notify vendor on QC_PENDING. Across the broader workspace, 17 total commits spanned 4 active days (+4105/-905 lines), with parallel updates in me (3), daily (3).</description>
+    </item>
     <item>
       <title>yantradesk Advances documentation Across 7 Commits</title>
-      <link>https://github.com/KhannaSparsh0001/yantradesk</link>
+      <link>https://github.com/KhannaSparsh0001/daily</link>
       <guid isPermaLink="false">KhannaSparsh0001-daily-2026-12-17</guid>
-      <pubDate>Thu, 17 Dec 2026 22:56:28 GMT</pubDate>
-      <description>7 commits modified 11 files (+909/-453 lines) in KhannaSparsh0001/yantradesk. yantradesk led engineering activity over the past 7 days with 7 commits touching 11 files (+909 additions, -453 deletions). Key changes include Merge branch &apos;main&apos; of https://www.github.com/khannasparsh0001/yantradesk; Add AMC contract sample for Amirtsar Cold Storage (CH-120 chiller); Rewrite role-based testing guide for real-world manual testing (zero scripts, actual WhatsApp). Across the broader workspace, 14 total commits spanned 4 active days (+3691/-908 lines), with parallel updates in me (4), daily (3).</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>14 commits (deterministic)</description>
     </item>
     <item>
       <title>daily Ships JavaScript/TypeScript Across 13 Commits</title>
