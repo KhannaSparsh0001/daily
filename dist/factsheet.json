@@ -1,24 +1,24 @@
 {
-  "generatedAt": "2026-12-18T22:57:32.037Z",
+  "generatedAt": "2026-12-19T22:25:33.306Z",
   "username": "KhannaSparsh0001",
   "windowDays": 7,
-  "since": "2026-12-11T22:57:32.037Z",
+  "since": "2026-12-12T22:25:33.306Z",
   "telemetry": {
     "publicRepos": 90,
-    "commits": 17,
-    "additions": 4105,
-    "deletions": 905,
-    "activeDays": 4,
+    "commits": 10,
+    "additions": 3196,
+    "deletions": 452,
+    "activeDays": 3,
     "topLanguage": "Rust"
   },
   "signals": {
-    "peakHourUtc": "13:00 UTC",
-    "cadenceLabel": "Daytime Builder",
-    "netNewPct": 82,
+    "peakHourUtc": "20:00 UTC",
+    "cadenceLabel": "Evening Shipper",
+    "netNewPct": 88,
     "buildMode": "Net New Build",
     "hotspotFile": {
       "filename": "src/orchestrator/intake.rs",
-      "commits": 4
+      "commits": 3
     },
     "heavyLifter": {
       "sha": "ce95452",
@@ -35,13 +35,6 @@
     }
   },
   "dailyActivity": [
-    {
-      "date": "2026-12-12",
-      "label": "Sat",
-      "commits": 7,
-      "additions": 909,
-      "deletions": 453
-    },
     {
       "date": "2026-12-13",
       "label": "Sun",
@@ -83,70 +76,72 @@
       "commits": 2,
       "additions": 365,
       "deletions": 17
+    },
+    {
+      "date": "2026-12-19",
+      "label": "Sat",
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
     }
   ],
   "domainBreakdown": [
     {
-      "domain": "documentation",
-      "commits": 6,
-      "pct": 35
+      "domain": "Rust systems",
+      "commits": 4,
+      "pct": 40
     },
     {
-      "domain": "Rust systems",
-      "commits": 5,
-      "pct": 29
+      "domain": "documentation",
+      "commits": 2,
+      "pct": 20
     },
     {
       "domain": "UI/frontend",
       "commits": 2,
-      "pct": 12
-    },
-    {
-      "domain": "JavaScript/TypeScript",
-      "commits": 2,
-      "pct": 12
+      "pct": 20
     },
     {
       "domain": "config/tooling",
       "commits": 1,
-      "pct": 6
+      "pct": 10
     },
     {
-      "domain": "general engineering",
+      "domain": "JavaScript/TypeScript",
       "commits": 1,
-      "pct": 6
+      "pct": 10
     }
   ],
   "directoryFootprint": [
     {
       "dir": "src/",
       "files": 10,
-      "pct": 26
+      "pct": 33
     },
     {
       "dir": "apps/",
       "files": 7,
-      "pct": 18
-    },
-    {
-      "dir": "(root)",
-      "files": 5,
-      "pct": 13
+      "pct": 23
     },
     {
       "dir": "newsroom_issues_samples/",
       "files": 5,
-      "pct": 13
+      "pct": 17
     },
     {
-      "dir": "web/",
-      "files": 2,
-      "pct": 5
+      "dir": "(root)",
+      "files": 4,
+      "pct": 13
     },
     {
       "dir": ".github/",
       "files": 2,
-      "pct": 5
+      "pct": 7
+    },
+    {
+      "dir": "web/",
+      "files": 1,
+      "pct": 3
     }
   ],
   "pullQuote": {
@@ -196,10 +191,10 @@
     "repoUrl": "https://github.com/KhannaSparsh0001/yantradesk",
     "language": "Rust",
     "description": "agentic ai workflow to automate field maintaince work.",
-    "commitCount": 11,
-    "additions": 1373,
-    "deletions": 473,
-    "filesChanged": 20,
+    "commitCount": 4,
+    "additions": 464,
+    "deletions": 20,
+    "filesChanged": 11,
     "topFiles": [
       "src/api/tickets.rs",
       "src/orchestrator/intake.rs",
@@ -209,19 +204,18 @@
       "src/db/models.rs"
     ],
     "primaryDomain": "Rust systems",
-    "primaryType": "chore",
+    "primaryType": "fix",
     "typeCounts": {
-      "chore": 5,
-      "feat": 4,
+      "chore": 1,
+      "feat": 1,
       "fix": 2
     },
-    "impactScore": 43.851,
+    "impactScore": 20.922,
     "highlights": [
       "Merge branch 'main' of https://www.github.com/khannasparsh0001/yantradesk",
       "add background SLA monitor, duplicate ticket gate, and vendor scorecard API",
       "notify tech on HITL approval dispatch, notify vendor on QC_PENDING",
-      "resolve asset from raw text when LLM extraction returns null serial",
-      "Add AMC contract sample for Amirtsar Cold Storage (CH-120 chiller)"
+      "resolve asset from raw text when LLM extraction returns null serial"
     ],
     "latestDate": "2026-12-18T14:11:37Z"
   },
@@ -232,10 +226,10 @@
       "repoUrl": "https://github.com/KhannaSparsh0001/yantradesk",
       "language": "Rust",
       "description": "agentic ai workflow to automate field maintaince work.",
-      "commitCount": 11,
-      "additions": 1373,
-      "deletions": 473,
-      "filesChanged": 20,
+      "commitCount": 4,
+      "additions": 464,
+      "deletions": 20,
+      "filesChanged": 11,
       "topFiles": [
         "src/api/tickets.rs",
         "src/orchestrator/intake.rs",
@@ -245,19 +239,18 @@
         "src/db/models.rs"
       ],
       "primaryDomain": "Rust systems",
-      "primaryType": "chore",
+      "primaryType": "fix",
       "typeCounts": {
-        "chore": 5,
-        "feat": 4,
+        "chore": 1,
+        "feat": 1,
         "fix": 2
       },
-      "impactScore": 43.851,
+      "impactScore": 20.922,
       "highlights": [
         "Merge branch 'main' of https://www.github.com/khannasparsh0001/yantradesk",
         "add background SLA monitor, duplicate ticket gate, and vendor scorecard API",
         "notify tech on HITL approval dispatch, notify vendor on QC_PENDING",
-        "resolve asset from raw text when LLM extraction returns null serial",
-        "Add AMC contract sample for Amirtsar Cold Storage (CH-120 chiller)"
+        "resolve asset from raw text when LLM extraction returns null serial"
       ],
       "latestDate": "2026-12-18T14:11:37Z"
     },
@@ -331,9 +324,9 @@
       "repo": "KhannaSparsh0001/yantradesk",
       "shortName": "yantradesk",
       "domain": "Rust systems",
-      "commits": 11,
-      "additions": 1373,
-      "deletions": 473,
+      "commits": 4,
+      "additions": 464,
+      "deletions": 20,
       "summary": "Merge branch 'main' of https://www.github.com/khannasparsh0001/yantradesk"
     },
     {
@@ -475,93 +468,18 @@
       "filesChanged": 1,
       "date": "2026-12-13T15:27:20Z",
       "url": "https://github.com/KhannaSparsh0001/me/commit/01e5edddf922a4f662848126e9ab7cc8a61d8f14"
-    },
-    {
-      "sha": "8818637",
-      "repo": "KhannaSparsh0001/yantradesk",
-      "type": "chore",
-      "domain": "JavaScript/TypeScript",
-      "headline": "Merge branch 'main' of https://www.github.com/khannasparsh0001/yantradesk",
-      "additions": 14,
-      "deletions": 6,
-      "filesChanged": 1,
-      "date": "2026-12-12T13:47:20Z",
-      "url": "https://github.com/KhannaSparsh0001/yantradesk/commit/881863798596a367247a8c8c75923a0e752d29ac"
-    },
-    {
-      "sha": "03ecd98",
-      "repo": "KhannaSparsh0001/yantradesk",
-      "type": "feat",
-      "domain": "general engineering",
-      "headline": "Add AMC contract sample for Amirtsar Cold Storage (CH-120 chiller)",
-      "additions": 0,
-      "deletions": 0,
-      "filesChanged": 1,
-      "date": "2026-12-12T13:45:18Z",
-      "url": "https://github.com/KhannaSparsh0001/yantradesk/commit/03ecd980eeebe32b6ff442c9a25d3b158a5742f1"
-    },
-    {
-      "sha": "e30eff4",
-      "repo": "KhannaSparsh0001/yantradesk",
-      "type": "chore",
-      "domain": "documentation",
-      "headline": "Rewrite role-based testing guide for real-world manual testing (zero scripts, actual WhatsApp)",
-      "additions": 277,
-      "deletions": 226,
-      "filesChanged": 1,
-      "date": "2026-12-12T13:38:03Z",
-      "url": "https://github.com/KhannaSparsh0001/yantradesk/commit/e30eff45f61efa97f3495a1e8f5a84951287fffe"
-    },
-    {
-      "sha": "84258a8",
-      "repo": "KhannaSparsh0001/yantradesk",
-      "type": "feat",
-      "domain": "documentation",
-      "headline": "Add role-based testing guide for 3-person team (Supervisor, Customer, Technician/Vendor workflows)",
-      "additions": 285,
-      "deletions": 1,
-      "filesChanged": 2,
-      "date": "2026-12-12T13:28:15Z",
-      "url": "https://github.com/KhannaSparsh0001/yantradesk/commit/84258a8e8132b7ea2075b352416173f9e9989fcb"
-    },
-    {
-      "sha": "feab7c9",
-      "repo": "KhannaSparsh0001/yantradesk",
-      "type": "feat",
-      "domain": "documentation",
-      "headline": "Add role-based testing guide for 3-person team (Supervisor, Customer, Technician/Vendor workflows)",
-      "additions": 0,
-      "deletions": 184,
-      "filesChanged": 1,
-      "date": "2026-12-12T13:27:08Z",
-      "url": "https://github.com/KhannaSparsh0001/yantradesk/commit/feab7c9ca74a1deb50da08d1fda5133da76ef6fd"
-    },
-    {
-      "sha": "db37c3e",
-      "repo": "KhannaSparsh0001/yantradesk",
-      "type": "chore",
-      "domain": "documentation",
-      "headline": "(docs): added team testing demo file",
-      "additions": 186,
-      "deletions": 1,
-      "filesChanged": 2,
-      "date": "2026-12-12T13:20:35Z",
-      "url": "https://github.com/KhannaSparsh0001/yantradesk/commit/db37c3e2a5220739bdc037ca67571ae32cb04dd5"
-    },
-    {
-      "sha": "f09a964",
-      "repo": "KhannaSparsh0001/yantradesk",
-      "type": "chore",
-      "domain": "Rust systems",
-      "headline": "Merge pull request #2 from KingSahil/feat/whatsapp-status-and-guided-tour",
-      "additions": 147,
-      "deletions": 35,
-      "filesChanged": 7,
-      "date": "2026-12-12T11:28:40Z",
-      "url": "https://github.com/KhannaSparsh0001/yantradesk/commit/f09a9642a44c9d54f9a7f64e1ecc160a7c36c140"
     }
   ],
   "topRepos": [
+    {
+      "name": "daily",
+      "fullName": "KhannaSparsh0001/daily",
+      "url": "https://github.com/KhannaSparsh0001/daily",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushedAt": "2026-12-18T22:57:34Z",
+      "description": "git actions workflow based local solution to actually power the daily khanna of the portfolio website"
+    },
     {
       "name": "yantradesk",
       "fullName": "KhannaSparsh0001/yantradesk",
@@ -570,15 +488,6 @@
       "stars": 3,
       "pushedAt": "2026-12-18T14:11:47Z",
       "description": "agentic ai workflow to automate field maintaince work."
-    },
-    {
-      "name": "daily",
-      "fullName": "KhannaSparsh0001/daily",
-      "url": "https://github.com/KhannaSparsh0001/daily",
-      "language": "JavaScript",
-      "stars": 0,
-      "pushedAt": "2026-12-17T22:56:31Z",
-      "description": "git actions workflow based local solution to actually power the daily khanna of the portfolio website"
     },
     {
       "name": "me",
@@ -609,12 +518,12 @@
     }
   ],
   "baseline": {
-    "leadHeadline": "yantradesk Advances Rust systems Across 11 Commits",
-    "leadSubhead": "11 commits modified 20 files (+1373/-473 lines) in KhannaSparsh0001/yantradesk.",
+    "leadHeadline": "yantradesk Stabilizes Rust systems Across 4 Commits",
+    "leadSubhead": "4 commits modified 11 files (+464/-20 lines) in KhannaSparsh0001/yantradesk.",
     "leadParagraphs": [
-      "yantradesk led engineering activity over the past 7 days with 11 commits touching 20 files (+1373 additions, -473 deletions). Key changes include Merge branch 'main' of https://www.github.com/khannasparsh0001/yantradesk; add background SLA monitor, duplicate ticket gate, and vendor scorecard API; notify tech on HITL approval dispatch, notify vendor on QC_PENDING.",
-      "Across the broader workspace, 17 total commits spanned 4 active days (+4105/-905 lines), with parallel updates in me (3), daily (3)."
+      "yantradesk led engineering activity over the past 7 days with 4 commits touching 11 files (+464 additions, -20 deletions). Key changes include Merge branch 'main' of https://www.github.com/khannasparsh0001/yantradesk; add background SLA monitor, duplicate ticket gate, and vendor scorecard API; notify tech on HITL approval dispatch, notify vendor on QC_PENDING.",
+      "Across the broader workspace, 10 total commits spanned 3 active days (+3196/-452 lines), with parallel updates in me (3), daily (3)."
     ],
-    "editorNote": "Primary focus centered on yantradesk (Rust systems), accounting for 65% of tracked commits."
+    "editorNote": "Primary focus centered on yantradesk (Rust systems), accounting for 40% of tracked commits."
   }
 }
