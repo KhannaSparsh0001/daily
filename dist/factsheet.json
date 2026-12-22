@@ -1,34 +1,36 @@
 {
-  "generatedAt": "2026-12-22T01:42:35.906Z",
+  "generatedAt": "2026-12-22T23:55:06.686Z",
   "username": "KhannaSparsh0001",
   "windowDays": 7,
-  "since": "2026-12-15T01:42:35.906Z",
+  "since": "2026-12-15T23:55:06.686Z",
   "telemetry": {
-    "publicRepos": 90,
+    "publicRepos": 91,
     "commits": 20,
-    "additions": 1775,
-    "deletions": 316,
+    "additions": 3876,
+    "deletions": 540,
     "activeDays": 1,
-    "topLanguage": "C"
+    "topLanguage": "JavaScript"
   },
   "signals": {
-    "peakHourUtc": "11:00 UTC",
-    "cadenceLabel": "Daytime Builder",
-    "netNewPct": 85,
+    "peakHourUtc": "20:00 UTC",
+    "cadenceLabel": "Evening Shipper",
+    "netNewPct": 88,
     "buildMode": "Net New Build",
     "hotspotFile": {
-      "filename": "apps/quake/touchHUD/touchHUD.js",
-      "commits": 6
+      "filename": "tests/simulation.test.js",
+      "commits": 13
     },
     "heavyLifter": {
-      "sha": "9070285",
-      "repo": "KhannaSparsh0001/me",
-      "headline": "add force-directed physics, HiDPI canvas, 1-hop highlight, image lightbox, and mobile touch UX",
-      "additions": 499,
-      "deletions": 67,
-      "total": 566,
+      "sha": "c7d65ed",
+      "repo": "KhannaSparsh0001/simple-sandbox",
+      "headline": "replace Tool/View cyclers with dropdowns and lock 100vh responsive canvas fit",
+      "additions": 314,
+      "deletions": 82,
+      "total": 396,
       "topFiles": [
-        "theme/neural.html"
+        "index.html",
+        "src/ui/PlaygroundApp.js",
+        "styles/playground.css"
       ]
     }
   },
@@ -64,9 +66,9 @@
     {
       "date": "2026-12-20",
       "label": "Sun",
-      "commits": 20,
-      "additions": 1775,
-      "deletions": 316
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
     },
     {
       "date": "2026-12-21",
@@ -78,413 +80,400 @@
     {
       "date": "2026-12-22",
       "label": "Tue",
-      "commits": 0,
-      "additions": 0,
-      "deletions": 0
+      "commits": 20,
+      "additions": 3876,
+      "deletions": 540
     }
   ],
   "domainBreakdown": [
     {
       "domain": "JavaScript/TypeScript",
-      "commits": 11,
-      "pct": 55
+      "commits": 18,
+      "pct": 90
     },
     {
       "domain": "UI/frontend",
-      "commits": 6,
-      "pct": 30
-    },
-    {
-      "domain": "config/tooling",
-      "commits": 1,
-      "pct": 5
-    },
-    {
-      "domain": "documentation",
-      "commits": 1,
-      "pct": 5
-    },
-    {
-      "domain": "Python/AI",
-      "commits": 1,
-      "pct": 5
+      "commits": 2,
+      "pct": 10
     }
   ],
   "directoryFootprint": [
     {
-      "dir": "apps/",
-      "files": 11,
-      "pct": 37
-    },
-    {
-      "dir": "quake-weapon/",
-      "files": 7,
-      "pct": 23
-    },
-    {
-      "dir": "shared/",
-      "files": 3,
-      "pct": 10
+      "dir": "src/",
+      "files": 13,
+      "pct": 72
     },
     {
       "dir": "(root)",
-      "files": 3,
-      "pct": 10
+      "files": 2,
+      "pct": 11
     },
     {
-      "dir": "theme/",
+      "dir": "tests/",
       "files": 1,
-      "pct": 3
+      "pct": 6
     },
     {
-      "dir": "data/",
+      "dir": "docs/",
       "files": 1,
-      "pct": 3
+      "pct": 6
+    },
+    {
+      "dir": "styles/",
+      "files": 1,
+      "pct": 6
     }
   ],
   "pullQuote": {
-    "sha": "8ce3f74",
-    "repo": "KhannaSparsh0001/me",
-    "text": "- Add renderProjectImages() in shared/hydrator.js and pass mediaHtml to SPARSH_THEME_RENDERER",
-    "date": "2026-12-20T18:12:46Z"
+    "sha": "54db04d",
+    "repo": "KhannaSparsh0001/simple-sandbox",
+    "text": "- Add density-based displacement for powders, liquids, and gases plus viscosity-driven liquid spreading",
+    "date": "2026-12-22T19:28:37Z"
   },
   "briefs": [],
   "manualDispatches": [],
   "leadWorkstream": {
-    "repo": "KhannaSparsh0001/me",
-    "shortName": "me",
-    "repoUrl": "https://github.com/KhannaSparsh0001/me",
-    "language": "C",
-    "description": "portfolio website",
+    "repo": "KhannaSparsh0001/simple-sandbox",
+    "shortName": "simple-sandbox",
+    "repoUrl": "https://github.com/KhannaSparsh0001/simple-sandbox",
+    "language": "JavaScript",
+    "description": "simple physics based sandbox",
     "commitCount": 20,
-    "additions": 1775,
-    "deletions": 316,
-    "filesChanged": 30,
+    "additions": 3876,
+    "deletions": 540,
+    "filesChanged": 18,
     "topFiles": [
-      "theme/neural.html",
-      "data/profile.json",
-      ".agent/rules/theme-protocol.md",
-      "shared/realm-switcher.js",
-      "studio-server.js",
-      "js/studio-app.js"
+      "src/behaviours/reactions.js",
+      "src/behaviours/tools.js",
+      "src/core/Simulation.js",
+      "src/core/presets.js",
+      "tests/simulation.test.js",
+      "src/audio/soundEngine.js"
     ],
     "primaryDomain": "JavaScript/TypeScript",
     "primaryType": "feat",
     "typeCounts": {
-      "feat": 9,
-      "chore": 4,
-      "docs": 1,
-      "fix": 6
+      "fix": 4,
+      "feat": 15,
+      "perf": 1
     },
-    "impactScore": 71.031,
+    "impactScore": 72.109,
     "highlights": [
-      "add force-directed physics, HiDPI canvas, 1-hop highlight, image lightbox, and mobile touch UX",
-      "themes(removed experimental themes)",
-      "add theme design protocol for auto-discovery, hydrator sync, and switcher integration",
-      "sync neural graph with hydrator.js, Studio, Realm Switcher preview, and node-selected media",
-      "add live iframe preview fallback, ellipsis truncation, and cleaner theme title parsing"
+      "fix explosive/wire triggers, laser glass pass-through, steam life, and heat clamping",
+      "trigger WebAudio sounds from reaction/circuit events and resume AudioContext",
+      "fix critter gravity for zero-G/inverted modes and add 6 new presets",
+      "add procedural WebAudio sound effects and RLE shareable world links",
+      "add Procedural Terrain generator and live FPS/material breakdown HUD"
     ],
-    "latestDate": "2026-12-20T22:51:26Z"
+    "latestDate": "2026-12-22T20:53:32Z"
   },
   "workstreams": [
     {
-      "repo": "KhannaSparsh0001/me",
-      "shortName": "me",
-      "repoUrl": "https://github.com/KhannaSparsh0001/me",
-      "language": "C",
-      "description": "portfolio website",
+      "repo": "KhannaSparsh0001/simple-sandbox",
+      "shortName": "simple-sandbox",
+      "repoUrl": "https://github.com/KhannaSparsh0001/simple-sandbox",
+      "language": "JavaScript",
+      "description": "simple physics based sandbox",
       "commitCount": 20,
-      "additions": 1775,
-      "deletions": 316,
-      "filesChanged": 30,
+      "additions": 3876,
+      "deletions": 540,
+      "filesChanged": 18,
       "topFiles": [
-        "theme/neural.html",
-        "data/profile.json",
-        ".agent/rules/theme-protocol.md",
-        "shared/realm-switcher.js",
-        "studio-server.js",
-        "js/studio-app.js"
+        "src/behaviours/reactions.js",
+        "src/behaviours/tools.js",
+        "src/core/Simulation.js",
+        "src/core/presets.js",
+        "tests/simulation.test.js",
+        "src/audio/soundEngine.js"
       ],
       "primaryDomain": "JavaScript/TypeScript",
       "primaryType": "feat",
       "typeCounts": {
-        "feat": 9,
-        "chore": 4,
-        "docs": 1,
-        "fix": 6
+        "fix": 4,
+        "feat": 15,
+        "perf": 1
       },
-      "impactScore": 71.031,
+      "impactScore": 72.109,
       "highlights": [
-        "add force-directed physics, HiDPI canvas, 1-hop highlight, image lightbox, and mobile touch UX",
-        "themes(removed experimental themes)",
-        "add theme design protocol for auto-discovery, hydrator sync, and switcher integration",
-        "sync neural graph with hydrator.js, Studio, Realm Switcher preview, and node-selected media",
-        "add live iframe preview fallback, ellipsis truncation, and cleaner theme title parsing"
+        "fix explosive/wire triggers, laser glass pass-through, steam life, and heat clamping",
+        "trigger WebAudio sounds from reaction/circuit events and resume AudioContext",
+        "fix critter gravity for zero-G/inverted modes and add 6 new presets",
+        "add procedural WebAudio sound effects and RLE shareable world links",
+        "add Procedural Terrain generator and live FPS/material breakdown HUD"
       ],
-      "latestDate": "2026-12-20T22:51:26Z"
+      "latestDate": "2026-12-22T20:53:32Z"
     }
   ],
   "wireItems": [
     {
-      "repo": "KhannaSparsh0001/me",
-      "shortName": "me",
+      "repo": "KhannaSparsh0001/simple-sandbox",
+      "shortName": "simple-sandbox",
       "domain": "JavaScript/TypeScript",
       "commits": 20,
-      "additions": 1775,
-      "deletions": 316,
-      "summary": "add force-directed physics, HiDPI canvas, 1-hop highlight, image lightbox, and mobile touch UX"
+      "additions": 3876,
+      "deletions": 540,
+      "summary": "fix explosive/wire triggers, laser glass pass-through, steam life, and heat clamping"
     }
   ],
   "ledger": [
     {
-      "sha": "9070285",
-      "repo": "KhannaSparsh0001/me",
-      "type": "feat",
-      "domain": "UI/frontend",
-      "headline": "add force-directed physics, HiDPI canvas, 1-hop highlight, image lightbox, and mobile touch UX",
-      "additions": 499,
-      "deletions": 67,
-      "filesChanged": 1,
-      "date": "2026-12-20T22:51:26Z",
-      "url": "https://github.com/KhannaSparsh0001/me/commit/9070285e7a6a5a12e17d6027808abbccf510630a"
-    },
-    {
-      "sha": "08e9661",
-      "repo": "KhannaSparsh0001/me",
-      "type": "chore",
-      "domain": "config/tooling",
-      "headline": "themes(removed experimental themes)",
-      "additions": 9,
-      "deletions": 9,
-      "filesChanged": 1,
-      "date": "2026-12-20T22:33:13Z",
-      "url": "https://github.com/KhannaSparsh0001/me/commit/08e9661e498f1e9952a975e9ccfbfe44ba446c1b"
-    },
-    {
-      "sha": "6633248",
-      "repo": "KhannaSparsh0001/me",
-      "type": "docs",
-      "domain": "documentation",
-      "headline": "add theme design protocol for auto-discovery, hydrator sync, and switcher integration",
-      "additions": 51,
-      "deletions": 0,
-      "filesChanged": 1,
-      "date": "2026-12-20T20:43:47Z",
-      "url": "https://github.com/KhannaSparsh0001/me/commit/66332486cefb08ea20144f90c0a6fd2c9896c4d8"
-    },
-    {
-      "sha": "3b751e6",
-      "repo": "KhannaSparsh0001/me",
-      "type": "feat",
-      "domain": "JavaScript/TypeScript",
-      "headline": "sync neural graph with hydrator.js, Studio, Realm Switcher preview, and node-selected media",
-      "additions": 290,
-      "deletions": 14,
-      "filesChanged": 3,
-      "date": "2026-12-20T20:41:43Z",
-      "url": "https://github.com/KhannaSparsh0001/me/commit/3b751e6daa5e8c04be0169b2b2e923963576bf9c"
-    },
-    {
-      "sha": "f902035",
-      "repo": "KhannaSparsh0001/me",
+      "sha": "51978e2",
+      "repo": "KhannaSparsh0001/simple-sandbox",
       "type": "fix",
       "domain": "JavaScript/TypeScript",
-      "headline": "add live iframe preview fallback, ellipsis truncation, and cleaner theme title parsing",
-      "additions": 87,
-      "deletions": 19,
-      "filesChanged": 3,
-      "date": "2026-12-20T18:45:25Z",
-      "url": "https://github.com/KhannaSparsh0001/me/commit/f9020356ad9f96b601a0287a3a34a3d7e2161ed8"
-    },
-    {
-      "sha": "2eb5f14",
-      "repo": "KhannaSparsh0001/me",
-      "type": "feat",
-      "domain": "JavaScript/TypeScript",
-      "headline": "auto-discover theme/*.html files as unselected Realm Switcher entries",
-      "additions": 121,
-      "deletions": 1,
-      "filesChanged": 2,
-      "date": "2026-12-20T18:29:41Z",
-      "url": "https://github.com/KhannaSparsh0001/me/commit/2eb5f147d0334b7237f764af54e5619d3eb80f32"
-    },
-    {
-      "sha": "8ce3f74",
-      "repo": "KhannaSparsh0001/me",
-      "type": "feat",
-      "domain": "JavaScript/TypeScript",
-      "headline": "add opt-in project section images and theme contract validator",
-      "additions": 188,
-      "deletions": 3,
-      "filesChanged": 3,
-      "date": "2026-12-20T18:12:46Z",
-      "url": "https://github.com/KhannaSparsh0001/me/commit/8ce3f745c9da03f8b319b9d42a7929076e9cd759"
-    },
-    {
-      "sha": "ee9c731",
-      "repo": "KhannaSparsh0001/me",
-      "type": "feat",
-      "domain": "JavaScript/TypeScript",
-      "headline": "bring DOOM & Wolf3D touch pad up to par with dynamic stick, 360° sprint ring, and smooth aim",
-      "additions": 101,
-      "deletions": 70,
-      "filesChanged": 1,
-      "date": "2026-12-20T16:25:50Z",
-      "url": "https://github.com/KhannaSparsh0001/me/commit/ee9c7316ec131e8de94a2766c4151e35cad32cf3"
-    },
-    {
-      "sha": "34d2707",
-      "repo": "KhannaSparsh0001/me",
-      "type": "fix",
-      "domain": "JavaScript/TypeScript",
-      "headline": "route left stick to menu nav and use Key.dest.menu so movement resumes in-game",
-      "additions": 6,
-      "deletions": 4,
-      "filesChanged": 1,
-      "date": "2026-12-20T15:45:16Z",
-      "url": "https://github.com/KhannaSparsh0001/me/commit/34d2707ab75c61b4be04a9ac8c6223fb9bc3945b"
-    },
-    {
-      "sha": "3339596",
-      "repo": "KhannaSparsh0001/me",
-      "type": "feat",
-      "domain": "JavaScript/TypeScript",
-      "headline": "route left joystick to menu D-pad navigation when Quake menu is open",
-      "additions": 44,
-      "deletions": 14,
-      "filesChanged": 1,
-      "date": "2026-12-20T12:26:05Z",
-      "url": "https://github.com/KhannaSparsh0001/me/commit/33395968e5d91b26a923d7ca5aa2df9da233c22f"
-    },
-    {
-      "sha": "87674b7",
-      "repo": "KhannaSparsh0001/me",
-      "type": "fix",
-      "domain": "JavaScript/TypeScript",
-      "headline": "filter radial WeaponWheel to owned weapons and fix badge hold-release",
-      "additions": 62,
+      "headline": "fix explosive/wire triggers, laser glass pass-through, steam life, and heat clamping",
+      "additions": 81,
       "deletions": 24,
-      "filesChanged": 2,
-      "date": "2026-12-20T12:17:56Z",
-      "url": "https://github.com/KhannaSparsh0001/me/commit/87674b736182b7c6cba08f6067afe39a391ec926"
+      "filesChanged": 5,
+      "date": "2026-12-22T20:53:32Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/51978e285ffa82f798236571d0dfcbb91dd03fa5"
     },
     {
-      "sha": "d88e212",
-      "repo": "KhannaSparsh0001/me",
-      "type": "feat",
-      "domain": "Python/AI",
-      "headline": "normalize and vertically flip weapon HUD sprites (128x128)",
-      "additions": 84,
-      "deletions": 0,
-      "filesChanged": 8,
-      "date": "2026-12-20T12:05:47Z",
-      "url": "https://github.com/KhannaSparsh0001/me/commit/d88e2123a605dca4c2a7c06fbc909c2c374a0d5e"
-    },
-    {
-      "sha": "3368e65",
-      "repo": "KhannaSparsh0001/me",
+      "sha": "d534e5f",
+      "repo": "KhannaSparsh0001/simple-sandbox",
       "type": "fix",
-      "domain": "UI/frontend",
-      "headline": "scale JS-DOS container/canvas to full mobile height and hide inner status bar",
-      "additions": 48,
+      "domain": "JavaScript/TypeScript",
+      "headline": "trigger WebAudio sounds from reaction/circuit events and resume AudioContext",
+      "additions": 47,
       "deletions": 28,
-      "filesChanged": 2,
-      "date": "2026-12-20T11:34:24Z",
-      "url": "https://github.com/KhannaSparsh0001/me/commit/3368e655b6a3d104ad461842affe0c820c7c1346"
+      "filesChanged": 5,
+      "date": "2026-12-22T20:44:57Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/d534e5f31fa65a673c577157b3e59f0b7c9d04e5"
     },
     {
-      "sha": "e622a6c",
-      "repo": "KhannaSparsh0001/me",
-      "type": "fix",
+      "sha": "15882da",
+      "repo": "KhannaSparsh0001/simple-sandbox",
+      "type": "feat",
       "domain": "JavaScript/TypeScript",
-      "headline": "disable browser confirm popup when starting a new game",
-      "additions": 0,
-      "deletions": 2,
-      "filesChanged": 1,
-      "date": "2026-12-20T11:30:36Z",
-      "url": "https://github.com/KhannaSparsh0001/me/commit/e622a6c88e2a10604c6f039d0919aa78acf4e0eb"
+      "headline": "fix critter gravity for zero-G/inverted modes and add 6 new presets",
+      "additions": 186,
+      "deletions": 10,
+      "filesChanged": 4,
+      "date": "2026-12-22T20:41:36Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/15882da29f4698a6f043fae1ed47c0c728899390"
     },
     {
-      "sha": "5b85916",
-      "repo": "KhannaSparsh0001/me",
-      "type": "chore",
-      "domain": "UI/frontend",
-      "headline": "unpin Creative Studio from quick-launch tray and keep Paint in Program Manager",
-      "additions": 3,
+      "sha": "fa22529",
+      "repo": "KhannaSparsh0001/simple-sandbox",
+      "type": "feat",
+      "domain": "JavaScript/TypeScript",
+      "headline": "add procedural WebAudio sound effects and RLE shareable world links",
+      "additions": 246,
       "deletions": 4,
-      "filesChanged": 1,
-      "date": "2026-12-20T11:17:26Z",
-      "url": "https://github.com/KhannaSparsh0001/me/commit/5b859168ae1c9a2d566deeb16a573a2deba74dd3"
+      "filesChanged": 6,
+      "date": "2026-12-22T20:37:56Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/fa22529c8463065a635505c241ae5c03390dbf48"
     },
     {
-      "sha": "1bd4c26",
-      "repo": "KhannaSparsh0001/me",
-      "type": "chore",
-      "domain": "UI/frontend",
-      "headline": "ui-ux-enhancement(icon tray): removed the paint app icon for the tray to be actually less congested",
-      "additions": 2,
-      "deletions": 3,
-      "filesChanged": 1,
-      "date": "2026-12-20T11:13:47Z",
-      "url": "https://github.com/KhannaSparsh0001/me/commit/1bd4c26a6584de9a4e43fe7b1715caef942e575d"
-    },
-    {
-      "sha": "57d260f",
-      "repo": "KhannaSparsh0001/me",
+      "sha": "bb82fc2",
+      "repo": "KhannaSparsh0001/simple-sandbox",
       "type": "feat",
       "domain": "JavaScript/TypeScript",
-      "headline": "boost right-stick aim sensitivity and add X/Y sensitivity sliders",
-      "additions": 41,
-      "deletions": 13,
-      "filesChanged": 3,
-      "date": "2026-12-20T11:09:54Z",
-      "url": "https://github.com/KhannaSparsh0001/me/commit/57d260fa5c340414c53b56bbe7e3de75434b710f"
+      "headline": "add Procedural Terrain generator and live FPS/material breakdown HUD",
+      "additions": 130,
+      "deletions": 7,
+      "filesChanged": 4,
+      "date": "2026-12-22T20:34:32Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/bb82fc284f6ecac58d6b49ef10b2776e452cba10"
     },
     {
-      "sha": "d700bab",
-      "repo": "KhannaSparsh0001/me",
+      "sha": "50d4e18",
+      "repo": "KhannaSparsh0001/simple-sandbox",
       "type": "feat",
       "domain": "JavaScript/TypeScript",
-      "headline": "link quake-weapon/no-bg PNG sprites to Weapon Slider and Radial Wheel",
-      "additions": 30,
-      "deletions": 14,
+      "headline": "add Select/Paste clipboard, Gravity/Ambient Temp controls, and docs/suggestions.md",
+      "additions": 243,
+      "deletions": 37,
+      "filesChanged": 7,
+      "date": "2026-12-22T20:32:31Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/50d4e18604ee000004ab3a28f2377efff1e81359"
+    },
+    {
+      "sha": "3f75daf",
+      "repo": "KhannaSparsh0001/simple-sandbox",
+      "type": "feat",
+      "domain": "JavaScript/TypeScript",
+      "headline": "add instant BFS wire propagation, Lamp, NOT gate, interactive Switch, and directional devices",
+      "additions": 292,
+      "deletions": 74,
+      "filesChanged": 7,
+      "date": "2026-12-22T20:30:12Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/3f75daf705a7ff2f3a97d118a21813290e1384db"
+    },
+    {
+      "sha": "7cae0c9",
+      "repo": "KhannaSparsh0001/simple-sandbox",
+      "type": "feat",
+      "domain": "JavaScript/TypeScript",
+      "headline": "add Electrical Circuits multi-stage preset",
+      "additions": 66,
+      "deletions": 0,
+      "filesChanged": 1,
+      "date": "2026-12-22T20:27:13Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/7cae0c917bc83ce49b12828cf98a2c3ca8c72772"
+    },
+    {
+      "sha": "fef4b3e",
+      "repo": "KhannaSparsh0001/simple-sandbox",
+      "type": "feat",
+      "domain": "JavaScript/TypeScript",
+      "headline": "add animated fire/lava/water, fading gases, readable devices, and energy glow",
+      "additions": 91,
+      "deletions": 0,
+      "filesChanged": 1,
+      "date": "2026-12-22T20:23:57Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/fef4b3ec2a73aa0ed7d1620ab9114677159679ec"
+    },
+    {
+      "sha": "df3f5e6",
+      "repo": "KhannaSparsh0001/simple-sandbox",
+      "type": "feat",
+      "domain": "JavaScript/TypeScript",
+      "headline": "add per-pixel grain and patterned solids (brick, wood, glass, steel)",
+      "additions": 112,
+      "deletions": 56,
       "filesChanged": 2,
-      "date": "2026-12-20T11:06:27Z",
-      "url": "https://github.com/KhannaSparsh0001/me/commit/d700bab1c4c3da7e6d98d012aef21a0bf7ce9446"
+      "date": "2026-12-22T20:21:59Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/df3f5e63118d8e41fe8e4ac4c76268553da88605"
     },
     {
-      "sha": "fae985a",
-      "repo": "KhannaSparsh0001/me",
+      "sha": "3933cfe",
+      "repo": "KhannaSparsh0001/simple-sandbox",
+      "type": "feat",
+      "domain": "JavaScript/TypeScript",
+      "headline": "add cellular Ant, Fish, Firefly, and Worm critters",
+      "additions": 289,
+      "deletions": 1,
+      "filesChanged": 8,
+      "date": "2026-12-22T20:19:54Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/3933cfe76b980eca676a8d0862e2e10bbf3f7486"
+    },
+    {
+      "sha": "6c0e7fc",
+      "repo": "KhannaSparsh0001/simple-sandbox",
+      "type": "feat",
+      "domain": "JavaScript/TypeScript",
+      "headline": "replace single demo button with 6 curated sandbox presets",
+      "additions": 221,
+      "deletions": 30,
+      "filesChanged": 5,
+      "date": "2026-12-22T20:10:31Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/6c0e7fca990627c42851f0b5a0b19cf3a995331d"
+    },
+    {
+      "sha": "b272939",
+      "repo": "KhannaSparsh0001/simple-sandbox",
       "type": "fix",
       "domain": "UI/frontend",
-      "headline": "align HUD v2 top-right controls, lower weapon slider, and enlarge walk stick (+17%)",
-      "additions": 34,
-      "deletions": 22,
-      "filesChanged": 6,
-      "date": "2026-12-20T10:58:55Z",
-      "url": "https://github.com/KhannaSparsh0001/me/commit/fae985afe808074d5112a1dfca5c203d50805586"
+      "headline": "replace native color dialog with inline modal color picker and fix [hidden] CSS",
+      "additions": 100,
+      "deletions": 9,
+      "filesChanged": 3,
+      "date": "2026-12-22T20:01:13Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/b27293944e6d0faf67fbbbb07cc6fd06cc69471f"
     },
     {
-      "sha": "06fe9dd",
-      "repo": "KhannaSparsh0001/me",
-      "type": "chore",
+      "sha": "254d710",
+      "repo": "KhannaSparsh0001/simple-sandbox",
+      "type": "feat",
+      "domain": "JavaScript/TypeScript",
+      "headline": "replace prompt/alert with custom material modal form and full physics properties",
+      "additions": 285,
+      "deletions": 12,
+      "filesChanged": 6,
+      "date": "2026-12-22T19:56:39Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/254d7109efe77d4a8f7c3ada8297dfa1146e71c4"
+    },
+    {
+      "sha": "c7d65ed",
+      "repo": "KhannaSparsh0001/simple-sandbox",
+      "type": "fix",
       "domain": "UI/frontend",
-      "headline": "music-app(mobile-support): added the mobile support for the music generate app by arranging the multiple menus into tabs based interface",
-      "additions": 75,
-      "deletions": 5,
-      "filesChanged": 2,
-      "date": "2026-12-20T10:45:02Z",
-      "url": "https://github.com/KhannaSparsh0001/me/commit/06fe9ddcb87b296290e2738db059d154dc4ad192"
+      "headline": "replace Tool/View cyclers with dropdowns and lock 100vh responsive canvas fit",
+      "additions": 314,
+      "deletions": 82,
+      "filesChanged": 3,
+      "date": "2026-12-22T19:51:32Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/c7d65ed7422cf357fcbb7d143375b3ee5b3500dc"
+    },
+    {
+      "sha": "baa63ba",
+      "repo": "KhannaSparsh0001/simple-sandbox",
+      "type": "perf",
+      "domain": "JavaScript/TypeScript",
+      "headline": "implement Phase 7 16x16 chunk sleeping and update docs",
+      "additions": 151,
+      "deletions": 70,
+      "filesChanged": 4,
+      "date": "2026-12-22T19:36:08Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/baa63badb1e36be7b2d705731aa6e0d5fc774d6c"
+    },
+    {
+      "sha": "03c64d3",
+      "repo": "KhannaSparsh0001/simple-sandbox",
+      "type": "feat",
+      "domain": "JavaScript/TypeScript",
+      "headline": "implement Phase 6 search, rect/fill tools, pan/zoom, and overlays",
+      "additions": 272,
+      "deletions": 13,
+      "filesChanged": 6,
+      "date": "2026-12-22T19:33:33Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/03c64d300b61fd6b89dac6be5de2c79902733dfa"
+    },
+    {
+      "sha": "6b9dd7f",
+      "repo": "KhannaSparsh0001/simple-sandbox",
+      "type": "feat",
+      "domain": "JavaScript/TypeScript",
+      "headline": "implement Phase 5 mechanical components",
+      "additions": 181,
+      "deletions": 0,
+      "filesChanged": 4,
+      "date": "2026-12-22T19:32:22Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/6b9dd7f39dcb1feff06d841a4e3801f2973345a0"
+    },
+    {
+      "sha": "51b28f9",
+      "repo": "KhannaSparsh0001/simple-sandbox",
+      "type": "feat",
+      "domain": "JavaScript/TypeScript",
+      "headline": "implement Phase 4 organic growth, electrical propagation, and tool refinements",
+      "additions": 257,
+      "deletions": 36,
+      "filesChanged": 5,
+      "date": "2026-12-22T19:29:38Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/51b28f9fa03d5520f510d6bc62c31fc4fcdb364e"
+    },
+    {
+      "sha": "54db04d",
+      "repo": "KhannaSparsh0001/simple-sandbox",
+      "type": "feat",
+      "domain": "JavaScript/TypeScript",
+      "headline": "implement Phase 3 density displacement, thermal conduction, and reactions",
+      "additions": 312,
+      "deletions": 47,
+      "filesChanged": 8,
+      "date": "2026-12-22T19:28:37Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/54db04d19d7890894ea88cfc14bf26e2f59d6e94"
     }
   ],
   "topRepos": [
+    {
+      "name": "simple-sandbox",
+      "fullName": "KhannaSparsh0001/simple-sandbox",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushedAt": "2026-12-22T20:53:43Z",
+      "description": "simple physics based sandbox"
+    },
     {
       "name": "me",
       "fullName": "KhannaSparsh0001/me",
       "url": "https://github.com/KhannaSparsh0001/me",
       "language": "C",
       "stars": 1,
-      "pushedAt": "2026-12-21T20:48:18Z",
+      "pushedAt": "2026-12-22T20:50:36Z",
       "description": "portfolio website"
     },
     {
@@ -493,7 +482,7 @@
       "url": "https://github.com/KhannaSparsh0001/daily",
       "language": "JavaScript",
       "stars": 0,
-      "pushedAt": "2026-12-20T22:38:16Z",
+      "pushedAt": "2026-12-22T01:42:38Z",
       "description": "git actions workflow based local solution to actually power the daily khanna of the portfolio website"
     },
     {
@@ -525,12 +514,12 @@
     }
   ],
   "baseline": {
-    "leadHeadline": "me Ships JavaScript/TypeScript Across 20 Commits",
-    "leadSubhead": "20 commits modified 30 files (+1775/-316 lines) in KhannaSparsh0001/me.",
+    "leadHeadline": "simple-sandbox Ships JavaScript/TypeScript Across 20 Commits",
+    "leadSubhead": "20 commits modified 18 files (+3876/-540 lines) in KhannaSparsh0001/simple-sandbox.",
     "leadParagraphs": [
-      "me led engineering activity over the past 7 days with 20 commits touching 30 files (+1775 additions, -316 deletions). Key changes include add force-directed physics, HiDPI canvas, 1-hop highlight, image lightbox, and mobile touch UX; themes(removed experimental themes); add theme design protocol for auto-discovery, hydrator sync, and switcher integration.",
-      "Across the workspace, 20 total commits spanned 1 active day (+1775/-316 lines), primarily in C."
+      "simple-sandbox led engineering activity over the past 7 days with 20 commits touching 18 files (+3876 additions, -540 deletions). Key changes include fix explosive/wire triggers, laser glass pass-through, steam life, and heat clamping; trigger WebAudio sounds from reaction/circuit events and resume AudioContext; fix critter gravity for zero-G/inverted modes and add 6 new presets.",
+      "Across the workspace, 20 total commits spanned 1 active day (+3876/-540 lines), primarily in JavaScript."
     ],
-    "editorNote": "Primary focus centered on me (JavaScript/TypeScript), accounting for 100% of tracked commits."
+    "editorNote": "Primary focus centered on simple-sandbox (JavaScript/TypeScript), accounting for 100% of tracked commits."
   }
 }
