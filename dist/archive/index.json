@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-23",
+    "path": "archive/2026-12-23.json",
+    "headline": "simple-sandbox Ships JavaScript/TypeScript Across 20 Commits",
+    "commits": 20,
+    "mode": "deterministic"
+  },
+  {
     "date": "2026-12-22",
     "path": "archive/2026-12-22.json",
     "headline": "simple-sandbox Ships JavaScript/TypeScript Across 20 Commits",
