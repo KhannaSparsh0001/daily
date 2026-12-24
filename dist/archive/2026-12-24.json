@@ -1,0 +1,471 @@
+{
+  "generatedAt": "2026-12-24T23:39:45.219Z",
+  "windowDays": 7,
+  "mode": "deterministic",
+  "username": "KhannaSparsh0001",
+  "telemetry": {
+    "publicRepos": 91,
+    "commits": 20,
+    "additions": 2109,
+    "deletions": 216,
+    "activeDays": 1,
+    "topLanguage": "JavaScript"
+  },
+  "deltas": {
+    "previousDate": "2026-12-23",
+    "commitDelta": 0
+  },
+  "signals": {
+    "peakHourUtc": "14:00 UTC",
+    "cadenceLabel": "Daytime Builder",
+    "netNewPct": 91,
+    "buildMode": "Net New Build",
+    "hotspotFile": {
+      "filename": "tests/simulation.test.js",
+      "commits": 9
+    },
+    "heavyLifter": {
+      "sha": "b4a7e5b",
+      "repo": "KhannaSparsh0001/simple-sandbox",
+      "headline": "add World & Biosphere Stats modal with live sparklines and evolution metrics",
+      "additions": 393,
+      "deletions": 0,
+      "total": 393,
+      "topFiles": [
+        "index.html",
+        "src/core/StatsTracker.js",
+        "src/ui/PlaygroundApp.js"
+      ]
+    }
+  },
+  "dailyActivity": [
+    {
+      "date": "2026-12-18",
+      "label": "Fri",
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-12-19",
+      "label": "Sat",
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-12-20",
+      "label": "Sun",
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-12-21",
+      "label": "Mon",
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-12-22",
+      "label": "Tue",
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-12-23",
+      "label": "Wed",
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-12-24",
+      "label": "Thu",
+      "commits": 20,
+      "additions": 2109,
+      "deletions": 216
+    }
+  ],
+  "domainBreakdown": [
+    {
+      "domain": "JavaScript/TypeScript",
+      "commits": 14,
+      "pct": 70
+    },
+    {
+      "domain": "documentation",
+      "commits": 3,
+      "pct": 15
+    },
+    {
+      "domain": "UI/frontend",
+      "commits": 3,
+      "pct": 15
+    }
+  ],
+  "directoryFootprint": [
+    {
+      "dir": "src/",
+      "files": 14,
+      "pct": 70
+    },
+    {
+      "dir": "tests/",
+      "files": 2,
+      "pct": 10
+    },
+    {
+      "dir": "(root)",
+      "files": 2,
+      "pct": 10
+    },
+    {
+      "dir": "docs/",
+      "files": 1,
+      "pct": 5
+    },
+    {
+      "dir": "styles/",
+      "files": 1,
+      "pct": 5
+    }
+  ],
+  "pullQuote": {
+    "sha": "18981c9",
+    "repo": "KhannaSparsh0001/simple-sandbox",
+    "text": "in custom modal",
+    "date": "2026-12-24T14:37:32Z"
+  },
+  "briefs": [],
+  "manualDispatches": [],
+  "wireItems": [
+    {
+      "repo": "KhannaSparsh0001/simple-sandbox",
+      "shortName": "simple-sandbox",
+      "domain": "JavaScript/TypeScript",
+      "commits": 20,
+      "additions": 2109,
+      "deletions": 216,
+      "summary": "add v5 Cosmos, Quantum & Space-Condition Sandbox roadmap"
+    }
+  ],
+  "leadStory": {
+    "repo": "KhannaSparsh0001/simple-sandbox",
+    "repoUrl": "https://github.com/KhannaSparsh0001/simple-sandbox",
+    "headline": "simple-sandbox Ships JavaScript/TypeScript Across 20 Commits",
+    "subhead": "20 commits modified 20 files (+2109/-216 lines) in KhannaSparsh0001/simple-sandbox.",
+    "paragraphs": [
+      "simple-sandbox led engineering activity over the past 7 days with 20 commits touching 20 files (+2109 additions, -216 deletions). Key changes include add v5 Cosmos, Quantum & Space-Condition Sandbox roadmap; add parabolic ballistic gravity, axis-preserving collisions, solid powder streams, and calm sand rendering; make single-cell Neutrons wake and fly without air-drag stall, and soften grain shimmer.",
+      "Across the workspace, 20 total commits spanned 1 active day (+2109/-216 lines), primarily in JavaScript."
+    ],
+    "stats": {
+      "commits": 20,
+      "additions": 2109,
+      "deletions": 216,
+      "filesChanged": 20,
+      "impactScore": 71.184
+    }
+  },
+  "editorNote": "Primary focus centered on simple-sandbox (JavaScript/TypeScript), accounting for 100% of tracked commits.",
+  "ledger": [
+    {
+      "sha": "cf134b0",
+      "repo": "KhannaSparsh0001/simple-sandbox",
+      "type": "docs",
+      "domain": "documentation",
+      "headline": "add v5 Cosmos, Quantum & Space-Condition Sandbox roadmap",
+      "additions": 76,
+      "deletions": 0,
+      "filesChanged": 1,
+      "date": "2026-12-24T18:42:50Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/cf134b004cf703b2525b6888defe18d8d35d4310"
+    },
+    {
+      "sha": "e85f75e",
+      "repo": "KhannaSparsh0001/simple-sandbox",
+      "type": "fix",
+      "domain": "JavaScript/TypeScript",
+      "headline": "add parabolic ballistic gravity, axis-preserving collisions, solid powder streams, and calm sand rendering",
+      "additions": 54,
+      "deletions": 5,
+      "filesChanged": 4,
+      "date": "2026-12-24T18:30:47Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/e85f75e573e5340acb99483f43082afee708d410"
+    },
+    {
+      "sha": "2da662e",
+      "repo": "KhannaSparsh0001/simple-sandbox",
+      "type": "fix",
+      "domain": "JavaScript/TypeScript",
+      "headline": "make single-cell Neutrons wake and fly without air-drag stall, and soften grain shimmer",
+      "additions": 17,
+      "deletions": 3,
+      "filesChanged": 4,
+      "date": "2026-12-24T18:27:59Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/2da662ec1322cd774c9af3fc1bcffe99bbcd0c70"
+    },
+    {
+      "sha": "03d8383",
+      "repo": "KhannaSparsh0001/simple-sandbox",
+      "type": "fix",
+      "domain": "JavaScript/TypeScript",
+      "headline": "add ±2px Switch click tolerance and fix Mars Terraformer switch, gravity, and label",
+      "additions": 39,
+      "deletions": 10,
+      "filesChanged": 2,
+      "date": "2026-12-24T18:24:09Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/03d838388f9a90521152b404a5221e8f252b52fd"
+    },
+    {
+      "sha": "b4a7e5b",
+      "repo": "KhannaSparsh0001/simple-sandbox",
+      "type": "feat",
+      "domain": "JavaScript/TypeScript",
+      "headline": "add World & Biosphere Stats modal with live sparklines and evolution metrics",
+      "additions": 393,
+      "deletions": 0,
+      "filesChanged": 5,
+      "date": "2026-12-24T15:13:29Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/b4a7e5b8408874c15e1e9ddb3ce8cdd4a37a0631"
+    },
+    {
+      "sha": "b7114a9",
+      "repo": "KhannaSparsh0001/simple-sandbox",
+      "type": "chore",
+      "domain": "JavaScript/TypeScript",
+      "headline": "polish: show preset descriptions in banner, reset tooltips, purge deleted custom critters, and sync nightMode to worker",
+      "additions": 13,
+      "deletions": 1,
+      "filesChanged": 2,
+      "date": "2026-12-24T15:08:59Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/b7114a998dad04134f4ef2a77b3367163ee72360"
+    },
+    {
+      "sha": "fb0ce35",
+      "repo": "KhannaSparsh0001/simple-sandbox",
+      "type": "chore",
+      "domain": "UI/frontend",
+      "headline": "ui: redesign Help modal with category tabs, 2-column grid, and detailed guides",
+      "additions": 108,
+      "deletions": 89,
+      "filesChanged": 3,
+      "date": "2026-12-24T15:01:57Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/fb0ce35cec51cbf1fe9e0dd45af97c25c899ec2c"
+    },
+    {
+      "sha": "6f7785e",
+      "repo": "KhannaSparsh0001/simple-sandbox",
+      "type": "fix",
+      "domain": "UI/frontend",
+      "headline": "center Preset Browser Modal and wrap preset card descriptions cleanly",
+      "additions": 17,
+      "deletions": 6,
+      "filesChanged": 1,
+      "date": "2026-12-24T14:59:12Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/6f7785ee7729b9fce90894c2dc4b83c441a85e8b"
+    },
+    {
+      "sha": "21a4bff",
+      "repo": "KhannaSparsh0001/simple-sandbox",
+      "type": "feat",
+      "domain": "UI/frontend",
+      "headline": "replace preset dropdown with searchable, categorized Preset Browser Modal",
+      "additions": 208,
+      "deletions": 51,
+      "filesChanged": 4,
+      "date": "2026-12-24T14:48:46Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/21a4bff4aea39770dae1f4fb9e075ec2722b2b82"
+    },
+    {
+      "sha": "174fe68",
+      "repo": "KhannaSparsh0001/simple-sandbox",
+      "type": "feat",
+      "domain": "documentation",
+      "headline": "add 4 showcase presets (Glow Cave, White/Black Hole Arena, Beehive, Mars Terraformer)",
+      "additions": 142,
+      "deletions": 2,
+      "filesChanged": 2,
+      "date": "2026-12-24T14:46:16Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/174fe682181a1d02e385d6513e0438c79a6b6c19"
+    },
+    {
+      "sha": "0583bfc",
+      "repo": "KhannaSparsh0001/simple-sandbox",
+      "type": "docs",
+      "domain": "documentation",
+      "headline": "update Help guide, README, and renderer regression tests for v4 biosphere",
+      "additions": 44,
+      "deletions": 7,
+      "filesChanged": 3,
+      "date": "2026-12-24T14:44:45Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/0583bfc7a1289d8bb86663251160fa6bd589ef07"
+    },
+    {
+      "sha": "396ef30",
+      "repo": "KhannaSparsh0001/simple-sandbox",
+      "type": "feat",
+      "domain": "JavaScript/TypeScript",
+      "headline": "add biosphere telemetry counters and flora/custom-critter inspect readouts",
+      "additions": 193,
+      "deletions": 0,
+      "filesChanged": 1,
+      "date": "2026-12-24T14:43:23Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/396ef3010e2273db0bf65b36161f9662e171d885"
+    },
+    {
+      "sha": "b639794",
+      "repo": "KhannaSparsh0001/simple-sandbox",
+      "type": "feat",
+      "domain": "JavaScript/TypeScript",
+      "headline": "add biosphere telemetry counters and flora/custom-critter inspect readouts",
+      "additions": 25,
+      "deletions": 2,
+      "filesChanged": 1,
+      "date": "2026-12-24T14:39:57Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/b639794a5140608eeadd888ca19cbb9d04a93af8"
+    },
+    {
+      "sha": "18981c9",
+      "repo": "KhannaSparsh0001/simple-sandbox",
+      "type": "feat",
+      "domain": "JavaScript/TypeScript",
+      "headline": "add Critter life-form creator UI and hybrid spawning",
+      "additions": 113,
+      "deletions": 3,
+      "filesChanged": 3,
+      "date": "2026-12-24T14:37:32Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/18981c97b07eff0d86fe0cd8e8cc131fe37a77a1"
+    },
+    {
+      "sha": "e37b592",
+      "repo": "KhannaSparsh0001/simple-sandbox",
+      "type": "feat",
+      "domain": "JavaScript/TypeScript",
+      "headline": "add custom critter engine support, maxAgents=120 cap, and persistence",
+      "additions": 99,
+      "deletions": 17,
+      "filesChanged": 6,
+      "date": "2026-12-24T14:33:58Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/e37b592b9c70f4503274181d9550ecaca805c5a0"
+    },
+    {
+      "sha": "6d58c42",
+      "repo": "KhannaSparsh0001/simple-sandbox",
+      "type": "feat",
+      "domain": "JavaScript/TypeScript",
+      "headline": "add Spider web traps and Tardigrade Space cryptobiosis",
+      "additions": 104,
+      "deletions": 9,
+      "filesChanged": 7,
+      "date": "2026-12-24T14:31:23Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/6d58c427eecfa34aa40d5651219485a5933ba583"
+    },
+    {
+      "sha": "3d42f60",
+      "repo": "KhannaSparsh0001/simple-sandbox",
+      "type": "feat",
+      "domain": "JavaScript/TypeScript",
+      "headline": "add Frog predator, Bee pollinator, and Honey liquid",
+      "additions": 160,
+      "deletions": 4,
+      "filesChanged": 5,
+      "date": "2026-12-24T14:28:08Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/3d42f603da0ef7e055d09469c4718b5275425495"
+    },
+    {
+      "sha": "2aac811",
+      "repo": "KhannaSparsh0001/simple-sandbox",
+      "type": "feat",
+      "domain": "JavaScript/TypeScript",
+      "headline": "add Coral oxygenation/bleaching and nutrient-seeking Slime Mold",
+      "additions": 124,
+      "deletions": 1,
+      "filesChanged": 4,
+      "date": "2026-12-24T14:26:49Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/2aac8117ad0d09a65f243b968c306584187cda0c"
+    },
+    {
+      "sha": "ff3b908",
+      "repo": "KhannaSparsh0001/simple-sandbox",
+      "type": "feat",
+      "domain": "JavaScript/TypeScript",
+      "headline": "add Vine, Cactus, and bioluminescent Glow Flora biome plants",
+      "additions": 106,
+      "deletions": 3,
+      "filesChanged": 5,
+      "date": "2026-12-24T14:25:08Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/ff3b908534038e889eb61ef426f289aab4d2a177"
+    },
+    {
+      "sha": "ab6548e",
+      "repo": "KhannaSparsh0001/simple-sandbox",
+      "type": "feat",
+      "domain": "JavaScript/TypeScript",
+      "headline": "add root moisture uptake, branching Leaf canopies, and Seed drops",
+      "additions": 74,
+      "deletions": 3,
+      "filesChanged": 3,
+      "date": "2026-12-24T14:23:53Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/ab6548e22a225acba283fc93acaeb32b2ba163f1"
+    }
+  ],
+  "topRepos": [
+    {
+      "name": "simple-sandbox",
+      "fullName": "KhannaSparsh0001/simple-sandbox",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushedAt": "2026-12-24T18:44:17Z",
+      "description": "simple physics based sandbox"
+    },
+    {
+      "name": "me",
+      "fullName": "KhannaSparsh0001/me",
+      "url": "https://github.com/KhannaSparsh0001/me",
+      "language": "C",
+      "stars": 1,
+      "pushedAt": "2026-12-24T13:29:23Z",
+      "description": "portfolio website"
+    },
+    {
+      "name": "daily",
+      "fullName": "KhannaSparsh0001/daily",
+      "url": "https://github.com/KhannaSparsh0001/daily",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushedAt": "2026-12-23T23:48:36Z",
+      "description": "git actions workflow based local solution to actually power the daily khanna of the portfolio website"
+    },
+    {
+      "name": "yantradesk",
+      "fullName": "KhannaSparsh0001/yantradesk",
+      "url": "https://github.com/KhannaSparsh0001/yantradesk",
+      "language": "Rust",
+      "stars": 3,
+      "pushedAt": "2026-12-18T14:11:47Z",
+      "description": "agentic ai workflow to automate field maintaince work."
+    },
+    {
+      "name": "KhannaSparsh0001",
+      "fullName": "KhannaSparsh0001/KhannaSparsh0001",
+      "url": "https://github.com/KhannaSparsh0001/KhannaSparsh0001",
+      "language": null,
+      "stars": 0,
+      "pushedAt": "2026-12-02T00:24:13Z",
+      "description": "Profile"
+    },
+    {
+      "name": "OSC-India",
+      "fullName": "KhannaSparsh0001/OSC-India",
+      "url": "https://github.com/KhannaSparsh0001/OSC-India",
+      "language": "TypeScript",
+      "stars": 0,
+      "pushedAt": "2026-11-15T19:01:25Z",
+      "description": ""
+    }
+  ]
+}

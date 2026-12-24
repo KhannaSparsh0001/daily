@@ -1,47 +1,40 @@
 {
-  "generatedAt": "2026-12-23T23:48:33.430Z",
+  "generatedAt": "2026-12-24T23:39:45.219Z",
   "username": "KhannaSparsh0001",
   "windowDays": 7,
-  "since": "2026-12-16T23:48:33.430Z",
+  "since": "2026-12-17T23:39:45.219Z",
   "telemetry": {
     "publicRepos": 91,
     "commits": 20,
-    "additions": 2078,
-    "deletions": 146,
+    "additions": 2109,
+    "deletions": 216,
     "activeDays": 1,
     "topLanguage": "JavaScript"
   },
   "signals": {
-    "peakHourUtc": "19:00 UTC",
-    "cadenceLabel": "Evening Shipper",
-    "netNewPct": 93,
+    "peakHourUtc": "14:00 UTC",
+    "cadenceLabel": "Daytime Builder",
+    "netNewPct": 91,
     "buildMode": "Net New Build",
     "hotspotFile": {
-      "filename": "index.html",
-      "commits": 8
+      "filename": "tests/simulation.test.js",
+      "commits": 9
     },
     "heavyLifter": {
-      "sha": "f3e4a0d",
+      "sha": "b4a7e5b",
       "repo": "KhannaSparsh0001/simple-sandbox",
-      "headline": "add lab descriptions banner, Notes modal, and on-canvas Label tool",
-      "additions": 294,
-      "deletions": 19,
-      "total": 313,
+      "headline": "add World & Biosphere Stats modal with live sparklines and evolution metrics",
+      "additions": 393,
+      "deletions": 0,
+      "total": 393,
       "topFiles": [
         "index.html",
-        "src/core/World.js",
-        "src/core/presets.js"
+        "src/core/StatsTracker.js",
+        "src/ui/PlaygroundApp.js"
       ]
     }
   },
   "dailyActivity": [
-    {
-      "date": "2026-12-17",
-      "label": "Thu",
-      "commits": 0,
-      "additions": 0,
-      "deletions": 0
-    },
     {
       "date": "2026-12-18",
       "label": "Fri",
@@ -80,65 +73,67 @@
     {
       "date": "2026-12-23",
       "label": "Wed",
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-12-24",
+      "label": "Thu",
       "commits": 20,
-      "additions": 2078,
-      "deletions": 146
+      "additions": 2109,
+      "deletions": 216
     }
   ],
   "domainBreakdown": [
     {
       "domain": "JavaScript/TypeScript",
-      "commits": 12,
-      "pct": 60
+      "commits": 14,
+      "pct": 70
     },
     {
       "domain": "documentation",
-      "commits": 6,
-      "pct": 30
+      "commits": 3,
+      "pct": 15
     },
     {
       "domain": "UI/frontend",
-      "commits": 2,
-      "pct": 10
+      "commits": 3,
+      "pct": 15
     }
   ],
   "directoryFootprint": [
     {
       "dir": "src/",
       "files": 14,
-      "pct": 52
-    },
-    {
-      "dir": "legacy/",
-      "files": 6,
-      "pct": 22
-    },
-    {
-      "dir": "docs/",
-      "files": 2,
-      "pct": 7
-    },
-    {
-      "dir": "(root)",
-      "files": 2,
-      "pct": 7
+      "pct": 70
     },
     {
       "dir": "tests/",
       "files": 2,
-      "pct": 7
+      "pct": 10
+    },
+    {
+      "dir": "(root)",
+      "files": 2,
+      "pct": 10
+    },
+    {
+      "dir": "docs/",
+      "files": 1,
+      "pct": 5
     },
     {
       "dir": "styles/",
       "files": 1,
-      "pct": 4
+      "pct": 5
     }
   ],
   "pullQuote": {
-    "sha": "c8d522d",
+    "sha": "18981c9",
     "repo": "KhannaSparsh0001/simple-sandbox",
-    "text": "- Raise #ambientTemp slider max from 150C to 600C so Sand (>480C -> Glass) can melt via global temperature",
-    "date": "2026-12-23T19:35:50Z"
+    "text": "in custom modal",
+    "date": "2026-12-24T14:37:32Z"
   },
   "briefs": [],
   "manualDispatches": [],
@@ -149,34 +144,34 @@
     "language": "JavaScript",
     "description": "simple physics based sandbox",
     "commitCount": 20,
-    "additions": 2078,
-    "deletions": 146,
-    "filesChanged": 27,
+    "additions": 2109,
+    "deletions": 216,
+    "filesChanged": 20,
     "topFiles": [
-      "docs/enhancements.md",
-      "index.html",
-      "src/core/World.js",
-      "src/core/presets.js",
-      "src/persistence/worldStorage.js",
-      "src/ui/PlaygroundApp.js"
+      "docs/v5.md",
+      "src/behaviours/movement.js",
+      "src/core/Simulation.js",
+      "src/rendering/Renderer.js",
+      "tests/simulation.test.js",
+      "src/behaviours/reactions.js"
     ],
     "primaryDomain": "JavaScript/TypeScript",
     "primaryType": "feat",
     "typeCounts": {
-      "docs": 6,
-      "feat": 10,
-      "fix": 3,
-      "chore": 1
+      "docs": 2,
+      "fix": 4,
+      "feat": 12,
+      "chore": 2
     },
-    "impactScore": 71.12,
+    "impactScore": 71.184,
     "highlights": [
-      "add exotic matter, relativistic, evolution, weather, CPU, and timeline ideas",
-      "expand Broader Image with pressure, surface tension, optics, nuclear, and EM induction physics",
-      "add docs/enhancements.md outlining the Broader Image multi-mode physics vision",
-      "add lab descriptions banner, Notes modal, and on-canvas Label tool",
-      "add Full Logic & Power Lab preset and expand ? Help guide with special tools"
+      "add v5 Cosmos, Quantum & Space-Condition Sandbox roadmap",
+      "add parabolic ballistic gravity, axis-preserving collisions, solid powder streams, and calm sand rendering",
+      "make single-cell Neutrons wake and fly without air-drag stall, and soften grain shimmer",
+      "add ±2px Switch click tolerance and fix Mars Terraformer switch, gravity, and label",
+      "add World & Biosphere Stats modal with live sparklines and evolution metrics"
     ],
-    "latestDate": "2026-12-23T20:08:25Z"
+    "latestDate": "2026-12-24T18:42:50Z"
   },
   "workstreams": [
     {
@@ -186,34 +181,34 @@
       "language": "JavaScript",
       "description": "simple physics based sandbox",
       "commitCount": 20,
-      "additions": 2078,
-      "deletions": 146,
-      "filesChanged": 27,
+      "additions": 2109,
+      "deletions": 216,
+      "filesChanged": 20,
       "topFiles": [
-        "docs/enhancements.md",
-        "index.html",
-        "src/core/World.js",
-        "src/core/presets.js",
-        "src/persistence/worldStorage.js",
-        "src/ui/PlaygroundApp.js"
+        "docs/v5.md",
+        "src/behaviours/movement.js",
+        "src/core/Simulation.js",
+        "src/rendering/Renderer.js",
+        "tests/simulation.test.js",
+        "src/behaviours/reactions.js"
       ],
       "primaryDomain": "JavaScript/TypeScript",
       "primaryType": "feat",
       "typeCounts": {
-        "docs": 6,
-        "feat": 10,
-        "fix": 3,
-        "chore": 1
+        "docs": 2,
+        "fix": 4,
+        "feat": 12,
+        "chore": 2
       },
-      "impactScore": 71.12,
+      "impactScore": 71.184,
       "highlights": [
-        "add exotic matter, relativistic, evolution, weather, CPU, and timeline ideas",
-        "expand Broader Image with pressure, surface tension, optics, nuclear, and EM induction physics",
-        "add docs/enhancements.md outlining the Broader Image multi-mode physics vision",
-        "add lab descriptions banner, Notes modal, and on-canvas Label tool",
-        "add Full Logic & Power Lab preset and expand ? Help guide with special tools"
+        "add v5 Cosmos, Quantum & Space-Condition Sandbox roadmap",
+        "add parabolic ballistic gravity, axis-preserving collisions, solid powder streams, and calm sand rendering",
+        "make single-cell Neutrons wake and fly without air-drag stall, and soften grain shimmer",
+        "add ±2px Switch click tolerance and fix Mars Terraformer switch, gravity, and label",
+        "add World & Biosphere Stats modal with live sparklines and evolution metrics"
       ],
-      "latestDate": "2026-12-23T20:08:25Z"
+      "latestDate": "2026-12-24T18:42:50Z"
     }
   ],
   "wireItems": [
@@ -222,251 +217,251 @@
       "shortName": "simple-sandbox",
       "domain": "JavaScript/TypeScript",
       "commits": 20,
-      "additions": 2078,
-      "deletions": 146,
-      "summary": "add exotic matter, relativistic, evolution, weather, CPU, and timeline ideas"
+      "additions": 2109,
+      "deletions": 216,
+      "summary": "add v5 Cosmos, Quantum & Space-Condition Sandbox roadmap"
     }
   ],
   "ledger": [
     {
-      "sha": "7a9f905",
+      "sha": "cf134b0",
       "repo": "KhannaSparsh0001/simple-sandbox",
       "type": "docs",
       "domain": "documentation",
-      "headline": "add exotic matter, relativistic, evolution, weather, CPU, and timeline ideas",
-      "additions": 21,
+      "headline": "add v5 Cosmos, Quantum & Space-Condition Sandbox roadmap",
+      "additions": 76,
       "deletions": 0,
       "filesChanged": 1,
-      "date": "2026-12-23T20:08:25Z",
-      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/7a9f905cb2350c541a097f05a2c52d325ddf2116"
+      "date": "2026-12-24T18:42:50Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/cf134b004cf703b2525b6888defe18d8d35d4310"
     },
     {
-      "sha": "26e98dd",
-      "repo": "KhannaSparsh0001/simple-sandbox",
-      "type": "docs",
-      "domain": "documentation",
-      "headline": "expand Broader Image with pressure, surface tension, optics, nuclear, and EM induction physics",
-      "additions": 29,
-      "deletions": 0,
-      "filesChanged": 1,
-      "date": "2026-12-23T20:05:36Z",
-      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/26e98ddde0ebd8bace75437ee3ac4fe473c89b53"
-    },
-    {
-      "sha": "ba6e987",
-      "repo": "KhannaSparsh0001/simple-sandbox",
-      "type": "docs",
-      "domain": "documentation",
-      "headline": "add docs/enhancements.md outlining the Broader Image multi-mode physics vision",
-      "additions": 49,
-      "deletions": 0,
-      "filesChanged": 1,
-      "date": "2026-12-23T20:04:05Z",
-      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/ba6e987a08ec0521b1415d1f1d17f17b69093607"
-    },
-    {
-      "sha": "f3e4a0d",
-      "repo": "KhannaSparsh0001/simple-sandbox",
-      "type": "feat",
-      "domain": "JavaScript/TypeScript",
-      "headline": "add lab descriptions banner, Notes modal, and on-canvas Label tool",
-      "additions": 294,
-      "deletions": 19,
-      "filesChanged": 7,
-      "date": "2026-12-23T19:50:22Z",
-      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/f3e4a0d4ec1959f9f1a5c8eb2e164fe069c0b6a5"
-    },
-    {
-      "sha": "0b99307",
-      "repo": "KhannaSparsh0001/simple-sandbox",
-      "type": "feat",
-      "domain": "UI/frontend",
-      "headline": "add Full Logic & Power Lab preset and expand ? Help guide with special tools",
-      "additions": 89,
-      "deletions": 2,
-      "filesChanged": 2,
-      "date": "2026-12-23T19:43:32Z",
-      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/0b9930758c78efc0f08c1746f6978487130af7de"
-    },
-    {
-      "sha": "3b84944",
+      "sha": "e85f75e",
       "repo": "KhannaSparsh0001/simple-sandbox",
       "type": "fix",
       "domain": "JavaScript/TypeScript",
-      "headline": "allow painting critters/powders/liquids/algae into liquids, worms into soil, and materials over gases",
-      "additions": 42,
-      "deletions": 1,
-      "filesChanged": 2,
-      "date": "2026-12-23T19:42:24Z",
-      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/3b8494415573c82e4dd154c6f958ff6704020b6c"
+      "headline": "add parabolic ballistic gravity, axis-preserving collisions, solid powder streams, and calm sand rendering",
+      "additions": 54,
+      "deletions": 5,
+      "filesChanged": 4,
+      "date": "2026-12-24T18:30:47Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/e85f75e573e5340acb99483f43082afee708d410"
     },
     {
-      "sha": "b49a3ef",
+      "sha": "2da662e",
+      "repo": "KhannaSparsh0001/simple-sandbox",
+      "type": "fix",
+      "domain": "JavaScript/TypeScript",
+      "headline": "make single-cell Neutrons wake and fly without air-drag stall, and soften grain shimmer",
+      "additions": 17,
+      "deletions": 3,
+      "filesChanged": 4,
+      "date": "2026-12-24T18:27:59Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/2da662ec1322cd774c9af3fc1bcffe99bbcd0c70"
+    },
+    {
+      "sha": "03d8383",
+      "repo": "KhannaSparsh0001/simple-sandbox",
+      "type": "fix",
+      "domain": "JavaScript/TypeScript",
+      "headline": "add ±2px Switch click tolerance and fix Mars Terraformer switch, gravity, and label",
+      "additions": 39,
+      "deletions": 10,
+      "filesChanged": 2,
+      "date": "2026-12-24T18:24:09Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/03d838388f9a90521152b404a5221e8f252b52fd"
+    },
+    {
+      "sha": "b4a7e5b",
+      "repo": "KhannaSparsh0001/simple-sandbox",
+      "type": "feat",
+      "domain": "JavaScript/TypeScript",
+      "headline": "add World & Biosphere Stats modal with live sparklines and evolution metrics",
+      "additions": 393,
+      "deletions": 0,
+      "filesChanged": 5,
+      "date": "2026-12-24T15:13:29Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/b4a7e5b8408874c15e1e9ddb3ce8cdd4a37a0631"
+    },
+    {
+      "sha": "b7114a9",
+      "repo": "KhannaSparsh0001/simple-sandbox",
+      "type": "chore",
+      "domain": "JavaScript/TypeScript",
+      "headline": "polish: show preset descriptions in banner, reset tooltips, purge deleted custom critters, and sync nightMode to worker",
+      "additions": 13,
+      "deletions": 1,
+      "filesChanged": 2,
+      "date": "2026-12-24T15:08:59Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/b7114a998dad04134f4ef2a77b3367163ee72360"
+    },
+    {
+      "sha": "fb0ce35",
       "repo": "KhannaSparsh0001/simple-sandbox",
       "type": "chore",
       "domain": "UI/frontend",
-      "headline": "conolidated the legacy verions in a separate folder",
-      "additions": 0,
-      "deletions": 0,
-      "filesChanged": 6,
-      "date": "2026-12-23T19:40:40Z",
-      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/b49a3efedcc78fd679ebf4cbaa65b968a73c74ed"
+      "headline": "ui: redesign Help modal with category tabs, 2-column grid, and detailed guides",
+      "additions": 108,
+      "deletions": 89,
+      "filesChanged": 3,
+      "date": "2026-12-24T15:01:57Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/fb0ce35cec51cbf1fe9e0dd45af97c25c899ec2c"
     },
     {
-      "sha": "9cd2a5c",
+      "sha": "6f7785e",
       "repo": "KhannaSparsh0001/simple-sandbox",
-      "type": "docs",
-      "domain": "documentation",
-      "headline": "update README with Phases A-D features, controls, worker, and 45 tests",
-      "additions": 20,
-      "deletions": 15,
-      "filesChanged": 1,
-      "date": "2026-12-23T19:39:12Z",
-      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/9cd2a5ce59fccc69b0a631dd6da1ad3a127192f1"
-    },
-    {
-      "sha": "c8d522d",
-      "repo": "KhannaSparsh0001/simple-sandbox",
-      "type": "feat",
-      "domain": "JavaScript/TypeScript",
-      "headline": "implement Phase D (Web Worker offload, WebM timelapse recording, and 600C ambient cap)",
-      "additions": 201,
-      "deletions": 10,
-      "filesChanged": 4,
-      "date": "2026-12-23T19:35:50Z",
-      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/c8d522d4e16e1ae6f337a49e01079bdd2a931012"
-    },
-    {
-      "sha": "f63e0ef",
-      "repo": "KhannaSparsh0001/simple-sandbox",
-      "type": "feat",
-      "domain": "JavaScript/TypeScript",
-      "headline": "implement Phase C (blast shockwave knockback and U-tube fluid pressure)",
-      "additions": 114,
-      "deletions": 0,
-      "filesChanged": 5,
-      "date": "2026-12-23T19:34:04Z",
-      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/f63e0ef02be6bb39890317b85051e970f4f3e7e8"
-    },
-    {
-      "sha": "bb4d43b",
-      "repo": "KhannaSparsh0001/simple-sandbox",
-      "type": "feat",
-      "domain": "JavaScript/TypeScript",
-      "headline": "implement Phase B (AND gate, Delay, localStorage stamps, and critter lookahead)",
-      "additions": 250,
-      "deletions": 5,
-      "filesChanged": 8,
-      "date": "2026-12-23T19:30:46Z",
-      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/bb4d43b16cdc41a7552509bb08f6047a31328658"
-    },
-    {
-      "sha": "597554a",
-      "repo": "KhannaSparsh0001/simple-sandbox",
-      "type": "feat",
-      "domain": "JavaScript/TypeScript",
-      "headline": "implement Phase A (Spray brush, Night Mode, and ? Reaction Guide)",
-      "additions": 179,
+      "type": "fix",
+      "domain": "UI/frontend",
+      "headline": "center Preset Browser Modal and wrap preset card descriptions cleanly",
+      "additions": 17,
       "deletions": 6,
-      "filesChanged": 7,
-      "date": "2026-12-23T19:27:22Z",
-      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/597554a57562c24425a8dfae2eef0d5999cab2e6"
+      "filesChanged": 1,
+      "date": "2026-12-24T14:59:12Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/6f7785ee7729b9fce90894c2dc4b83c441a85e8b"
     },
     {
-      "sha": "b3b95e9",
+      "sha": "21a4bff",
       "repo": "KhannaSparsh0001/simple-sandbox",
-      "type": "docs",
+      "type": "feat",
+      "domain": "UI/frontend",
+      "headline": "replace preset dropdown with searchable, categorized Preset Browser Modal",
+      "additions": 208,
+      "deletions": 51,
+      "filesChanged": 4,
+      "date": "2026-12-24T14:48:46Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/21a4bff4aea39770dae1f4fb9e075ec2722b2b82"
+    },
+    {
+      "sha": "174fe68",
+      "repo": "KhannaSparsh0001/simple-sandbox",
+      "type": "feat",
       "domain": "documentation",
-      "headline": "add multi-phase v2 enhancement plan in docs/roadmap-v2.md",
-      "additions": 79,
-      "deletions": 0,
-      "filesChanged": 1,
-      "date": "2026-12-23T19:21:52Z",
-      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/b3b95e93cbf0c0792ace19778257dd9b323698cb"
-    },
-    {
-      "sha": "633ac40",
-      "repo": "KhannaSparsh0001/simple-sandbox",
-      "type": "fix",
-      "domain": "JavaScript/TypeScript",
-      "headline": "conserve steam instead of deleting it when life expires",
-      "additions": 1,
-      "deletions": 1,
-      "filesChanged": 1,
-      "date": "2026-12-23T19:04:58Z",
-      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/633ac403f6af760a6e58cbe3f9d3d3885c2dbb05"
-    },
-    {
-      "sha": "e3a8c5a",
-      "repo": "KhannaSparsh0001/simple-sandbox",
-      "type": "feat",
-      "domain": "JavaScript/TypeScript",
-      "headline": "add Radioactive Reactor preset with cooling loop and overheat SCRAM",
-      "additions": 51,
-      "deletions": 0,
-      "filesChanged": 1,
-      "date": "2026-12-23T18:56:10Z",
-      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/e3a8c5ad4a9211c04ce4ffbf4d77a48aaedc9258"
-    },
-    {
-      "sha": "3efe9c1",
-      "repo": "KhannaSparsh0001/simple-sandbox",
-      "type": "feat",
-      "domain": "JavaScript/TypeScript",
-      "headline": "add custom material edit/delete UI and renderer smoke tests",
-      "additions": 271,
-      "deletions": 14,
-      "filesChanged": 7,
-      "date": "2026-12-23T18:46:17Z",
-      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/3efe9c19d4c6448874f5294e76045461184981c1"
-    },
-    {
-      "sha": "c9cb3c9",
-      "repo": "KhannaSparsh0001/simple-sandbox",
-      "type": "feat",
-      "domain": "JavaScript/TypeScript",
-      "headline": "add oxygen/radioactive/plastic reactions, critter reproduction, and on-screen Rotate/Copy/Replay buttons",
-      "additions": 148,
-      "deletions": 21,
-      "filesChanged": 7,
-      "date": "2026-12-23T18:40:29Z",
-      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/c9cb3c9f2394ed2291ec951f0d061fe6b1197ee3"
-    },
-    {
-      "sha": "2a3f08d",
-      "repo": "KhannaSparsh0001/simple-sandbox",
-      "type": "docs",
-      "domain": "documentation",
-      "headline": "rewrite README with full feature highlights, controls table, architecture, and v2 save format",
-      "additions": 67,
-      "deletions": 42,
-      "filesChanged": 1,
-      "date": "2026-12-23T18:29:25Z",
-      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/2a3f08d7e735007dc7e790b21ef0d4c1d131c568"
-    },
-    {
-      "sha": "9e84e35",
-      "repo": "KhannaSparsh0001/simple-sandbox",
-      "type": "fix",
-      "domain": "JavaScript/TypeScript",
-      "headline": "un-plug Magnetic Ore Sorter hopper and keep powered doors open longer",
-      "additions": 21,
-      "deletions": 9,
+      "headline": "add 4 showcase presets (Glow Cave, White/Black Hole Arena, Beehive, Mars Terraformer)",
+      "additions": 142,
+      "deletions": 2,
       "filesChanged": 2,
-      "date": "2026-12-23T18:27:02Z",
-      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/9e84e35e87d9a194d09cf8d45d49b874b475778b"
+      "date": "2026-12-24T14:46:16Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/174fe682181a1d02e385d6513e0438c79a6b6c19"
     },
     {
-      "sha": "8e81e72",
+      "sha": "0583bfc",
+      "repo": "KhannaSparsh0001/simple-sandbox",
+      "type": "docs",
+      "domain": "documentation",
+      "headline": "update Help guide, README, and renderer regression tests for v4 biosphere",
+      "additions": 44,
+      "deletions": 7,
+      "filesChanged": 3,
+      "date": "2026-12-24T14:44:45Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/0583bfc7a1289d8bb86663251160fa6bd589ef07"
+    },
+    {
+      "sha": "396ef30",
       "repo": "KhannaSparsh0001/simple-sandbox",
       "type": "feat",
       "domain": "JavaScript/TypeScript",
-      "headline": "add Tags view mode (Cursor X-Ray Tag Lens)",
-      "additions": 152,
-      "deletions": 1,
+      "headline": "add biosphere telemetry counters and flora/custom-critter inspect readouts",
+      "additions": 193,
+      "deletions": 0,
+      "filesChanged": 1,
+      "date": "2026-12-24T14:43:23Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/396ef3010e2273db0bf65b36161f9662e171d885"
+    },
+    {
+      "sha": "b639794",
+      "repo": "KhannaSparsh0001/simple-sandbox",
+      "type": "feat",
+      "domain": "JavaScript/TypeScript",
+      "headline": "add biosphere telemetry counters and flora/custom-critter inspect readouts",
+      "additions": 25,
+      "deletions": 2,
+      "filesChanged": 1,
+      "date": "2026-12-24T14:39:57Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/b639794a5140608eeadd888ca19cbb9d04a93af8"
+    },
+    {
+      "sha": "18981c9",
+      "repo": "KhannaSparsh0001/simple-sandbox",
+      "type": "feat",
+      "domain": "JavaScript/TypeScript",
+      "headline": "add Critter life-form creator UI and hybrid spawning",
+      "additions": 113,
+      "deletions": 3,
+      "filesChanged": 3,
+      "date": "2026-12-24T14:37:32Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/18981c97b07eff0d86fe0cd8e8cc131fe37a77a1"
+    },
+    {
+      "sha": "e37b592",
+      "repo": "KhannaSparsh0001/simple-sandbox",
+      "type": "feat",
+      "domain": "JavaScript/TypeScript",
+      "headline": "add custom critter engine support, maxAgents=120 cap, and persistence",
+      "additions": 99,
+      "deletions": 17,
+      "filesChanged": 6,
+      "date": "2026-12-24T14:33:58Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/e37b592b9c70f4503274181d9550ecaca805c5a0"
+    },
+    {
+      "sha": "6d58c42",
+      "repo": "KhannaSparsh0001/simple-sandbox",
+      "type": "feat",
+      "domain": "JavaScript/TypeScript",
+      "headline": "add Spider web traps and Tardigrade Space cryptobiosis",
+      "additions": 104,
+      "deletions": 9,
+      "filesChanged": 7,
+      "date": "2026-12-24T14:31:23Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/6d58c427eecfa34aa40d5651219485a5933ba583"
+    },
+    {
+      "sha": "3d42f60",
+      "repo": "KhannaSparsh0001/simple-sandbox",
+      "type": "feat",
+      "domain": "JavaScript/TypeScript",
+      "headline": "add Frog predator, Bee pollinator, and Honey liquid",
+      "additions": 160,
+      "deletions": 4,
       "filesChanged": 5,
-      "date": "2026-12-23T18:22:28Z",
-      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/8e81e721292e60b9df1a42b75ec3f6549cca1b68"
+      "date": "2026-12-24T14:28:08Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/3d42f603da0ef7e055d09469c4718b5275425495"
+    },
+    {
+      "sha": "2aac811",
+      "repo": "KhannaSparsh0001/simple-sandbox",
+      "type": "feat",
+      "domain": "JavaScript/TypeScript",
+      "headline": "add Coral oxygenation/bleaching and nutrient-seeking Slime Mold",
+      "additions": 124,
+      "deletions": 1,
+      "filesChanged": 4,
+      "date": "2026-12-24T14:26:49Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/2aac8117ad0d09a65f243b968c306584187cda0c"
+    },
+    {
+      "sha": "ff3b908",
+      "repo": "KhannaSparsh0001/simple-sandbox",
+      "type": "feat",
+      "domain": "JavaScript/TypeScript",
+      "headline": "add Vine, Cactus, and bioluminescent Glow Flora biome plants",
+      "additions": 106,
+      "deletions": 3,
+      "filesChanged": 5,
+      "date": "2026-12-24T14:25:08Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/ff3b908534038e889eb61ef426f289aab4d2a177"
+    },
+    {
+      "sha": "ab6548e",
+      "repo": "KhannaSparsh0001/simple-sandbox",
+      "type": "feat",
+      "domain": "JavaScript/TypeScript",
+      "headline": "add root moisture uptake, branching Leaf canopies, and Seed drops",
+      "additions": 74,
+      "deletions": 3,
+      "filesChanged": 3,
+      "date": "2026-12-24T14:23:53Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/ab6548e22a225acba283fc93acaeb32b2ba163f1"
     }
   ],
   "topRepos": [
@@ -476,7 +471,7 @@
       "url": "https://github.com/KhannaSparsh0001/simple-sandbox",
       "language": "JavaScript",
       "stars": 0,
-      "pushedAt": "2026-12-23T22:08:23Z",
+      "pushedAt": "2026-12-24T18:44:17Z",
       "description": "simple physics based sandbox"
     },
     {
@@ -485,7 +480,7 @@
       "url": "https://github.com/KhannaSparsh0001/me",
       "language": "C",
       "stars": 1,
-      "pushedAt": "2026-12-23T21:07:10Z",
+      "pushedAt": "2026-12-24T13:29:23Z",
       "description": "portfolio website"
     },
     {
@@ -494,7 +489,7 @@
       "url": "https://github.com/KhannaSparsh0001/daily",
       "language": "JavaScript",
       "stars": 0,
-      "pushedAt": "2026-12-22T23:55:10Z",
+      "pushedAt": "2026-12-23T23:48:36Z",
       "description": "git actions workflow based local solution to actually power the daily khanna of the portfolio website"
     },
     {
@@ -527,10 +522,10 @@
   ],
   "baseline": {
     "leadHeadline": "simple-sandbox Ships JavaScript/TypeScript Across 20 Commits",
-    "leadSubhead": "20 commits modified 27 files (+2078/-146 lines) in KhannaSparsh0001/simple-sandbox.",
+    "leadSubhead": "20 commits modified 20 files (+2109/-216 lines) in KhannaSparsh0001/simple-sandbox.",
     "leadParagraphs": [
-      "simple-sandbox led engineering activity over the past 7 days with 20 commits touching 27 files (+2078 additions, -146 deletions). Key changes include add exotic matter, relativistic, evolution, weather, CPU, and timeline ideas; expand Broader Image with pressure, surface tension, optics, nuclear, and EM induction physics; add docs/enhancements.md outlining the Broader Image multi-mode physics vision.",
-      "Across the workspace, 20 total commits spanned 1 active day (+2078/-146 lines), primarily in JavaScript."
+      "simple-sandbox led engineering activity over the past 7 days with 20 commits touching 20 files (+2109 additions, -216 deletions). Key changes include add v5 Cosmos, Quantum & Space-Condition Sandbox roadmap; add parabolic ballistic gravity, axis-preserving collisions, solid powder streams, and calm sand rendering; make single-cell Neutrons wake and fly without air-drag stall, and soften grain shimmer.",
+      "Across the workspace, 20 total commits spanned 1 active day (+2109/-216 lines), primarily in JavaScript."
     ],
     "editorNote": "Primary focus centered on simple-sandbox (JavaScript/TypeScript), accounting for 100% of tracked commits."
   }
