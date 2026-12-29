@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-27T23:04:57.360Z",
+  "generatedAt": "2026-12-29T02:32:44.189Z",
   "username": "KhannaSparsh0001",
   "windowDays": 7,
-  "since": "2026-12-20T23:04:57.360Z",
+  "since": "2026-12-22T02:32:44.189Z",
   "telemetry": {
     "publicRepos": 91,
     "commits": 20,
@@ -35,20 +35,6 @@
     }
   },
   "dailyActivity": [
-    {
-      "date": "2026-12-21",
-      "label": "Mon",
-      "commits": 0,
-      "additions": 0,
-      "deletions": 0
-    },
-    {
-      "date": "2026-12-22",
-      "label": "Tue",
-      "commits": 0,
-      "additions": 0,
-      "deletions": 0
-    },
     {
       "date": "2026-12-23",
       "label": "Wed",
@@ -83,6 +69,20 @@
       "commits": 20,
       "additions": 4983,
       "deletions": 3778
+    },
+    {
+      "date": "2026-12-28",
+      "label": "Mon",
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-12-29",
+      "label": "Tue",
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
     }
   ],
   "domainBreakdown": [
@@ -476,6 +476,15 @@
   ],
   "topRepos": [
     {
+      "name": "daily",
+      "fullName": "KhannaSparsh0001/daily",
+      "url": "https://github.com/KhannaSparsh0001/daily",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushedAt": "2026-12-27T23:04:59Z",
+      "description": "git actions workflow based local solution to actually power the daily khanna of the portfolio website"
+    },
+    {
       "name": "me",
       "fullName": "KhannaSparsh0001/me",
       "url": "https://github.com/KhannaSparsh0001/me",
@@ -492,15 +501,6 @@
       "stars": 0,
       "pushedAt": "2026-12-27T15:46:12Z",
       "description": "simple physics based sandbox"
-    },
-    {
-      "name": "daily",
-      "fullName": "KhannaSparsh0001/daily",
-      "url": "https://github.com/KhannaSparsh0001/daily",
-      "language": "JavaScript",
-      "stars": 0,
-      "pushedAt": "2026-12-26T22:55:13Z",
-      "description": "git actions workflow based local solution to actually power the daily khanna of the portfolio website"
     },
     {
       "name": "yantradesk",
