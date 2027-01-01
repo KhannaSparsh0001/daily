@@ -1,0 +1,541 @@
+{
+  "generatedAt": "2027-01-01T00:51:46.905Z",
+  "windowDays": 7,
+  "mode": "deterministic",
+  "username": "KhannaSparsh0001",
+  "telemetry": {
+    "publicRepos": 91,
+    "commits": 20,
+    "additions": 2226,
+    "deletions": 547,
+    "activeDays": 2,
+    "topLanguage": "C"
+  },
+  "deltas": {
+    "previousDate": "2026-12-31",
+    "commitDelta": 0
+  },
+  "signals": {
+    "peakHourUtc": "17:00 UTC",
+    "cadenceLabel": "Daytime Builder",
+    "netNewPct": 80,
+    "buildMode": "Net New Build",
+    "hotspotFile": {
+      "filename": "src/ui/PlaygroundApp.js",
+      "commits": 6
+    },
+    "heavyLifter": {
+      "sha": "93af3d7",
+      "repo": "KhannaSparsh0001/simple-sandbox",
+      "headline": "extract tagsRenderer, engineToolbar, and engineInspect from PlaygroundApp (audit phase 5)",
+      "additions": 341,
+      "deletions": 261,
+      "total": 602,
+      "topFiles": [
+        "src/rendering/tagsRenderer.js",
+        "src/ui/PlaygroundApp.js",
+        "src/ui/engineInspect.js"
+      ]
+    }
+  },
+  "dailyActivity": [
+    {
+      "date": "2026-12-26",
+      "label": "Sat",
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-12-27",
+      "label": "Sun",
+      "commits": 3,
+      "additions": 102,
+      "deletions": 29
+    },
+    {
+      "date": "2026-12-28",
+      "label": "Mon",
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-12-29",
+      "label": "Tue",
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-12-30",
+      "label": "Wed",
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-12-31",
+      "label": "Thu",
+      "commits": 17,
+      "additions": 2124,
+      "deletions": 518
+    },
+    {
+      "date": "2027-01-01",
+      "label": "Fri",
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    }
+  ],
+  "domainBreakdown": [
+    {
+      "domain": "JavaScript/TypeScript",
+      "commits": 8,
+      "pct": 40
+    },
+    {
+      "domain": "documentation",
+      "commits": 8,
+      "pct": 40
+    },
+    {
+      "domain": "UI/frontend",
+      "commits": 3,
+      "pct": 15
+    },
+    {
+      "domain": "config/tooling",
+      "commits": 1,
+      "pct": 5
+    }
+  ],
+  "directoryFootprint": [
+    {
+      "dir": "src/",
+      "files": 7,
+      "pct": 39
+    },
+    {
+      "dir": "(root)",
+      "files": 6,
+      "pct": 33
+    },
+    {
+      "dir": "js/",
+      "files": 1,
+      "pct": 6
+    },
+    {
+      "dir": "shared/",
+      "files": 1,
+      "pct": 6
+    },
+    {
+      "dir": "styles/",
+      "files": 1,
+      "pct": 6
+    },
+    {
+      "dir": "tests/",
+      "files": 1,
+      "pct": 6
+    }
+  ],
+  "pullQuote": {
+    "sha": "ba2aed7",
+    "repo": "KhannaSparsh0001/me",
+    "text": "- Render a 115px inset Win95 crop preview with pointer drag-to-pan, live X%/Y% badge, and Center reset in js/studio-app.js for Projects, Work Experience, and Custom Sections",
+    "date": "2026-12-27T21:39:21Z"
+  },
+  "briefs": [
+    {
+      "repo": "KhannaSparsh0001/simple-sandbox",
+      "shortName": "simple-sandbox",
+      "repoUrl": "https://github.com/KhannaSparsh0001/simple-sandbox",
+      "domain": "JavaScript/TypeScript",
+      "commits": 6,
+      "additions": 866,
+      "deletions": 448,
+      "filesChanged": 10,
+      "summary": "skip idle re-renders, avoid tagsCanvas reflow when empty, reduce timeline GC, and pool lensing buffer",
+      "highlights": [
+        "skip idle re-renders, avoid tagsCanvas reflow when empty, reduce timeline GC, and pool lensing buffer",
+        "extract tagsRenderer, engineToolbar, and engineInspect from PlaygroundApp (audit phase 5)",
+        "add first-run starter overlay with quick-pick worlds (audit phase 4)"
+      ]
+    },
+    {
+      "repo": "KhannaSparsh0001/AI_CLEANER",
+      "shortName": "AI_CLEANER",
+      "repoUrl": "https://github.com/KhannaSparsh0001/AI_CLEANER",
+      "domain": "documentation",
+      "commits": 3,
+      "additions": 300,
+      "deletions": 0,
+      "filesChanged": 3,
+      "summary": "Add README.md for AI_CLEANER",
+      "highlights": [
+        "Add README.md for AI_CLEANER",
+        "Add multi-phase execution plan (PLAN.md)",
+        "Add initial scope.md for AI_CLEANER"
+      ]
+    }
+  ],
+  "manualDispatches": [],
+  "wireItems": [
+    {
+      "repo": "KhannaSparsh0001/me",
+      "shortName": "me",
+      "domain": "JavaScript/TypeScript",
+      "commits": 9,
+      "additions": 722,
+      "deletions": 99,
+      "summary": "unify 155px cropped banner layout across all themes"
+    },
+    {
+      "repo": "KhannaSparsh0001/simple-sandbox",
+      "shortName": "simple-sandbox",
+      "domain": "JavaScript/TypeScript",
+      "commits": 6,
+      "additions": 866,
+      "deletions": 448,
+      "summary": "skip idle re-renders, avoid tagsCanvas reflow when empty, reduce timeline GC, and pool lensing buffer"
+    },
+    {
+      "repo": "KhannaSparsh0001/AI_CLEANER",
+      "shortName": "AI_CLEANER",
+      "domain": "documentation",
+      "commits": 3,
+      "additions": 300,
+      "deletions": 0,
+      "summary": "Add README.md for AI_CLEANER"
+    },
+    {
+      "repo": "KhannaSparsh0001/OSINT-DASHBOARD",
+      "shortName": "OSINT-DASHBOARD",
+      "domain": "documentation",
+      "commits": 2,
+      "additions": 338,
+      "deletions": 0,
+      "summary": "Add PLAN.md and README.md for OSINT-DASHBOARD"
+    }
+  ],
+  "leadStory": {
+    "repo": "KhannaSparsh0001/me",
+    "repoUrl": "https://github.com/KhannaSparsh0001/me",
+    "headline": "me Ships JavaScript/TypeScript Across 9 Commits",
+    "subhead": "9 commits modified 6 files (+722/-99 lines) in KhannaSparsh0001/me.",
+    "paragraphs": [
+      "me led engineering activity over the past 7 days with 9 commits touching 6 files (+722 additions, -99 deletions). Key changes include unify 155px cropped banner layout across all themes; document theme-native image displayers and Picture Viewers (Phase 5); clarify Win95 banner crop vs theme-native Picture Viewer hints (Phase 4).",
+      "Across the broader workspace, 20 total commits spanned 2 active days (+2226/-547 lines), with parallel updates in simple-sandbox (6), AI_CLEANER (3), OSINT-DASHBOARD (2)."
+    ],
+    "stats": {
+      "commits": 9,
+      "additions": 722,
+      "deletions": 99,
+      "filesChanged": 6,
+      "impactScore": 36.683
+    }
+  },
+  "editorNote": "Primary focus centered on me (JavaScript/TypeScript), accounting for 45% of tracked commits.",
+  "ledger": [
+    {
+      "sha": "4dd91e7",
+      "repo": "KhannaSparsh0001/me",
+      "type": "feat",
+      "domain": "JavaScript/TypeScript",
+      "headline": "unify 155px cropped banner layout across all themes",
+      "additions": 15,
+      "deletions": 15,
+      "filesChanged": 3,
+      "date": "2026-12-31T18:12:38Z",
+      "url": "https://github.com/KhannaSparsh0001/me/commit/4dd91e740e0ceef667afbb1055ced693f3e9ddc4"
+    },
+    {
+      "sha": "0ce218a",
+      "repo": "KhannaSparsh0001/OSINT-DASHBOARD",
+      "type": "feat",
+      "domain": "documentation",
+      "headline": "Add PLAN.md and README.md for OSINT-DASHBOARD",
+      "additions": 252,
+      "deletions": 0,
+      "filesChanged": 2,
+      "date": "2026-12-31T18:03:56Z",
+      "url": "https://github.com/KhannaSparsh0001/OSINT-DASHBOARD/commit/0ce218ab9260e9701138a28f8460d115f6d0b674"
+    },
+    {
+      "sha": "55d2083",
+      "repo": "KhannaSparsh0001/AI_CLEANER",
+      "type": "feat",
+      "domain": "documentation",
+      "headline": "Add README.md for AI_CLEANER",
+      "additions": 31,
+      "deletions": 0,
+      "filesChanged": 1,
+      "date": "2026-12-31T18:03:16Z",
+      "url": "https://github.com/KhannaSparsh0001/AI_CLEANER/commit/55d208383b456cb4fe96543a11acc13a6f63bd15"
+    },
+    {
+      "sha": "000c231",
+      "repo": "KhannaSparsh0001/OSINT-DASHBOARD",
+      "type": "feat",
+      "domain": "documentation",
+      "headline": "Add initial scope.md for OSINT-DASHBOARD",
+      "additions": 86,
+      "deletions": 0,
+      "filesChanged": 1,
+      "date": "2026-12-31T17:58:02Z",
+      "url": "https://github.com/KhannaSparsh0001/OSINT-DASHBOARD/commit/000c2318f10f48e9ca76cd6fc5e8f5dd1e318d2c"
+    },
+    {
+      "sha": "445d32c",
+      "repo": "KhannaSparsh0001/me",
+      "type": "docs",
+      "domain": "documentation",
+      "headline": "document theme-native image displayers and Picture Viewers (Phase 5)",
+      "additions": 2,
+      "deletions": 1,
+      "filesChanged": 1,
+      "date": "2026-12-31T17:56:28Z",
+      "url": "https://github.com/KhannaSparsh0001/me/commit/445d32c168a675e820b96a756977288445030b3e"
+    },
+    {
+      "sha": "24b3c43",
+      "repo": "KhannaSparsh0001/me",
+      "type": "feat",
+      "domain": "JavaScript/TypeScript",
+      "headline": "clarify Win95 banner crop vs theme-native Picture Viewer hints (Phase 4)",
+      "additions": 2,
+      "deletions": 0,
+      "filesChanged": 1,
+      "date": "2026-12-31T17:54:36Z",
+      "url": "https://github.com/KhannaSparsh0001/me/commit/24b3c4373ba4a5c7766dd3a8dfd140eba1460b44"
+    },
+    {
+      "sha": "b45d569",
+      "repo": "KhannaSparsh0001/AI_CLEANER",
+      "type": "feat",
+      "domain": "documentation",
+      "headline": "Add multi-phase execution plan (PLAN.md)",
+      "additions": 193,
+      "deletions": 0,
+      "filesChanged": 1,
+      "date": "2026-12-31T17:51:49Z",
+      "url": "https://github.com/KhannaSparsh0001/AI_CLEANER/commit/b45d569497a3e498b89706183778d09fd703f06a"
+    },
+    {
+      "sha": "37a9523",
+      "repo": "KhannaSparsh0001/me",
+      "type": "feat",
+      "domain": "JavaScript/TypeScript",
+      "headline": "render theme-native inline image frames via THEME_IMAGE_SKINS (Phase 3)",
+      "additions": 12,
+      "deletions": 4,
+      "filesChanged": 1,
+      "date": "2026-12-31T17:50:23Z",
+      "url": "https://github.com/KhannaSparsh0001/me/commit/37a9523b21d00aceab4eba284ae09b5000daa8b1"
+    },
+    {
+      "sha": "75848b9",
+      "repo": "KhannaSparsh0001/AI_CLEANER",
+      "type": "feat",
+      "domain": "documentation",
+      "headline": "Add initial scope.md for AI_CLEANER",
+      "additions": 76,
+      "deletions": 0,
+      "filesChanged": 1,
+      "date": "2026-12-31T17:50:15Z",
+      "url": "https://github.com/KhannaSparsh0001/AI_CLEANER/commit/75848b9e4fb3b43dfc01ddd8d9b14a81b6377f15"
+    },
+    {
+      "sha": "eb13656",
+      "repo": "KhannaSparsh0001/me",
+      "type": "feat",
+      "domain": "JavaScript/TypeScript",
+      "headline": "add theme-skinned lightbox viewer with gallery nav and 1:1 zoom (Phase 2)",
+      "additions": 207,
+      "deletions": 24,
+      "filesChanged": 1,
+      "date": "2026-12-31T17:47:46Z",
+      "url": "https://github.com/KhannaSparsh0001/me/commit/eb136560e1cee93951999ef45c4dd91eea565f7d"
+    },
+    {
+      "sha": "bdb8c95",
+      "repo": "KhannaSparsh0001/me",
+      "type": "feat",
+      "domain": "documentation",
+      "headline": "add THEME_IMAGE_SKINS registry and gallery context (Phase 1)",
+      "additions": 382,
+      "deletions": 26,
+      "filesChanged": 2,
+      "date": "2026-12-31T17:40:28Z",
+      "url": "https://github.com/KhannaSparsh0001/me/commit/bdb8c959be11198aac76f18e5a9c0912ed3b4684"
+    },
+    {
+      "sha": "45ecd33",
+      "repo": "KhannaSparsh0001/simple-sandbox",
+      "type": "perf",
+      "domain": "JavaScript/TypeScript",
+      "headline": "skip idle re-renders, avoid tagsCanvas reflow when empty, reduce timeline GC, and pool lensing buffer",
+      "additions": 35,
+      "deletions": 5,
+      "filesChanged": 2,
+      "date": "2026-12-31T17:10:04Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/45ecd332757f69b8fbc8686cc395bac67df06b34"
+    },
+    {
+      "sha": "93af3d7",
+      "repo": "KhannaSparsh0001/simple-sandbox",
+      "type": "refactor",
+      "domain": "JavaScript/TypeScript",
+      "headline": "extract tagsRenderer, engineToolbar, and engineInspect from PlaygroundApp (audit phase 5)",
+      "additions": 341,
+      "deletions": 261,
+      "filesChanged": 4,
+      "date": "2026-12-31T17:02:48Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/93af3d7f2404e902a2e9987412d8c4e7dbdd92a6"
+    },
+    {
+      "sha": "1c4967a",
+      "repo": "KhannaSparsh0001/simple-sandbox",
+      "type": "feat",
+      "domain": "UI/frontend",
+      "headline": "add first-run starter overlay with quick-pick worlds (audit phase 4)",
+      "additions": 127,
+      "deletions": 0,
+      "filesChanged": 3,
+      "date": "2026-12-31T16:56:46Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/1c4967a4141ca60b97e12bf9fc370eb06e9bc7f5"
+    },
+    {
+      "sha": "de6998e",
+      "repo": "KhannaSparsh0001/simple-sandbox",
+      "type": "feat",
+      "domain": "UI/frontend",
+      "headline": "add collapsible sidebar toggle and responsive <=960px layout (audit phase 3)",
+      "additions": 41,
+      "deletions": 11,
+      "filesChanged": 3,
+      "date": "2026-12-31T16:53:42Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/de6998e47b935d4c0fbfc7be167f0b62c89562cd"
+    },
+    {
+      "sha": "ea46a07",
+      "repo": "KhannaSparsh0001/simple-sandbox",
+      "type": "feat",
+      "domain": "UI/frontend",
+      "headline": "organize toolbar into Primary, Contextual, and Lab overflow tiers (audit phase 2)",
+      "additions": 189,
+      "deletions": 118,
+      "filesChanged": 3,
+      "date": "2026-12-31T16:50:18Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/ea46a077103b37d9f606856a9b11e428a57110bd"
+    },
+    {
+      "sha": "2d1416d",
+      "repo": "KhannaSparsh0001/simple-sandbox",
+      "type": "fix",
+      "domain": "JavaScript/TypeScript",
+      "headline": "unify step, share links, labels, resetView, drag-erase, switch guard, and Cosmos world bounds",
+      "additions": 133,
+      "deletions": 53,
+      "filesChanged": 4,
+      "date": "2026-12-31T16:46:57Z",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox/commit/2d1416ddf6632767197508368b3ec3a35ea32273"
+    },
+    {
+      "sha": "6b93ac7",
+      "repo": "KhannaSparsh0001/me",
+      "type": "chore",
+      "domain": "config/tooling",
+      "headline": "update profile content via SPARSH Studio",
+      "additions": 8,
+      "deletions": 6,
+      "filesChanged": 1,
+      "date": "2026-12-27T21:39:36Z",
+      "url": "https://github.com/KhannaSparsh0001/me/commit/6b93ac74b7f676334c7130ffefa9e8818de9dd0c"
+    },
+    {
+      "sha": "ba2aed7",
+      "repo": "KhannaSparsh0001/me",
+      "type": "feat",
+      "domain": "JavaScript/TypeScript",
+      "headline": "add draggable Win95 crop focal-point preview and persistence",
+      "additions": 81,
+      "deletions": 11,
+      "filesChanged": 2,
+      "date": "2026-12-27T21:39:21Z",
+      "url": "https://github.com/KhannaSparsh0001/me/commit/ba2aed78681acb3efdd0c3c69573be943d9a45ea"
+    },
+    {
+      "sha": "648813c",
+      "repo": "KhannaSparsh0001/me",
+      "type": "docs",
+      "domain": "documentation",
+      "headline": "update How It Works tab and README.md for latest Studio, Hydrator, and Museum features",
+      "additions": 13,
+      "deletions": 12,
+      "filesChanged": 2,
+      "date": "2026-12-27T21:36:20Z",
+      "url": "https://github.com/KhannaSparsh0001/me/commit/648813c1b28b6ed23a337d9c01d17fd357b321bc"
+    }
+  ],
+  "topRepos": [
+    {
+      "name": "me",
+      "fullName": "KhannaSparsh0001/me",
+      "url": "https://github.com/KhannaSparsh0001/me",
+      "language": "C",
+      "stars": 1,
+      "pushedAt": "2026-12-31T18:13:38Z",
+      "description": "portfolio website"
+    },
+    {
+      "name": "OSINT-DASHBOARD",
+      "fullName": "KhannaSparsh0001/OSINT-DASHBOARD",
+      "url": "https://github.com/KhannaSparsh0001/OSINT-DASHBOARD",
+      "language": null,
+      "stars": 0,
+      "pushedAt": "2026-12-31T18:04:35Z",
+      "description": "OSINT DASHBOARD"
+    },
+    {
+      "name": "AI_CLEANER",
+      "fullName": "KhannaSparsh0001/AI_CLEANER",
+      "url": "https://github.com/KhannaSparsh0001/AI_CLEANER",
+      "language": null,
+      "stars": 0,
+      "pushedAt": "2026-12-31T18:04:25Z",
+      "description": "Cleaning the storage is so messy, so using the AI based solution for sotrage and emails"
+    },
+    {
+      "name": "simple-sandbox",
+      "fullName": "KhannaSparsh0001/simple-sandbox",
+      "url": "https://github.com/KhannaSparsh0001/simple-sandbox",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushedAt": "2026-12-31T17:14:12Z",
+      "description": "simple physics based sandbox"
+    },
+    {
+      "name": "daily",
+      "fullName": "KhannaSparsh0001/daily",
+      "url": "https://github.com/KhannaSparsh0001/daily",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushedAt": "2026-12-31T00:33:37Z",
+      "description": "git actions workflow based local solution to actually power the daily khanna of the portfolio website"
+    },
+    {
+      "name": "yantradesk",
+      "fullName": "KhannaSparsh0001/yantradesk",
+      "url": "https://github.com/KhannaSparsh0001/yantradesk",
+      "language": "Rust",
+      "stars": 3,
+      "pushedAt": "2026-12-18T14:11:47Z",
+      "description": "agentic ai workflow to automate field maintaince work."
+    }
+  ]
+}
