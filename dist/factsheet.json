@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2027-01-01T00:51:46.905Z",
+  "generatedAt": "2027-01-02T00:52:05.265Z",
   "username": "KhannaSparsh0001",
   "windowDays": 7,
-  "since": "2026-12-25T00:51:46.905Z",
+  "since": "2026-12-26T00:52:05.265Z",
   "telemetry": {
     "publicRepos": 91,
     "commits": 20,
-    "additions": 2226,
-    "deletions": 547,
-    "activeDays": 2,
+    "additions": 2207,
+    "deletions": 524,
+    "activeDays": 3,
     "topLanguage": "C"
   },
   "signals": {
     "peakHourUtc": "17:00 UTC",
     "cadenceLabel": "Daytime Builder",
-    "netNewPct": 80,
+    "netNewPct": 81,
     "buildMode": "Net New Build",
     "hotspotFile": {
       "filename": "src/ui/PlaygroundApp.js",
@@ -36,18 +36,11 @@
   },
   "dailyActivity": [
     {
-      "date": "2026-12-26",
-      "label": "Sat",
-      "commits": 0,
-      "additions": 0,
-      "deletions": 0
-    },
-    {
       "date": "2026-12-27",
       "label": "Sun",
-      "commits": 3,
-      "additions": 102,
-      "deletions": 29
+      "commits": 1,
+      "additions": 8,
+      "deletions": 6
     },
     {
       "date": "2026-12-28",
@@ -80,6 +73,13 @@
     {
       "date": "2027-01-01",
       "label": "Fri",
+      "commits": 2,
+      "additions": 75,
+      "deletions": 0
+    },
+    {
+      "date": "2027-01-02",
+      "label": "Sat",
       "commits": 0,
       "additions": 0,
       "deletions": 0
@@ -87,14 +87,14 @@
   ],
   "domainBreakdown": [
     {
-      "domain": "JavaScript/TypeScript",
-      "commits": 8,
-      "pct": 40
+      "domain": "documentation",
+      "commits": 9,
+      "pct": 45
     },
     {
-      "domain": "documentation",
-      "commits": 8,
-      "pct": 40
+      "domain": "JavaScript/TypeScript",
+      "commits": 7,
+      "pct": 35
     },
     {
       "domain": "UI/frontend",
@@ -115,8 +115,13 @@
     },
     {
       "dir": "(root)",
-      "files": 6,
-      "pct": 33
+      "files": 5,
+      "pct": 28
+    },
+    {
+      "dir": "docs/",
+      "files": 1,
+      "pct": 6
     },
     {
       "dir": "js/",
@@ -132,18 +137,13 @@
       "dir": "styles/",
       "files": 1,
       "pct": 6
-    },
-    {
-      "dir": "tests/",
-      "files": 1,
-      "pct": 6
     }
   ],
   "pullQuote": {
-    "sha": "ba2aed7",
+    "sha": "6b93ac7",
     "repo": "KhannaSparsh0001/me",
-    "text": "- Render a 115px inset Win95 crop preview with pointer drag-to-pan, live X%/Y% badge, and Center reset in js/studio-app.js for Projects, Work Experience, and Custom Sections",
-    "date": "2026-12-27T21:39:21Z"
+    "text": "💼 Work Experience & Roles (1 Delta)",
+    "date": "2026-12-27T21:39:36Z"
   },
   "briefs": [
     {
@@ -187,33 +187,33 @@
     "language": "C",
     "description": "portfolio website",
     "commitCount": 9,
-    "additions": 722,
-    "deletions": 99,
+    "additions": 703,
+    "deletions": 76,
     "filesChanged": 6,
     "topFiles": [
+      "docs/mobile-ux-and-switcher-plan.md",
       "README.md",
       "js/studio-app.js",
       "shared/hydrator.js",
       "custom-theme-image.md",
-      "data/profile.json",
-      "studio.html"
+      "data/profile.json"
     ],
-    "primaryDomain": "JavaScript/TypeScript",
+    "primaryDomain": "documentation",
     "primaryType": "feat",
     "typeCounts": {
-      "feat": 6,
-      "docs": 2,
+      "docs": 3,
+      "feat": 5,
       "chore": 1
     },
-    "impactScore": 36.683,
+    "impactScore": 36.607,
     "highlights": [
+      "add simple-sandbox Vercel Hobby integration plan",
+      "add mobile UX and multi-theme switcher fix plan",
       "unify 155px cropped banner layout across all themes",
       "document theme-native image displayers and Picture Viewers (Phase 5)",
-      "clarify Win95 banner crop vs theme-native Picture Viewer hints (Phase 4)",
-      "render theme-native inline image frames via THEME_IMAGE_SKINS (Phase 3)",
-      "add theme-skinned lightbox viewer with gallery nav and 1:1 zoom (Phase 2)"
+      "clarify Win95 banner crop vs theme-native Picture Viewer hints (Phase 4)"
     ],
-    "latestDate": "2026-12-31T18:12:38Z"
+    "latestDate": "2027-01-01T22:06:49Z"
   },
   "workstreams": [
     {
@@ -223,33 +223,33 @@
       "language": "C",
       "description": "portfolio website",
       "commitCount": 9,
-      "additions": 722,
-      "deletions": 99,
+      "additions": 703,
+      "deletions": 76,
       "filesChanged": 6,
       "topFiles": [
+        "docs/mobile-ux-and-switcher-plan.md",
         "README.md",
         "js/studio-app.js",
         "shared/hydrator.js",
         "custom-theme-image.md",
-        "data/profile.json",
-        "studio.html"
+        "data/profile.json"
       ],
-      "primaryDomain": "JavaScript/TypeScript",
+      "primaryDomain": "documentation",
       "primaryType": "feat",
       "typeCounts": {
-        "feat": 6,
-        "docs": 2,
+        "docs": 3,
+        "feat": 5,
         "chore": 1
       },
-      "impactScore": 36.683,
+      "impactScore": 36.607,
       "highlights": [
+        "add simple-sandbox Vercel Hobby integration plan",
+        "add mobile UX and multi-theme switcher fix plan",
         "unify 155px cropped banner layout across all themes",
         "document theme-native image displayers and Picture Viewers (Phase 5)",
-        "clarify Win95 banner crop vs theme-native Picture Viewer hints (Phase 4)",
-        "render theme-native inline image frames via THEME_IMAGE_SKINS (Phase 3)",
-        "add theme-skinned lightbox viewer with gallery nav and 1:1 zoom (Phase 2)"
+        "clarify Win95 banner crop vs theme-native Picture Viewer hints (Phase 4)"
       ],
-      "latestDate": "2026-12-31T18:12:38Z"
+      "latestDate": "2027-01-01T22:06:49Z"
     },
     {
       "repo": "KhannaSparsh0001/simple-sandbox",
@@ -347,11 +347,11 @@
     {
       "repo": "KhannaSparsh0001/me",
       "shortName": "me",
-      "domain": "JavaScript/TypeScript",
+      "domain": "documentation",
       "commits": 9,
-      "additions": 722,
-      "deletions": 99,
-      "summary": "unify 155px cropped banner layout across all themes"
+      "additions": 703,
+      "deletions": 76,
+      "summary": "add simple-sandbox Vercel Hobby integration plan"
     },
     {
       "repo": "KhannaSparsh0001/simple-sandbox",
@@ -382,6 +382,30 @@
     }
   ],
   "ledger": [
+    {
+      "sha": "f9e3b0d",
+      "repo": "KhannaSparsh0001/me",
+      "type": "docs",
+      "domain": "documentation",
+      "headline": "add simple-sandbox Vercel Hobby integration plan",
+      "additions": 19,
+      "deletions": 0,
+      "filesChanged": 1,
+      "date": "2027-01-01T22:06:49Z",
+      "url": "https://github.com/KhannaSparsh0001/me/commit/f9e3b0d925efdda711d295018720eda8551642ed"
+    },
+    {
+      "sha": "adcf165",
+      "repo": "KhannaSparsh0001/me",
+      "type": "docs",
+      "domain": "documentation",
+      "headline": "add mobile UX and multi-theme switcher fix plan",
+      "additions": 56,
+      "deletions": 0,
+      "filesChanged": 1,
+      "date": "2027-01-01T21:57:40Z",
+      "url": "https://github.com/KhannaSparsh0001/me/commit/adcf16591ec3cc99101bd162b4f2764db27e4395"
+    },
     {
       "sha": "4dd91e7",
       "repo": "KhannaSparsh0001/me",
@@ -597,30 +621,6 @@
       "filesChanged": 1,
       "date": "2026-12-27T21:39:36Z",
       "url": "https://github.com/KhannaSparsh0001/me/commit/6b93ac74b7f676334c7130ffefa9e8818de9dd0c"
-    },
-    {
-      "sha": "ba2aed7",
-      "repo": "KhannaSparsh0001/me",
-      "type": "feat",
-      "domain": "JavaScript/TypeScript",
-      "headline": "add draggable Win95 crop focal-point preview and persistence",
-      "additions": 81,
-      "deletions": 11,
-      "filesChanged": 2,
-      "date": "2026-12-27T21:39:21Z",
-      "url": "https://github.com/KhannaSparsh0001/me/commit/ba2aed78681acb3efdd0c3c69573be943d9a45ea"
-    },
-    {
-      "sha": "648813c",
-      "repo": "KhannaSparsh0001/me",
-      "type": "docs",
-      "domain": "documentation",
-      "headline": "update How It Works tab and README.md for latest Studio, Hydrator, and Museum features",
-      "additions": 13,
-      "deletions": 12,
-      "filesChanged": 2,
-      "date": "2026-12-27T21:36:20Z",
-      "url": "https://github.com/KhannaSparsh0001/me/commit/648813c1b28b6ed23a337d9c01d17fd357b321bc"
     }
   ],
   "topRepos": [
@@ -630,8 +630,17 @@
       "url": "https://github.com/KhannaSparsh0001/me",
       "language": "C",
       "stars": 1,
-      "pushedAt": "2026-12-31T18:13:38Z",
+      "pushedAt": "2027-01-01T22:07:16Z",
       "description": "portfolio website"
+    },
+    {
+      "name": "daily",
+      "fullName": "KhannaSparsh0001/daily",
+      "url": "https://github.com/KhannaSparsh0001/daily",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushedAt": "2027-01-01T00:51:50Z",
+      "description": "git actions workflow based local solution to actually power the daily khanna of the portfolio website"
     },
     {
       "name": "OSINT-DASHBOARD",
@@ -661,15 +670,6 @@
       "description": "simple physics based sandbox"
     },
     {
-      "name": "daily",
-      "fullName": "KhannaSparsh0001/daily",
-      "url": "https://github.com/KhannaSparsh0001/daily",
-      "language": "JavaScript",
-      "stars": 0,
-      "pushedAt": "2026-12-31T00:33:37Z",
-      "description": "git actions workflow based local solution to actually power the daily khanna of the portfolio website"
-    },
-    {
       "name": "yantradesk",
       "fullName": "KhannaSparsh0001/yantradesk",
       "url": "https://github.com/KhannaSparsh0001/yantradesk",
@@ -680,12 +680,12 @@
     }
   ],
   "baseline": {
-    "leadHeadline": "me Ships JavaScript/TypeScript Across 9 Commits",
-    "leadSubhead": "9 commits modified 6 files (+722/-99 lines) in KhannaSparsh0001/me.",
+    "leadHeadline": "me Ships documentation Across 9 Commits",
+    "leadSubhead": "9 commits modified 6 files (+703/-76 lines) in KhannaSparsh0001/me.",
     "leadParagraphs": [
-      "me led engineering activity over the past 7 days with 9 commits touching 6 files (+722 additions, -99 deletions). Key changes include unify 155px cropped banner layout across all themes; document theme-native image displayers and Picture Viewers (Phase 5); clarify Win95 banner crop vs theme-native Picture Viewer hints (Phase 4).",
-      "Across the broader workspace, 20 total commits spanned 2 active days (+2226/-547 lines), with parallel updates in simple-sandbox (6), AI_CLEANER (3), OSINT-DASHBOARD (2)."
+      "me led engineering activity over the past 7 days with 9 commits touching 6 files (+703 additions, -76 deletions). Key changes include add simple-sandbox Vercel Hobby integration plan; add mobile UX and multi-theme switcher fix plan; unify 155px cropped banner layout across all themes.",
+      "Across the broader workspace, 20 total commits spanned 3 active days (+2207/-524 lines), with parallel updates in simple-sandbox (6), AI_CLEANER (3), OSINT-DASHBOARD (2)."
     ],
-    "editorNote": "Primary focus centered on me (JavaScript/TypeScript), accounting for 45% of tracked commits."
+    "editorNote": "Primary focus centered on me (documentation), accounting for 45% of tracked commits."
   }
 }
